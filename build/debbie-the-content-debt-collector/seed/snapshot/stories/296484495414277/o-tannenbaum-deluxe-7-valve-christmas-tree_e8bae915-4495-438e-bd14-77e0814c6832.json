@@ -1,0 +1,166 @@
+{
+  "name": "O Tannenbaum Deluxe 7-Valve Wellhead Christmas Tree",
+  "parent_id": 240169192516947,
+  "group_id": "ac334641-3e5a-4ab4-b2cf-8e1c2c17838a",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169249230264,
+  "uuid": "e8bae915-4495-438e-bd14-77e0814c6832",
+  "is_folder": false,
+  "content": {
+    "_uid": "6d34e9bc-98eb-415a-ae69-e766a6413552",
+    "badge": "bestseller",
+    "brand": "63b470f3-960f-4aca-a581-1b8bf54d19ff",
+    "image": {
+      "id": 240168843721962,
+      "alt": "Cartoon illustration of a wellhead Christmas tree of valves and handwheels with a gold star on top, with a starburst sticker that reads “NEVER DROPS NEEDLES”",
+      "name": "",
+      "focus": "",
+      "title": "O Tannenbaum Deluxe 7-Valve Wellhead Christmas Tree",
+      "filename": "https://a.storyblok.com/f/296484495414277/2e80db5bee/o-tannenbaum-deluxe-7-valve-christmas-tree.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "129000",
+    "specs": [
+      {
+        "_uid": "a859c28d-e2d9-4357-adca-e61875997b1d",
+        "label": "Valves",
+        "value": "7",
+        "component": "spec"
+      },
+      {
+        "_uid": "dcb9bd4c-8763-4b13-acc0-82f753043638",
+        "label": "Pressure rating",
+        "value": "15,000 psi",
+        "component": "spec"
+      },
+      {
+        "_uid": "d0cd8eb2-bc7e-44d3-a7e4-b4f9f1ec6eb0",
+        "label": "Height",
+        "value": "9 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "7905c4e3-3562-4a3d-af58-3b262f0a8acb",
+        "label": "Needles",
+        "value": "0",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.8",
+    "tagline": "Holds back 15,000 psi. Looks festive doing it.",
+    "component": "product",
+    "fine_print": "Do not decorate with tinsel, string lights or candles. Especially candles.",
+    "highlights": [
+      {
+        "_uid": "fc1f07db-6df7-46de-a82c-a1ae5a9fa659",
+        "text": "Master, wing, swab and more. Every branch has a job.",
+        "title": "Seven forged valves",
+        "component": "highlight"
+      },
+      {
+        "_uid": "aba3511a-2cdc-40ea-ade6-06f542eef807",
+        "text": "Pressure gauges are mounted right where the ornaments would go.",
+        "title": "Built-in gauges",
+        "component": "highlight"
+      },
+      {
+        "_uid": "005541d6-dbbb-4cbe-a92a-f0fecec6a51f",
+        "text": "Purely decorative. Do not weld it on. Please.",
+        "title": "Optional star topper",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "In oilfield speak, a “Christmas tree” is the stack of valves on top of a finished well that controls everything coming out of it. Ours has seven forged-steel valves, gleaming gauges and a silhouette that will make you want to put a star on top.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "It never needs water, never drops needles and stays up all year. The perfect gift for the wellhead that has everything, except reliable flow control.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "532",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships year-round. Wrapping paper available at checkout.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "o-tannenbaum-deluxe-7-valve-christmas-tree",
+  "path": null,
+  "full_slug": "shop/well-control/o-tannenbaum-deluxe-7-valve-christmas-tree",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169192516947,
+    "uuid": "9cf5aba3-812a-4877-843b-1c9318402fb4",
+    "name": "Capping & Well Control",
+    "slug": "well-control",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169192516947,
+      "name": "Capping & Well Control",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "well-control",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -120,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

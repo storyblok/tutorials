@@ -1,0 +1,166 @@
+{
+  "name": "Captain Lid’s Grand Fedora 15K Capping Stack",
+  "parent_id": 240169192516947,
+  "group_id": "143a1d67-f87e-4dab-8aae-cb8c8462e7f0",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169216425343,
+  "uuid": "75909346-452a-40e3-a088-1e9b598b8c5f",
+  "is_folder": false,
+  "content": {
+    "_uid": "2313072c-805f-4f43-a35e-4523d248a11d",
+    "badge": "bestseller",
+    "brand": "27badcdf-09cf-4750-a111-ef30a2a106e2",
+    "image": {
+      "id": 240168552684663,
+      "alt": "Cartoon illustration of a tall capping stack of valves wearing a fedora hat, with a starburst sticker that reads “THE HAT THAT STOPS IT ALL”",
+      "name": "",
+      "focus": "",
+      "title": "Captain Lid’s Grand Fedora 15K Capping Stack",
+      "filename": "https://a.storyblok.com/f/296484495414277/73b3937886/captain-lids-grand-fedora-15k-capping-stack.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "18500000",
+    "specs": [
+      {
+        "_uid": "faf75e5b-e352-4a2c-a5e4-cdd8d99837bc",
+        "label": "Pressure rating",
+        "value": "15,000 psi",
+        "component": "spec"
+      },
+      {
+        "_uid": "d2b2cf2a-c805-4b07-a86b-1dfcc6ae323b",
+        "label": "Height",
+        "value": "30 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "a3c48db7-2755-4e25-a8f0-05b1969fdaf0",
+        "label": "Weight",
+        "value": "75 tons",
+        "component": "spec"
+      },
+      {
+        "_uid": "d0e2cf3f-4d37-4b69-ab7f-ed3f2c1b1ddf",
+        "label": "Includes",
+        "value": "1 commemorative hatbox",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.9",
+    "tagline": "The hat that ends the summer of gushing.",
+    "component": "product",
+    "fine_print": "Hat size is determined by your wellhead. Please measure twice, cap once.",
+    "highlights": [
+      {
+        "_uid": "0957ca57-a3cf-4eaf-a86f-66affbd2afd5",
+        "text": "Holds back the pressure of a deep-water reservoir with Captain Lid’s signature calm.",
+        "title": "15,000 psi rated",
+        "component": "highlight"
+      },
+      {
+        "_uid": "a8714e39-88a9-4554-a1e7-84b94a7fc594",
+        "text": "Every bolt, valve and handle is designed for robot hands. Our robot customers love it.",
+        "title": "ROV-friendly",
+        "component": "highlight"
+      },
+      {
+        "_uid": "090532a0-633c-4347-acd2-039647e24db4",
+        "text": "Three independent shut-off rams, because two felt rude.",
+        "title": "Triple-ram design",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "When everything else fails, a capping stack is the hero that finally shuts in a runaway well. It’s a towering stack of valves that gets lowered onto the leaking wellhead, bolted on tight and then closed, one valve at a time, until the gushing stops and everybody exhales for the first time in months.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Grand Fedora is rated to 15,000 psi, installs with any decent ROV and comes in four elegant finishes. Every unit ships with a hatbox. It is a very big hatbox.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "412",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships by heavy-lift vessel. Hatbox ships separately.",
+    "compare_at_price": "22000000"
+  },
+  "published": true,
+  "slug": "captain-lids-grand-fedora-15k-capping-stack",
+  "path": null,
+  "full_slug": "shop/well-control/captain-lids-grand-fedora-15k-capping-stack",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169192516947,
+    "uuid": "9cf5aba3-812a-4877-843b-1c9318402fb4",
+    "name": "Capping & Well Control",
+    "slug": "well-control",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169192516947,
+      "name": "Capping & Well Control",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "well-control",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": 0,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

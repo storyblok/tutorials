@@ -1,0 +1,103 @@
+{
+  "name": "Hairy Barrier Co.",
+  "parent_id": 240169184296258,
+  "group_id": "34d78abf-3411-4464-b3cc-5b91280e2532",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169197452638,
+  "uuid": "9ffa84c1-7211-42d0-a791-69715a7a4445",
+  "is_folder": false,
+  "content": {
+    "_uid": "85f4372d-483e-4327-a714-f3340a7fad1b",
+    "logo": {
+      "id": 240168782212308,
+      "alt": "Hairy Barrier Co. logo: a round emblem with a long sausage-shaped absorbent sock with a fluffy mullet tail, next to the brand name and the slogan “Grown, not made.”",
+      "name": "",
+      "focus": "",
+      "title": "Hairy Barrier Co. logo",
+      "filename": "https://a.storyblok.com/f/296484495414277/fdc43b2ff0/logo-hairy-barrier.png",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "slogan": "Grown, not made.",
+    "founded": "2010, from a salon floor",
+    "component": "brand",
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Hair loves oil. Ask anyone who’s skipped a shampoo. Hairy Barrier turns donated salon clippings, pet fur and the occasional ponytail into booms, mats and socks that soak up spills the natural way.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Every product contains hair from at least 200 different people, three golden retrievers and one alpaca named Gerald. Gerald is our most loyal supplier.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "headquarters": "Sausalito, California"
+  },
+  "published": true,
+  "slug": "hairy-barrier",
+  "path": null,
+  "full_slug": "brands/hairy-barrier",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169184296258,
+    "uuid": "a0d8fb77-a24c-4dee-9195-d5b912d3f6bd",
+    "name": "Brands",
+    "slug": "brands",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184296258,
+      "name": "Brands",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "brands",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -30,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

@@ -1,0 +1,166 @@
+{
+  "name": "Sweet Relief Doghouse Driller’s Cabin (Luxury Fit-Out)",
+  "parent_id": 240169189236046,
+  "group_id": "242b896f-b327-40f6-8b5c-71afb9469f08",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169270476250,
+  "uuid": "a2253eb9-8998-4713-95d7-81093cc3d4ab",
+  "is_folder": false,
+  "content": {
+    "_uid": "885c45b3-f211-4b92-af44-2690da4aab71",
+    "badge": "new",
+    "brand": "77a43239-96cc-4fc1-a6f6-ffca5d5fe119",
+    "image": {
+      "id": 240168987176218,
+      "alt": "Cartoon illustration of a small rig cabin with a dog peeking out of the door, with a starburst sticker that reads “NO DOGS. WELL, ONE.”",
+      "name": "",
+      "focus": "",
+      "title": "Sweet Relief Doghouse Driller’s Cabin (Luxury Fit-Out)",
+      "filename": "https://a.storyblok.com/f/296484495414277/ecf689d6d2/sweet-relief-doghouse-drillers-cabin.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "345000",
+    "specs": [
+      {
+        "_uid": "f27ac8b5-e04d-4ed6-a582-82fe68210190",
+        "label": "Size",
+        "value": "20 ft × 10 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "8f183927-58e3-400d-a05d-4082890796a1",
+        "label": "Seats",
+        "value": "3",
+        "component": "spec"
+      },
+      {
+        "_uid": "28cfdc90-ce0b-49b5-a786-9212dec8802e",
+        "label": "Floors",
+        "value": "Heated",
+        "component": "spec"
+      },
+      {
+        "_uid": "24c52411-63ce-4a0a-a4a8-252bba0f4abc",
+        "label": "Dog beds",
+        "value": "1",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.7",
+    "tagline": "The rig’s control room, now with heated floors.",
+    "component": "product",
+    "fine_print": "Rig dog not included, sold or guaranteed. They find you.",
+    "highlights": [
+      {
+        "_uid": "498eb114-fc07-428e-a390-6ba1f1ac70f3",
+        "text": "Monitor and control every rig function from one comfy chair.",
+        "title": "Touchscreen driller’s console",
+        "component": "highlight"
+      },
+      {
+        "_uid": "4042d8aa-2c14-4ea6-aa4d-1b848259c3d2",
+        "text": "Built to protect the crew from fire and explosion.",
+        "title": "Blast-rated walls",
+        "component": "highlight"
+      },
+      {
+        "_uid": "60ed49ac-4c52-4b6b-ac70-97a2b1f78ea1",
+        "text": "Memory foam. The rig dog deserves it.",
+        "title": "Rig dog bed",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "On a drilling rig, the “doghouse” is the small cabin on the rig floor where the driller sits and runs the show. It’s usually cramped, loud and covered in mud. Not this one.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Luxury Fit-Out has ergonomic chairs, touchscreen controls, heated floors, a mini fridge and a bed for the rig dog, because every rig has one. You know it’s true.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "64",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships ready to install. Dog not included (see your local shelter).",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "sweet-relief-doghouse-drillers-cabin",
+  "path": null,
+  "full_slug": "shop/rigs/sweet-relief-doghouse-drillers-cabin",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169189236046,
+    "uuid": "e0b87396-49c5-4876-91fc-6d39e2271899",
+    "name": "Rigs & Relief Wells",
+    "slug": "rigs",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169189236046,
+      "name": "Rigs & Relief Wells",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "rigs",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -40,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

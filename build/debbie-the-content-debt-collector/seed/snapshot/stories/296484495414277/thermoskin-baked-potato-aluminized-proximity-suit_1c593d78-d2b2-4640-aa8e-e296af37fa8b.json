@@ -1,0 +1,166 @@
+{
+  "name": "Thermoskin Baked Potato Aluminized Proximity Suit",
+  "parent_id": 240169188707661,
+  "group_id": "3a6c5601-8ef3-47d1-8f5a-38409d8e3a21",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169271229917,
+  "uuid": "1c593d78-d2b2-4640-aa8e-e296af37fa8b",
+  "is_folder": false,
+  "content": {
+    "_uid": "c8d07d08-7d25-4113-a525-86aed3685f8e",
+    "badge": "bestseller",
+    "brand": "214e4cbe-8ffc-4742-b4f5-c46e848f909d",
+    "image": {
+      "id": 240169028173093,
+      "alt": "Cartoon illustration of a shiny aluminized proximity suit with a gold visor, with a starburst sticker that reads “LOOKS LIKE A POTATO, FEELS LIKE A BREEZE”",
+      "name": "",
+      "focus": "",
+      "title": "Thermoskin Baked Potato Aluminized Proximity Suit",
+      "filename": "https://a.storyblok.com/f/296484495414277/56c0092e51/thermoskin-baked-potato-aluminized-proximity-suit.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "3499",
+    "specs": [
+      {
+        "_uid": "3bf00649-aad3-4e58-ace8-8e5b1e90dfc4",
+        "label": "Outer shell",
+        "value": "Aluminized aramid",
+        "component": "spec"
+      },
+      {
+        "_uid": "1e647a49-25df-400a-af0c-6038147d4661",
+        "label": "Max radiant heat",
+        "value": "2,000°F",
+        "component": "spec"
+      },
+      {
+        "_uid": "bf760ffb-adb4-4e0e-a1ab-e7db70ad4c55",
+        "label": "Sizes",
+        "value": "S to 4XL",
+        "component": "spec"
+      },
+      {
+        "_uid": "eb83d601-c20a-4622-afec-752e169aa4b1",
+        "label": "Starch content",
+        "value": "0%",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.8",
+    "tagline": "Looks like a baked potato. Feels like a cool spring breeze.",
+    "component": "product",
+    "fine_print": "Not oven-safe. Not microwave-safe. Please don’t put yourself in either.",
+    "highlights": [
+      {
+        "_uid": "823f72c6-efc3-4914-a10d-80aa949389c4",
+        "text": "The aluminized outer shell bounces radiant heat away.",
+        "title": "95% heat reflection",
+        "component": "highlight"
+      },
+      {
+        "_uid": "ae662b73-f53f-4aaa-afd5-c91589c6bbb7",
+        "text": "A multi-layer liner keeps your body cool and comfy.",
+        "title": "Thermal liner",
+        "component": "highlight"
+      },
+      {
+        "_uid": "64342236-0fd7-4698-ab21-905068223adb",
+        "text": "Articulated knees and elbows so you can actually work.",
+        "title": "Freedom of movement",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Wellhead firefighters wear shiny aluminized suits that reflect radiant heat, letting them walk right up to flames that would melt a car. Yes, they look like baked potatoes. No, nobody has ever said that to a wellhead firefighter’s face.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Baked Potato reflects up to 95% of radiant heat, has a multi-layer thermal liner and lets you move freely enough to swing a sledgehammer. Sour cream and chives sold separately (not really).",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "931",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships wrapped in foil. Obviously.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "thermoskin-baked-potato-aluminized-proximity-suit",
+  "path": null,
+  "full_slug": "shop/protective-gear/thermoskin-baked-potato-aluminized-proximity-suit",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169188707661,
+    "uuid": "11b1c44a-fd6a-4231-8ab4-38eb517a8787",
+    "name": "Protective Gear & Apparel",
+    "slug": "protective-gear",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169188707661,
+      "name": "Protective Gear & Apparel",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "protective-gear",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -50,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

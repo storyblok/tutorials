@@ -1,0 +1,166 @@
+{
+  "name": "Blazenhoff Seawater Slurper Lagoon Pump",
+  "parent_id": 240169187757385,
+  "group_id": "dc6725ed-6d81-4cce-b381-71e6d5d744bf",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169213021561,
+  "uuid": "cab32a6e-c4d8-40f7-bd10-8db94afcf337",
+  "is_folder": false,
+  "content": {
+    "_uid": "0cd77c3b-80d5-434a-a018-a8e078d5aaf1",
+    "badge": "",
+    "brand": "e4645369-42f4-43c8-9936-26bc38dc4265",
+    "image": {
+      "id": 240168560934010,
+      "alt": "Cartoon illustration of a diesel pump unit with water pipes running in and out, with a starburst sticker that reads “DRINKS THE OCEAN”",
+      "name": "",
+      "focus": "",
+      "title": "Blazenhoff Seawater Slurper Lagoon Pump",
+      "filename": "https://a.storyblok.com/f/296484495414277/b411dab819/blazenhoff-seawater-slurper-lagoon-pump.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "67500",
+    "specs": [
+      {
+        "_uid": "6b77f31e-2ce9-4d0a-af36-e80f489f0f6f",
+        "label": "Flow",
+        "value": "10,000 gal/min",
+        "component": "spec"
+      },
+      {
+        "_uid": "5de95ba4-f86b-4226-a4a3-cb51efab87a5",
+        "label": "Engine",
+        "value": "1,200 hp diesel",
+        "component": "spec"
+      },
+      {
+        "_uid": "aff54aae-8495-4a08-a44c-019625a25d69",
+        "label": "Intake",
+        "value": "12\"",
+        "component": "spec"
+      },
+      {
+        "_uid": "0686e2dd-27b3-4e79-af6b-486fc0cace74",
+        "label": "Dry weight",
+        "value": "7.8 tons",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.7",
+    "tagline": "Slurps the sea so your water cannons never go thirsty.",
+    "component": "product",
+    "fine_print": "Not intended for draining swimming pools, ponds or the ocean as a whole.",
+    "highlights": [
+      {
+        "_uid": "72c8c225-d791-478b-a04a-4114359a1cc0",
+        "text": "Starts slurping on the first try, even from a muddy pit.",
+        "title": "Self-priming",
+        "component": "highlight"
+      },
+      {
+        "_uid": "313b2743-9e3c-4911-a958-8799ca2db518",
+        "text": "Bronze impellers laugh at seawater and sulk at nothing.",
+        "title": "Salt-proof internals",
+        "component": "highlight"
+      },
+      {
+        "_uid": "571f4d66-cadd-4ab1-a09e-713222c5962b",
+        "text": "The intake basket politely redirects marine life back to the lagoon.",
+        "title": "Crab-safe strainer",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Fighting fires in the desert? Bring the ocean with you. When hundreds of wells burned in Kuwait, crews piped seawater inland and filled lagoons next to the wells. The Seawater Slurper is built for exactly that job: it drinks from any lagoon, pit or puddle and delivers the water to your cannons at full pressure.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Its diesel engine purrs like a kitten that has been lifting weights, and the self-priming intake will happily slurp sand, seaweed and the occasional surprised crab.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "156",
+    "stock_status": "in_stock",
+    "shipping_note": "Free freight shipping. Lagoon not included.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "blazenhoff-seawater-slurper-lagoon-pump",
+  "path": null,
+  "full_slug": "shop/fire-suppression/blazenhoff-seawater-slurper-lagoon-pump",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169187757385,
+    "uuid": "5a23f7dc-efc8-4422-a2c3-43632027b804",
+    "name": "Fire Suppression",
+    "slug": "fire-suppression",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169187757385,
+      "name": "Fire Suppression",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "fire-suppression",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -30,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

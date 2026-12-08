@@ -1,0 +1,43 @@
+{
+  "name": "category",
+  "display_name": "Product category",
+  "description": null,
+  "created_at": "2026-11-10T14:47:55.038Z",
+  "updated_at": "2026-11-10T14:47:55.038Z",
+  "id": 240158617761875,
+  "schema": {
+    "tagline": {
+      "type": "text",
+      "pos": 0,
+      "id": "9VE0kO4bT4CzDR0X3OzOKA"
+    },
+    "image": {
+      "type": "asset",
+      "pos": 1,
+      "filetypes": [
+        "images"
+      ],
+      "id": "xTLx9C8nSXGRpYonYE7iDQ"
+    },
+    "description": {
+      "type": "richtext",
+      "pos": 2,
+      "id": "Gb8aTAZdQdG4MVg8KgRXBg"
+    }
+  },
+  "image": null,
+  "preview_field": null,
+  "is_root": true,
+  "preview_tmpl": null,
+  "is_nestable": false,
+  "all_presets": [],
+  "preset_id": null,
+  "real_name": "Product category",
+  "component_group_uuid": null,
+  "color": null,
+  "icon": null,
+  "internal_tags_list": [],
+  "internal_tag_ids": [],
+  "content_type_asset_preview": null,
+  "metadata": {}
+}

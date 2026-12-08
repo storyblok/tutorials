@@ -1,0 +1,166 @@
+{
+  "name": "Dopey Pete’s Monkey Board Deluxe Derrickman Platform",
+  "parent_id": 240169189236046,
+  "group_id": "90d95ce0-ad7c-4a23-ad3d-a2b0237e84d5",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169221311883,
+  "uuid": "46007716-a00a-4568-aba0-068180dc7b5b",
+  "is_folder": false,
+  "content": {
+    "_uid": "bbcf53f4-145e-4399-af62-9c4c90bc617f",
+    "badge": "",
+    "brand": "a774e71a-8733-41c3-a027-27d053a2a701",
+    "image": {
+      "id": 240168630930574,
+      "alt": "Cartoon illustration of a drilling derrick with a small platform high up and a banana on it, with a starburst sticker that reads “MONKEYS NOT INCLUDED”",
+      "name": "",
+      "focus": "",
+      "title": "Dopey Pete’s Monkey Board Deluxe Derrickman Platform",
+      "filename": "https://a.storyblok.com/f/296484495414277/26fddd202e/dopey-petes-monkey-board-deluxe-derrickman-platform.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "12500",
+    "specs": [
+      {
+        "_uid": "f69a72d3-a599-4828-a3f6-0934bece641f",
+        "label": "Platform size",
+        "value": "6 ft × 4 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "fa154b89-f458-4895-ac88-d65a871d9a8e",
+        "label": "Rated load",
+        "value": "800 lb",
+        "component": "spec"
+      },
+      {
+        "_uid": "fadb2d2d-8514-4682-a593-9cfbfb07460f",
+        "label": "Install height",
+        "value": "Up to 100 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "3d823357-1fbe-41d2-a994-5709dd8652b2",
+        "label": "Monkeys",
+        "value": "0",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.4",
+    "tagline": "The best seat in the house, 90 feet up the derrick.",
+    "component": "product",
+    "fine_print": "No monkeys are included, sold or implied. Please stop calling.",
+    "highlights": [
+      {
+        "_uid": "93740d40-db74-4690-a382-7104598e8e6b",
+        "text": "Grippy steel decking for muddy, rainy or icy shifts.",
+        "title": "Anti-slip grating",
+        "component": "highlight"
+      },
+      {
+        "_uid": "8f01c970-a1cb-48cd-a961-7c4edcc044eb",
+        "text": "Certified attachment points for safety harnesses.",
+        "title": "Fall-arrest anchor",
+        "component": "highlight"
+      },
+      {
+        "_uid": "b035a59d-3431-41a4-a7f2-e7cdad335c36",
+        "text": "Holds one coffee. Or one banana. Your call.",
+        "title": "Cup holder",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The monkey board is the little platform high up on a drilling derrick where the derrickman stands to handle pipe as it’s pulled from the well. Nobody knows exactly why it’s called that, but everybody agrees it has the best view on the rig.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Deluxe adds a fall-arrest anchor point, anti-slip grating and a cup holder. The hours up there go by a lot faster with coffee.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "96",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships flat-packed with 214 bolts.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "dopey-petes-monkey-board-deluxe-derrickman-platform",
+  "path": null,
+  "full_slug": "shop/rigs/dopey-petes-monkey-board-deluxe-derrickman-platform",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169189236046,
+    "uuid": "e0b87396-49c5-4876-91fc-6d39e2271899",
+    "name": "Rigs & Relief Wells",
+    "slug": "rigs",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169189236046,
+      "name": "Rigs & Relief Wells",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "rigs",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": 0,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

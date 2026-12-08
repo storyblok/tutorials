@@ -1,0 +1,53 @@
+{
+  "name": "brand",
+  "display_name": "Brand",
+  "description": null,
+  "created_at": "2026-11-10T14:47:54.946Z",
+  "updated_at": "2026-11-10T14:47:54.946Z",
+  "id": 240158617389138,
+  "schema": {
+    "logo": {
+      "type": "asset",
+      "pos": 0,
+      "filetypes": [
+        "images"
+      ],
+      "id": "cfJBYsWyRv2uTr0-veouzw"
+    },
+    "slogan": {
+      "type": "text",
+      "pos": 1,
+      "id": "1-zU7-zSTAiT-TluJiyzmQ"
+    },
+    "description": {
+      "type": "richtext",
+      "pos": 2,
+      "id": "-nEG8bF2RMiSkCz6mQnLGg"
+    },
+    "founded": {
+      "type": "text",
+      "pos": 3,
+      "id": "Y2rPLt9jTnya1dLt-QLz1Q"
+    },
+    "headquarters": {
+      "type": "text",
+      "pos": 4,
+      "id": "T6sfof7PRHi3SmWvF-Uuyw"
+    }
+  },
+  "image": null,
+  "preview_field": null,
+  "is_root": true,
+  "preview_tmpl": null,
+  "is_nestable": false,
+  "all_presets": [],
+  "preset_id": null,
+  "real_name": "Brand",
+  "component_group_uuid": null,
+  "color": null,
+  "icon": null,
+  "internal_tags_list": [],
+  "internal_tag_ids": [],
+  "content_type_asset_preview": null,
+  "metadata": {}
+}

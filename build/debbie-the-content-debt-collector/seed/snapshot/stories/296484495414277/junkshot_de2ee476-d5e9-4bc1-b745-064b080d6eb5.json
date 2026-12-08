@@ -1,0 +1,103 @@
+{
+  "name": "Junkshot Sporting Goods & Wellbore Supply",
+  "parent_id": 240169184296258,
+  "group_id": "b7b2fdf1-e09b-4fda-864c-fad945195868",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169200745827,
+  "uuid": "de2ee476-d5e9-4bc1-b745-064b080d6eb5",
+  "is_folder": false,
+  "content": {
+    "_uid": "f6dc6e67-67a1-4f1b-a5f3-be97740b7b75",
+    "logo": {
+      "id": 240168786386133,
+      "alt": "Junkshot Sporting Goods & Wellbore Supply logo: a round emblem with a pyramid of golf balls with a little golf flag, next to the brand name and the slogan “From the fairway to the wellbore.”",
+      "name": "",
+      "focus": "",
+      "title": "Junkshot Sporting Goods & Wellbore Supply logo",
+      "filename": "https://a.storyblok.com/f/296484495414277/0bc8133928/logo-junkshot.png",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "slogan": "From the fairway to the wellbore.",
+    "founded": "1979, at a driving range with a suspicious amount of drilling equipment",
+    "component": "brand",
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Golf balls. Shredded tires. Knotted rope. To most people that’s a garage sale. To us, it’s a junk shot: the time-honored art of firing debris into a leaking blowout preventer until it stops leaking.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Junkshot is the only brand that sells to both country clubs and offshore drilling crews, and honestly, the drilling crews tip better.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "headquarters": "Midland, Texas"
+  },
+  "published": true,
+  "slug": "junkshot",
+  "path": null,
+  "full_slug": "brands/junkshot",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169184296258,
+    "uuid": "a0d8fb77-a24c-4dee-9195-d5b912d3f6bd",
+    "name": "Brands",
+    "slug": "brands",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184296258,
+      "name": "Brands",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "brands",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -50,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

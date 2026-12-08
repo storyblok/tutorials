@@ -1,0 +1,166 @@
+{
+  "name": "Dragonbreath Nosy Neighbor Firefighting Drone",
+  "parent_id": 240169192553812,
+  "group_id": "3560b299-09a5-490b-bdaa-0abddbd739d1",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169230265755,
+  "uuid": "426c3c86-7cc7-4b75-91b7-8bf622ec2f7d",
+  "is_folder": false,
+  "content": {
+    "_uid": "0d988262-2f01-46e7-a0b9-c723e799bab1",
+    "badge": "sale",
+    "brand": "b48a728b-9fa8-427c-bce8-3747852082fa",
+    "image": {
+      "id": 240168667434147,
+      "alt": "Cartoon illustration of a quadcopter drone with a camera underneath, with a starburst sticker that reads “THE NOSIEST DRONE ALIVE”",
+      "name": "",
+      "focus": "",
+      "title": "Dragonbreath Nosy Neighbor Firefighting Drone",
+      "filename": "https://a.storyblok.com/f/296484495414277/10fb0f62e1/dragonbreath-nosy-neighbor-firefighting-drone.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "12900",
+    "specs": [
+      {
+        "_uid": "75ec4d49-ce2e-42bd-a33a-12c9450adf5b",
+        "label": "Flight time",
+        "value": "45 min",
+        "component": "spec"
+      },
+      {
+        "_uid": "ff18a922-1a02-48b5-ab22-2640acddae62",
+        "label": "Range",
+        "value": "9 miles",
+        "component": "spec"
+      },
+      {
+        "_uid": "d928482f-0c72-4423-ab48-b1ea73375289",
+        "label": "Wind resistance",
+        "value": "35 mph",
+        "component": "spec"
+      },
+      {
+        "_uid": "28844e34-b161-422c-aefc-7db1f6f8e765",
+        "label": "Nosiness",
+        "value": "Off the charts",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.7",
+    "tagline": "Peeks at the fire from above so you don’t have to.",
+    "component": "product",
+    "fine_print": "Fly only where permitted. Do not use it to watch your actual neighbors. They will find out.",
+    "highlights": [
+      {
+        "_uid": "2fceb265-b741-4636-ad43-999c10d78c7e",
+        "text": "Thermal and 4K zoom for the complete picture.",
+        "title": "Dual cameras",
+        "component": "highlight"
+      },
+      {
+        "_uid": "84f56143-019c-4073-a290-7b2bc43e2668",
+        "text": "Long enough to survey a whole oil field.",
+        "title": "45-minute flight time",
+        "component": "highlight"
+      },
+      {
+        "_uid": "acc3a5fe-6c19-49fc-ad39-c5a557a54dfb",
+        "text": "A reflective shell for flying close to hot zones.",
+        "title": "Heat shielded",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Drones are a firefighter’s best friend: they fly over a burning site, map hot spots with thermal cameras, track smoke and spot people or equipment in trouble, all without anybody getting close.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Nosy Neighbor carries a thermal camera and a 4K camera, flies for 45 minutes and handles heat, wind and smoke like a champ. It’s curious, it’s quick and it will absolutely look into everything.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "902",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships in 1–2 days. Fully charged and very excited.",
+    "compare_at_price": "14900"
+  },
+  "published": true,
+  "slug": "dragonbreath-nosy-neighbor-firefighting-drone",
+  "path": null,
+  "full_slug": "shop/detection/dragonbreath-nosy-neighbor-firefighting-drone",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169192553812,
+    "uuid": "ec85edfe-e16e-4d99-8048-890e89b7749c",
+    "name": "Detection & Monitoring",
+    "slug": "detection",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169192553812,
+      "name": "Detection & Monitoring",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "detection",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -20,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

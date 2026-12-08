@@ -1,0 +1,166 @@
+{
+  "name": "Hairy Barrier Golden Retriever Fur Absorbent Mats, 50-Pack",
+  "parent_id": 240169189989711,
+  "group_id": "77e16a61-8d45-4606-8e9e-1b1ddb25f7fc",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169225358737,
+  "uuid": "3f73335f-eb36-4d60-b3c5-d1bd24e478b9",
+  "is_folder": false,
+  "content": {
+    "_uid": "54d4f1b6-9d52-44e1-a369-28da3a7b6826",
+    "badge": "sale",
+    "brand": "9ffa84c1-7211-42d0-a791-69715a7a4445",
+    "image": {
+      "id": 240168679754919,
+      "alt": "Cartoon illustration of a stack of fluffy absorbent mats with a paw print, with a starburst sticker that reads “MADE BY GOOD BOYS”",
+      "name": "",
+      "focus": "",
+      "title": "Hairy Barrier Golden Retriever Fur Absorbent Mats, 50-Pack",
+      "filename": "https://a.storyblok.com/f/296484495414277/509007d89e/hairy-barrier-golden-retriever-fur-mats-50-pack.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "129",
+    "specs": [
+      {
+        "_uid": "8f12d265-85ae-46f4-ae12-7d138115e89f",
+        "label": "Pack size",
+        "value": "50 mats",
+        "component": "spec"
+      },
+      {
+        "_uid": "9753ac2b-6dd1-4c7a-a608-bc783ebdc020",
+        "label": "Mat size",
+        "value": "18\" × 18\"",
+        "component": "spec"
+      },
+      {
+        "_uid": "18a46877-fef6-4c66-aca9-7b3e219bf8b3",
+        "label": "Absorbs",
+        "value": "Up to 10× own weight in oil",
+        "component": "spec"
+      },
+      {
+        "_uid": "6bf85b9b-9455-40f0-a170-a570b060eb38",
+        "label": "Goodness",
+        "value": "Very good",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.8",
+    "tagline": "Made from the shed fur of good boys. Every single one of them a good boy.",
+    "component": "product",
+    "fine_print": "May contain trace amounts of tennis ball.",
+    "highlights": [
+      {
+        "_uid": "11d2829e-c379-413e-a3bd-01e5618da294",
+        "text": "Dense, durable mats that hold many times their own weight in oil.",
+        "title": "Felted fur",
+        "component": "highlight"
+      },
+      {
+        "_uid": "c3059725-94cd-48af-a60d-199ef223431b",
+        "text": "Collected from 300 groomers. No dogs were inconvenienced.",
+        "title": "Groomer sourced",
+        "component": "highlight"
+      },
+      {
+        "_uid": "f50b8ce8-6ed4-43b5-a2d2-a9f39c1af195",
+        "text": "Wring them out and use them again, up to five times.",
+        "title": "Reusable",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Pet fur soaks up oil almost as well as human hair, and golden retrievers produce a truly heroic amount of it. We gather it from groomers, felt it into thick absorbent pads and send it out to mop up drips, spills and slicks.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Each pack holds 50 square mats, perfect for lining a workshop floor, tucking under leaky equipment or wiping oil off rocks. Smells faintly of dog. Brings joy anyway.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "2431",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships in 1–2 days. May attract dogs.",
+    "compare_at_price": "149"
+  },
+  "published": true,
+  "slug": "hairy-barrier-golden-retriever-fur-mats-50-pack",
+  "path": null,
+  "full_slug": "shop/spill-response/hairy-barrier-golden-retriever-fur-mats-50-pack",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169189989711,
+    "uuid": "55e2b436-327c-4156-ae0e-2c97fcaf00f6",
+    "name": "Spill Response & Cleanup",
+    "slug": "spill-response",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169189989711,
+      "name": "Spill Response & Cleanup",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "spill-response",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -10,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

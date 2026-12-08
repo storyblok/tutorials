@@ -1,0 +1,166 @@
+{
+  "name": "Hairy Barrier Feather Spa Wildlife Washing Station",
+  "parent_id": 240169189989711,
+  "group_id": "27539e77-2a2d-4e19-842d-9ab37527f48c",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169236942243,
+  "uuid": "1e784189-1562-4dc3-82ce-4e3342c313c1",
+  "is_folder": false,
+  "content": {
+    "_uid": "5ebcec3e-fac2-4da1-ad80-e74e46f9472a",
+    "badge": "new",
+    "brand": "9ffa84c1-7211-42d0-a791-69715a7a4445",
+    "image": {
+      "id": 240168672361637,
+      "alt": "Cartoon illustration of a rubber duck enjoying a bubble bath in a washing tub, with a starburst sticker that reads “EVERY DUCK DESERVES A SPA DAY”",
+      "name": "",
+      "focus": "",
+      "title": "Hairy Barrier Feather Spa Wildlife Washing Station",
+      "filename": "https://a.storyblok.com/f/296484495414277/88ed08a8d8/hairy-barrier-feather-spa-wildlife-washing-station.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "2750",
+    "specs": [
+      {
+        "_uid": "d0c54389-91fb-45b0-aaca-05d1c298dcdb",
+        "label": "Tubs",
+        "value": "4 × 25 gal",
+        "component": "spec"
+      },
+      {
+        "_uid": "dcbdb198-cff9-4d27-ad28-95399befb855",
+        "label": "Water temperature",
+        "value": "104°F (40°C)",
+        "component": "spec"
+      },
+      {
+        "_uid": "4c56963e-9b7b-405a-a0d6-243bc636bdcf",
+        "label": "Capacity",
+        "value": "Up to 12 birds per hour",
+        "component": "spec"
+      },
+      {
+        "_uid": "b43f5280-b431-4f03-a35a-6cf382d94496",
+        "label": "Playlist",
+        "value": "Whale songs, 6 hours",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.9",
+    "tagline": "A spa day for every oiled duck, pelican and very confused seagull.",
+    "component": "product",
+    "fine_print": "Please contact licensed wildlife rehabilitators before handling oiled wildlife. The rubber duck is not a licensed wildlife rehabilitator.",
+    "highlights": [
+      {
+        "_uid": "186e3db2-4e7e-485d-a9de-98317f496f02",
+        "text": "Wash, rinse, rinse again and one more rinse, all at precisely 104°F.",
+        "title": "Four-tub wash line",
+        "component": "highlight"
+      },
+      {
+        "_uid": "5ee32476-0d63-45e9-aa56-27b75454f0d3",
+        "text": "Gentle warm air helps birds dry off and get their waterproofing back.",
+        "title": "Heated recovery pen",
+        "component": "highlight"
+      },
+      {
+        "_uid": "a9a6c420-5869-4646-a3db-b1028a82e4f7",
+        "text": "Ergonomic counter height and a built-in snack shelf.",
+        "title": "Volunteer friendly",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Cleaning oiled birds is gentle, patient work: warm water, mild dish soap, soft brushes and lots and lots of rinsing. The Feather Spa brings it all together in one station with four temperature-controlled tubs and a heated drying pen.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "It’s built for rescue volunteers, and every station ships with a playlist of soothing whale songs. The birds don’t care about the music, but the volunteers really, really do.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "812",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships in 3–5 days. Rubber duck included.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "hairy-barrier-feather-spa-wildlife-washing-station",
+  "path": null,
+  "full_slug": "shop/spill-response/hairy-barrier-feather-spa-wildlife-washing-station",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169189989711,
+    "uuid": "55e2b436-327c-4156-ae0e-2c97fcaf00f6",
+    "name": "Spill Response & Cleanup",
+    "slug": "spill-response",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169189989711,
+      "name": "Spill Response & Cleanup",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "spill-response",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -20,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

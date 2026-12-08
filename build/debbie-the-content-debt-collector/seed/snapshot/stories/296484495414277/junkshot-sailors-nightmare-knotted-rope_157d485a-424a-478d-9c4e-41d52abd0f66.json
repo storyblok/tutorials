@@ -1,0 +1,166 @@
+{
+  "name": "Junkshot Sailor’s Nightmare Knotted Rope Assortment",
+  "parent_id": 240169192516947,
+  "group_id": "49d8e429-35b2-4a90-91c5-eb7a15af18d0",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169232833949,
+  "uuid": "157d485a-424a-478d-9c4e-41d52abd0f66",
+  "is_folder": false,
+  "content": {
+    "_uid": "6305d9a9-0b48-4c64-a294-73a0cb600cc0",
+    "badge": "new",
+    "brand": "de2ee476-d5e9-4bc1-b745-064b080d6eb5",
+    "image": {
+      "id": 240168712539311,
+      "alt": "Cartoon illustration of a coil of rope tied with lots of knots, with a starburst sticker that reads “KNOTS NO SCOUT CAN UNTIE”",
+      "name": "",
+      "focus": "",
+      "title": "Junkshot Sailor’s Nightmare Knotted Rope Assortment",
+      "filename": "https://a.storyblok.com/f/296484495414277/e398562cd2/junkshot-sailors-nightmare-knotted-rope.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "349",
+    "specs": [
+      {
+        "_uid": "32caf84f-543e-466e-a6c1-b469a226b465",
+        "label": "Pieces",
+        "value": "200",
+        "component": "spec"
+      },
+      {
+        "_uid": "edd36886-251e-407d-a777-5591ba202e03",
+        "label": "Length per piece",
+        "value": "3 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "e62a380c-71f4-4870-a8a3-d3370f696721",
+        "label": "Knots per piece",
+        "value": "3–7",
+        "component": "spec"
+      },
+      {
+        "_uid": "cbad311f-10e1-4c84-a018-cfd7e475a396",
+        "label": "Untie-ability",
+        "value": "0%",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.3",
+    "tagline": "Knots so complicated they clog blowout preventers and confuse scouts.",
+    "component": "product",
+    "fine_print": "Not suitable for actual sailing. Scouts who attempt to untie them do so at their own risk.",
+    "highlights": [
+      {
+        "_uid": "fd70d0a6-2df0-4830-a8c8-cbc509f23c3a",
+        "text": "No knot-tying experience required, which is lucky, because we don’t share our secrets.",
+        "title": "200 pre-tied lengths",
+        "component": "highlight"
+      },
+      {
+        "_uid": "210e0429-6ee2-44ba-a55d-aa5f56847c4d",
+        "text": "From golf ball to grapefruit, for layered clogging action.",
+        "title": "Mixed knot sizes",
+        "component": "highlight"
+      },
+      {
+        "_uid": "bbac9461-d8f3-4ba8-ae02-5424e412d16d",
+        "text": "Strong enough to hold, fuzzy enough to seal.",
+        "title": "Hemp-poly blend",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Knotted rope is the secret ingredient of any good junk shot. The knots tumble into the gaps of a leaking blowout preventer and bunch up into a plug, while the fuzzy fibers fill in the tiny spaces between.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Sailor’s Nightmare assortment includes 200 pre-tied lengths featuring bowlines, sheepshanks, monkey’s fists and several knots we invented and can no longer untie. Neither can you. That’s the point.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "59",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships tangled. Obviously.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "junkshot-sailors-nightmare-knotted-rope",
+  "path": null,
+  "full_slug": "shop/well-control/junkshot-sailors-nightmare-knotted-rope",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169192516947,
+    "uuid": "9cf5aba3-812a-4877-843b-1c9318402fb4",
+    "name": "Capping & Well Control",
+    "slug": "well-control",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169192516947,
+      "name": "Capping & Well Control",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "well-control",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -20,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

@@ -1,0 +1,166 @@
+{
+  "name": "Sniffington Mood Ring Wellhead Pressure Gauge",
+  "parent_id": 240169192553812,
+  "group_id": "c82eec11-0a8d-4f65-887e-d4e255037737",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169267199447,
+  "uuid": "586c5e24-3cbf-4b35-b1ca-4d45f1162f12",
+  "is_folder": false,
+  "content": {
+    "_uid": "aeec9a58-ff36-4056-acd1-375a2b5e3a3d",
+    "badge": "new",
+    "brand": "68d80b9e-466d-469c-b2af-eb0841f563e6",
+    "image": {
+      "id": 240168974880023,
+      "alt": "Cartoon illustration of a round pressure gauge with a blue, yellow and red ring, with a starburst sticker that reads “KNOWS HOW YOUR WELL FEELS”",
+      "name": "",
+      "focus": "",
+      "title": "Sniffington Mood Ring Wellhead Pressure Gauge",
+      "filename": "https://a.storyblok.com/f/296484495414277/fea03dfade/sniffington-mood-ring-wellhead-pressure-gauge.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "480",
+    "specs": [
+      {
+        "_uid": "9f8a3a97-2b75-4be2-a6de-5766639daf6b",
+        "label": "Range",
+        "value": "0–15,000 psi",
+        "component": "spec"
+      },
+      {
+        "_uid": "42ebab8a-40ba-49b4-a983-31faf0d5bf98",
+        "label": "Dial",
+        "value": "6\" liquid-filled",
+        "component": "spec"
+      },
+      {
+        "_uid": "34b7fb94-8811-4c11-a3e2-a1cb223e0a42",
+        "label": "Accuracy",
+        "value": "±0.5%",
+        "component": "spec"
+      },
+      {
+        "_uid": "521b494f-42fc-45a4-afaa-76d5c6d2cc08",
+        "label": "Moods",
+        "value": "3",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.8",
+    "tagline": "Turns red when your well is upset.",
+    "component": "product",
+    "fine_print": "Mood readings refer to well pressure only and cannot diagnose your feelings.",
+    "highlights": [
+      {
+        "_uid": "cab611f8-ced4-4e9a-a37d-518f74ce05c8",
+        "text": "Blue, yellow and red at a glance, even from 100 ft away.",
+        "title": "Color glow ring",
+        "component": "highlight"
+      },
+      {
+        "_uid": "6a6b1508-ffcf-4fc5-a324-df30880d5c37",
+        "text": "Smooth, steady readings without needle flutter.",
+        "title": "Liquid-filled dial",
+        "component": "highlight"
+      },
+      {
+        "_uid": "1dac9258-9d8b-4049-ad59-25dd2aca4886",
+        "text": "The glow ring charges from daylight.",
+        "title": "Solar powered",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "A pressure gauge is the simplest way to know what a well is up to. If the pressure climbs unexpectedly, something’s wrong, and you want to know right away.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Mood Ring has a glow ring around its face that shifts from calm blue to anxious yellow to furious red as the pressure rises. It’s a mood ring for your wellhead, and it’s far more accurate than the one you had in middle school.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "289",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships in 1–2 days.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "sniffington-mood-ring-wellhead-pressure-gauge",
+  "path": null,
+  "full_slug": "shop/detection/sniffington-mood-ring-wellhead-pressure-gauge",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169192553812,
+    "uuid": "ec85edfe-e16e-4d99-8048-890e89b7749c",
+    "name": "Detection & Monitoring",
+    "slug": "detection",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169192553812,
+      "name": "Detection & Monitoring",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "detection",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -140,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

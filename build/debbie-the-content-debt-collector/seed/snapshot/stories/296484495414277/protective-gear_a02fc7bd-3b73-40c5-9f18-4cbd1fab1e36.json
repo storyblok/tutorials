@@ -1,0 +1,111 @@
+{
+  "name": "Protective Gear & Apparel",
+  "parent_id": 240169188707661,
+  "group_id": "8449253d-fe9e-455b-8757-ae3e66703596",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169229405592,
+  "uuid": "a02fc7bd-3b73-40c5-9f18-4cbd1fab1e36",
+  "is_folder": false,
+  "content": {
+    "_uid": "d846a8ce-200b-4686-a34c-360e8fb71e54",
+    "image": {
+      "id": 240168589565056,
+      "alt": "Cartoon banner showing a shiny aluminized proximity suit with a gold visor, a chrome hard hat with a star sticker and a tall steel-toe work boot with a tiny flame on the pull loop",
+      "name": "",
+      "focus": "",
+      "title": "Protective Gear & Apparel",
+      "filename": "https://a.storyblok.com/f/296484495414277/e14759172a/category-protective-gear.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "tagline": "Look hot. Never feel hot.",
+    "component": "category",
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Aluminized proximity suits, hard hats, respirators, boots, cooling vests and coveralls.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Wellhead firefighters walk up to flames that can melt steel. The only thing between them and a very bad day is good gear. Ours also happens to look fantastic.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "published": true,
+  "slug": "protective-gear",
+  "path": null,
+  "full_slug": "shop/protective-gear/",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169188707661,
+    "uuid": "11b1c44a-fd6a-4231-8ab4-38eb517a8787",
+    "name": "Protective Gear & Apparel",
+    "slug": "protective-gear",
+    "disble_fe_editor": false
+  },
+  "is_startpage": true,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169188707661,
+      "name": "Protective Gear & Apparel",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "protective-gear",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -160,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

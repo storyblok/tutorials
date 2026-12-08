@@ -1,0 +1,111 @@
+{
+  "name": "Fire Suppression",
+  "parent_id": 240169187757385,
+  "group_id": "7efad35c-5cf9-4d85-824f-34a6d76102eb",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169226079635,
+  "uuid": "7058d4ea-3307-406f-a904-bf614277e798",
+  "is_folder": false,
+  "content": {
+    "_uid": "bba11644-cd66-4531-a282-0fd52163d1af",
+    "image": {
+      "id": 240168589565055,
+      "alt": "Cartoon banner showing a tank with two jet engines on its back, blasting a wind of water mist, a wellhead water cannon on a tripod blasting a jet of water, a bundle of three red explosive sticks with a lit and sparking fuse",
+      "name": "",
+      "focus": "",
+      "title": "Fire Suppression",
+      "filename": "https://a.storyblok.com/f/296484495414277/976e9a04cd/category-fire-suppression.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "tagline": "Because “just let it burn” is only a strategy in very specific circumstances.",
+    "component": "category",
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Water cannons, jet-powered blowers, foam by the drum and explosive snuffers. Everything you need to turn a roaring wellhead fire into a sad little puff of smoke.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "When oil wells burn, they burn hot, loud and for a very long time. In 1991, hundreds of them burned across the Kuwaiti desert at once, and crews from around the world put them out with seawater, foam, explosives and, famously, jet engines strapped to a tank. Our fire suppression range is inspired by that kind of fearless improvisation.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "published": true,
+  "slug": "fire-suppression",
+  "path": null,
+  "full_slug": "shop/fire-suppression/",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169187757385,
+    "uuid": "5a23f7dc-efc8-4422-a2c3-43632027b804",
+    "name": "Fire Suppression",
+    "slug": "fire-suppression",
+    "disble_fe_editor": false
+  },
+  "is_startpage": true,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169187757385,
+      "name": "Fire Suppression",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "fire-suppression",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -120,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

@@ -1,0 +1,103 @@
+{
+  "name": "Thermoskin Apparel",
+  "parent_id": 240169184296258,
+  "group_id": "7e3528e1-db92-448c-82d2-e01df55d4443",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169208286576,
+  "uuid": "214e4cbe-8ffc-4742-b4f5-c46e848f909d",
+  "is_folder": false,
+  "content": {
+    "_uid": "d6b67604-ae64-4b3d-a9dd-7a0a8eb2ffc3",
+    "logo": {
+      "id": 240168839605480,
+      "alt": "Thermoskin Apparel logo: a round emblem with a shiny aluminized proximity suit with a gold visor, next to the brand name and the slogan “Look hot. Never feel hot.”",
+      "name": "",
+      "focus": "",
+      "title": "Thermoskin Apparel logo",
+      "filename": "https://a.storyblok.com/f/296484495414277/a990d840df/logo-thermoskin.png",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "slogan": "Look hot. Never feel hot.",
+    "founded": "1965",
+    "component": "brand",
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Thermoskin makes the shiniest, most heat-defiant workwear on the planet. Our aluminized suits reflect up to 95% of radiant heat, plus 100% of compliments.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Every garment is runway-tested in front of a 2,000°F flame by models who are mostly firefighters and occasionally just very brave interns.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "headquarters": "Pasadena, Texas"
+  },
+  "published": true,
+  "slug": "thermoskin",
+  "path": null,
+  "full_slug": "brands/thermoskin",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169184296258,
+    "uuid": "a0d8fb77-a24c-4dee-9195-d5b912d3f6bd",
+    "name": "Brands",
+    "slug": "brands",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184296258,
+      "name": "Brands",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "brands",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -170,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

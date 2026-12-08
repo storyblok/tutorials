@@ -1,0 +1,166 @@
+{
+  "name": "Rumbletread Athey Arm 80 ft Long-Reach Boom Wagon",
+  "parent_id": 240169188703564,
+  "group_id": "9c19f257-91da-47fe-bde8-113caa7f556e",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169254800834,
+  "uuid": "d1d22d31-156a-47cb-bb67-d04f897a62a1",
+  "is_folder": false,
+  "content": {
+    "_uid": "2681bd01-0749-4e82-abe6-d9b4102a7eaa",
+    "badge": "bestseller",
+    "brand": "97de91cd-a4f9-48ec-9e18-d9e30ca71eeb",
+    "image": {
+      "id": 240168888642814,
+      "alt": "Cartoon illustration of a tracked vehicle with a very long horizontal boom reaching toward a small fire, with a starburst sticker that reads “HELLO FROM 80 FT AWAY!”",
+      "name": "",
+      "focus": "",
+      "title": "Rumbletread Athey Arm 80 ft Long-Reach Boom Wagon",
+      "filename": "https://a.storyblok.com/f/296484495414277/c3cee344ff/rumbletread-athey-arm-long-reach-boom-wagon.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "1150000",
+    "specs": [
+      {
+        "_uid": "90decd36-2572-42b4-aee9-dbefa92cfc69",
+        "label": "Boom length",
+        "value": "80 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "8f92a321-3767-4788-ad09-528851e75747",
+        "label": "Carrier",
+        "value": "Tracked, 450 hp",
+        "component": "spec"
+      },
+      {
+        "_uid": "fa17f72a-099b-4cdf-a457-08c28df2d5e0",
+        "label": "Tip capacity",
+        "value": "5 tons",
+        "component": "spec"
+      },
+      {
+        "_uid": "337c9d69-bbaa-479b-aab1-93377bdb2cc3",
+        "label": "Selfie mode",
+        "value": "Yes",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.8",
+    "tagline": "Hand things to a fire from a very respectful distance.",
+    "component": "product",
+    "fine_print": "Not a selfie stick. Okay, it’s a little bit a selfie stick.",
+    "highlights": [
+      {
+        "_uid": "ce085c60-7789-4c3b-a6ab-5293f7696225",
+        "text": "Keeps your crew far from the flames, and far from awkward conversations.",
+        "title": "80 ft reach",
+        "component": "highlight"
+      },
+      {
+        "_uid": "88f85ec5-1b38-49cc-af9e-76c9c0c699fc",
+        "text": "Wrapped in reflective sheeting so it can lounge in the fire zone.",
+        "title": "Heat-clad boom",
+        "component": "highlight"
+      },
+      {
+        "_uid": "22c75eaa-a458-423f-aa8d-1f64d4239d77",
+        "text": "Swap between grapple, hook and charge cradle in minutes.",
+        "title": "Quick-change tool tip",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Athey wagon is a wellhead firefighting classic: a long steel boom mounted on a tracked carrier, used to drag away burning debris, place explosive charges and lower new equipment onto a wellhead while the crew stays far, far back.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Athey Arm reaches 80 feet, swivels a full 180 degrees and is wrapped in heat-reflecting sheeting. It’s basically a selfie stick for firefighters, and it’s every bit as fun.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "104",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships on a lowboy trailer with escort vehicles.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "rumbletread-athey-arm-long-reach-boom-wagon",
+  "path": null,
+  "full_slug": "shop/heavy-machinery/rumbletread-athey-arm-long-reach-boom-wagon",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169188703564,
+    "uuid": "f0832e43-db8f-4795-9cfd-ae730d433a4c",
+    "name": "Heavy Machinery",
+    "slug": "heavy-machinery",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169188703564,
+      "name": "Heavy Machinery",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "heavy-machinery",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -70,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

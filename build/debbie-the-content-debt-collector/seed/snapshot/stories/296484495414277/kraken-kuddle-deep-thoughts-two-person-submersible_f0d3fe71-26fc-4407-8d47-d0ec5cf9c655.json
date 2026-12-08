@@ -1,0 +1,166 @@
+{
+  "name": "Kraken Kuddle Deep Thoughts Two-Person Submersible",
+  "parent_id": 240169191816530,
+  "group_id": "940ec666-f321-482c-b489-3ed09b726560",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169233501599,
+  "uuid": "f0d3fe71-26fc-4407-8d47-d0ec5cf9c655",
+  "is_folder": false,
+  "content": {
+    "_uid": "a7bdc848-7baa-481a-aa0c-dd5a3608ae03",
+    "badge": "limited",
+    "brand": "e6c2a926-604c-4a03-807a-b3e68ba0cfa6",
+    "image": {
+      "id": 240168716532912,
+      "alt": "Cartoon illustration of a two-person submarine with a big glass bubble and two passengers, with a starburst sticker that reads “A PENNY FOR YOUR DEEP THOUGHTS”",
+      "name": "",
+      "focus": "",
+      "title": "Kraken Kuddle Deep Thoughts Two-Person Submersible",
+      "filename": "https://a.storyblok.com/f/296484495414277/09b7306852/kraken-kuddle-deep-thoughts-two-person-submersible.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "6900000",
+    "specs": [
+      {
+        "_uid": "8dbe246a-3c1b-4515-ae29-68ab22c25a49",
+        "label": "Crew",
+        "value": "2",
+        "component": "spec"
+      },
+      {
+        "_uid": "e5277edb-7299-484b-a1d4-9ccc7e33ad7a",
+        "label": "Depth rating",
+        "value": "3,000 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "c9f6f834-859a-4bac-a35a-38206e71caa0",
+        "label": "Dive time",
+        "value": "10 hours",
+        "component": "spec"
+      },
+      {
+        "_uid": "f719c3c8-9fb7-4e61-aeb2-2afa86c0e270",
+        "label": "Snack capacity",
+        "value": "Generous",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.7",
+    "tagline": "Two seats, one bubble and all the deep thoughts you can handle.",
+    "component": "product",
+    "fine_print": "Certified, classed and inspected. We’re very serious about this one, despite the name.",
+    "highlights": [
+      {
+        "_uid": "89cf47b0-be1f-4103-a232-bf82d832524f",
+        "text": "A 6-inch-thick acrylic bubble for wraparound views.",
+        "title": "Panoramic dome",
+        "component": "highlight"
+      },
+      {
+        "_uid": "fc626cb3-b176-472f-ab52-60a5df4e719a",
+        "text": "Air, water and emergency snacks for two very cozy people.",
+        "title": "72-hour life support",
+        "component": "highlight"
+      },
+      {
+        "_uid": "40bc57d5-d10b-48f3-a036-5740d9805e92",
+        "text": "Heated, reclining seats with lumbar support. Deep thoughts need back support.",
+        "title": "Lounge seating",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Sometimes you want to see the problem with your own eyes. Deep Thoughts is a two-person submersible with a giant acrylic dome, so you and a colleague can drift down to a leaking wellhead and personally say “yep, that’s a leak.”",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "It’s certified to 3,000 feet, carries 72 hours of emergency life support and has seats so comfortable you may forget you’re under half a mile of seawater. Bring snacks. Bring a friend you really like.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "38",
+    "stock_status": "made_to_order",
+    "shipping_note": "Made to order. Support vessel strongly recommended.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "kraken-kuddle-deep-thoughts-two-person-submersible",
+  "path": null,
+  "full_slug": "shop/subsea/kraken-kuddle-deep-thoughts-two-person-submersible",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169191816530,
+    "uuid": "f5d1427e-f3c4-43a0-be65-69f50eab8d58",
+    "name": "Subsea & Submersibles",
+    "slug": "subsea",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169191816530,
+      "name": "Subsea & Submersibles",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "subsea",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -40,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

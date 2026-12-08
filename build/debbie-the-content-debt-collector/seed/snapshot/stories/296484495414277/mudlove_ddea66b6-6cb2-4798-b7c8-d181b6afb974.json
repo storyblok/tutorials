@@ -1,0 +1,103 @@
+{
+  "name": "Mudlove Heavyweight Fluids",
+  "parent_id": 240169184296258,
+  "group_id": "b6160121-c085-4488-a3fb-acbfe18df1ad",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169204120936,
+  "uuid": "ddea66b6-6cb2-4798-b7c8-d181b6afb974",
+  "is_folder": false,
+  "content": {
+    "_uid": "e7fe4023-e00a-47ff-a45b-b7969544c8fc",
+    "logo": {
+      "id": 240168802745564,
+      "alt": "Mudlove Heavyweight Fluids logo: a round emblem with a drum overflowing with thick brown drilling mud, next to the brand name and the slogan “Heavier than your problems.”",
+      "name": "",
+      "focus": "",
+      "title": "Mudlove Heavyweight Fluids logo",
+      "filename": "https://a.storyblok.com/f/296484495414277/7a84622bd9/logo-mudlove.png",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "slogan": "Heavier than your problems.",
+    "founded": "1932",
+    "component": "brand",
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Mudlove makes the densest, most lovingly blended drilling muds and kill fluids on the market. When a well pushes up, our mud pushes down harder, and with feeling.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Every batch is hand-stirred by a team of mud sommeliers who can tell barite from bentonite by smell alone. They are not fun at dinner parties.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "headquarters": "Lafayette, Louisiana"
+  },
+  "published": true,
+  "slug": "mudlove",
+  "path": null,
+  "full_slug": "brands/mudlove",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169184296258,
+    "uuid": "a0d8fb77-a24c-4dee-9195-d5b912d3f6bd",
+    "name": "Brands",
+    "slug": "brands",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184296258,
+      "name": "Brands",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "brands",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -110,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

@@ -1,0 +1,103 @@
+{
+  "name": "Sniffington & Daughters Gas Detection",
+  "parent_id": 240169184296258,
+  "group_id": "3b316cea-fb52-463a-bc9d-657780863220",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169204907371,
+  "uuid": "68d80b9e-466d-469c-b2af-eb0841f563e6",
+  "is_folder": false,
+  "content": {
+    "_uid": "8e705199-af67-4a58-ae47-a804ce0eff9b",
+    "logo": {
+      "id": 240168823221475,
+      "alt": "Sniffington & Daughters Gas Detection logo: a round emblem with a handheld gas detector with a green display and a red alarm light, next to the brand name and the slogan “We smell trouble so you don’t have to.”",
+      "name": "",
+      "focus": "",
+      "title": "Sniffington & Daughters Gas Detection logo",
+      "filename": "https://a.storyblok.com/f/296484495414277/3482136d07/logo-sniffington.png",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "slogan": "We smell trouble so you don’t have to.",
+    "founded": "1899, by a man with an extraordinary nose",
+    "component": "brand",
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Old Ezekiel Sniffington could smell a gas leak from four counties away. His daughters bottled that talent into detectors, gauges and monitors that beep long before you’d notice anything was wrong.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Today the company is run by his great-great-granddaughters, who still sniff-test every product before it ships. They have asked us to stop putting that in the marketing.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "headquarters": "Pittsburgh, Pennsylvania"
+  },
+  "published": true,
+  "slug": "sniffington",
+  "path": null,
+  "full_slug": "brands/sniffington",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169184296258,
+    "uuid": "a0d8fb77-a24c-4dee-9195-d5b912d3f6bd",
+    "name": "Brands",
+    "slug": "brands",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184296258,
+      "name": "Brands",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "brands",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -130,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

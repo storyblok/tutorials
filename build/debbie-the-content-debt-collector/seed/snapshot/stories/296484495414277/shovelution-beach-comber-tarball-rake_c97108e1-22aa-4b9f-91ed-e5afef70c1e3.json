@@ -1,0 +1,166 @@
+{
+  "name": "Shovelution Beach Comber Tarball Rake",
+  "parent_id": 240169187757384,
+  "group_id": "06d5825f-8afe-4798-8cd4-935c8a0a9b70",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169250700732,
+  "uuid": "c97108e1-22aa-4b9f-91ed-e5afef70c1e3",
+  "is_folder": false,
+  "content": {
+    "_uid": "ee9d4722-c677-4480-a8bd-858e9e632a1a",
+    "badge": "new",
+    "brand": "4854bef2-d8ee-4cef-8e78-6ffe574cf18d",
+    "image": {
+      "id": 240168925691141,
+      "alt": "Cartoon illustration of a rake with a mesh sifting basket holding black tarballs, with a starburst sticker that reads “SIFTS SAND, KEEPS TARBALLS”",
+      "name": "",
+      "focus": "",
+      "title": "Shovelution Beach Comber Tarball Rake",
+      "filename": "https://a.storyblok.com/f/296484495414277/94c3c31c81/shovelution-beach-comber-tarball-rake.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "64",
+    "specs": [
+      {
+        "_uid": "1a7a94a9-e680-45a8-a0e8-1c29b86ca632",
+        "label": "Basket width",
+        "value": "16\"",
+        "component": "spec"
+      },
+      {
+        "_uid": "8d9e8595-cbec-4d3b-a9af-76ed9cec4f78",
+        "label": "Mesh size",
+        "value": "¼\"",
+        "component": "spec"
+      },
+      {
+        "_uid": "75d1897e-b3ad-473d-addf-2e8c6bb4dc9a",
+        "label": "Handle",
+        "value": "54\" aluminum",
+        "component": "spec"
+      },
+      {
+        "_uid": "ecf15e27-d610-400a-afd9-216217d61cba",
+        "label": "Weight",
+        "value": "3 lb",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.7",
+    "tagline": "Combs the beach like it has an important date.",
+    "component": "product",
+    "fine_print": "Not suitable for raking leaves, zen gardens or anyone’s hair.",
+    "highlights": [
+      {
+        "_uid": "8f942368-556a-4793-abeb-63001e46f3ad",
+        "text": "Sand falls through, tarballs stay put.",
+        "title": "Sifting basket",
+        "component": "highlight"
+      },
+      {
+        "_uid": "0730ce74-4585-4946-afe9-7dbae0e69bc9",
+        "text": "Tilt and tap to empty it into a bag.",
+        "title": "One-flick dumping",
+        "component": "highlight"
+      },
+      {
+        "_uid": "cd03a0fc-bdef-4f53-af69-cba23dbf0eb5",
+        "text": "Just 3 lb, so you can rake all day.",
+        "title": "Featherlight",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "After a spill, little blobs of weathered oil called tarballs can wash up on beaches for months. The Beach Comber has a mesh basket that lets sand fall through and keeps the tarballs, so you can clean a beach without carrying half of it away.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Lightweight aluminum, a padded grip and a basket that tips out with one flick. It’s the most satisfying thing you’ll do all summer, apart from the ice cream.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "1193",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships in 1–2 days. Sunscreen not included.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "shovelution-beach-comber-tarball-rake",
+  "path": null,
+  "full_slug": "shop/hand-tools/shovelution-beach-comber-tarball-rake",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169187757384,
+    "uuid": "a078f78b-bd3b-4113-9b70-51ab59ee16d5",
+    "name": "Hand Tools & Pipes",
+    "slug": "hand-tools",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169187757384,
+      "name": "Hand Tools & Pipes",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "hand-tools",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -70,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

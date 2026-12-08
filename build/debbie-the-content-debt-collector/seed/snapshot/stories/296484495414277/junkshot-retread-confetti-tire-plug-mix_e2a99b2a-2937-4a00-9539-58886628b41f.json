@@ -1,0 +1,166 @@
+{
+  "name": "Junkshot Retread Confetti Shredded Tire Plug Mix, 1-Ton Bag",
+  "parent_id": 240169192516947,
+  "group_id": "850ca43c-e5f8-4f3c-8dcd-2b66dd407c44",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169241038250,
+  "uuid": "e2a99b2a-2937-4a00-9539-58886628b41f",
+  "is_folder": false,
+  "content": {
+    "_uid": "69dbc0c9-5ce2-4b31-afe9-91b99879023e",
+    "badge": "",
+    "brand": "de2ee476-d5e9-4bc1-b745-064b080d6eb5",
+    "image": {
+      "id": 240168716647602,
+      "alt": "Cartoon illustration of a large bulk bag with shredded tire chunks spilling out, with a starburst sticker that reads “100% RECYCLED RUBBER”",
+      "name": "",
+      "focus": "",
+      "title": "Junkshot Retread Confetti Shredded Tire Plug Mix, 1-Ton Bag",
+      "filename": "https://a.storyblok.com/f/296484495414277/d2539f0ded/junkshot-retread-confetti-tire-plug-mix.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "899",
+    "specs": [
+      {
+        "_uid": "0dbe8607-578e-4fcb-a50e-4b6da01cd0b8",
+        "label": "Weight",
+        "value": "2,000 lb",
+        "component": "spec"
+      },
+      {
+        "_uid": "f43b2fa2-c1ff-442e-a7d9-0c563544e7c7",
+        "label": "Chunk sizes",
+        "value": "2\", 1\", ¼\"",
+        "component": "spec"
+      },
+      {
+        "_uid": "946909c4-7d27-4588-a83a-5ce716a95783",
+        "label": "Source",
+        "value": "Recycled car and truck tires",
+        "component": "spec"
+      },
+      {
+        "_uid": "4c0aad71-0e1c-45f5-aa21-9b2d79cb9841",
+        "label": "Aroma",
+        "value": "New car, but sad",
+        "component": "spec"
+      }
+    ],
+    "rating": "4",
+    "tagline": "Old tires, new purpose, same smell.",
+    "component": "product",
+    "fine_print": "Not certified as playground surfacing. Actually, it might be. Ask your local playground.",
+    "highlights": [
+      {
+        "_uid": "748e4a82-c882-49fd-a079-f9bb7e34c865",
+        "text": "Large, medium and “crumb” for a layered, artisanal plug.",
+        "title": "Three chunk sizes",
+        "component": "highlight"
+      },
+      {
+        "_uid": "6471afa9-0fdf-4fdb-a2a8-32f8b929f3b2",
+        "text": "Made from roughly 140 retired car tires per bag.",
+        "title": "100% recycled",
+        "component": "highlight"
+      },
+      {
+        "_uid": "81fdc04e-b99f-494b-a310-ef047c44a934",
+        "text": "Throw a handful in the air and yell “Junk shot!” Instant celebration.",
+        "title": "Party-ready",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Shredded tire chunks are a junk shot classic: they’re tough, squishy and wonderfully good at jamming themselves into the places oil wants to go. Retread Confetti comes graded into three chunk sizes, so your junk shot gets the perfect blend of big plugs and fine filler.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Every bag is made from 100% recycled tires, so you’re saving the planet while plugging a hole in it. That’s what we call a good day.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "402",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships on a pallet. The smell arrives first.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "junkshot-retread-confetti-tire-plug-mix",
+  "path": null,
+  "full_slug": "shop/well-control/junkshot-retread-confetti-tire-plug-mix",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169192516947,
+    "uuid": "9cf5aba3-812a-4877-843b-1c9318402fb4",
+    "name": "Capping & Well Control",
+    "slug": "well-control",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169192516947,
+      "name": "Capping & Well Control",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "well-control",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -60,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

@@ -1,0 +1,166 @@
+{
+  "name": "Tankerella “Bucket Brigade” Lightering Barge",
+  "parent_id": 240169191791953,
+  "group_id": "d9ae2003-b6a6-4bd5-b29d-2063467e103a",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169277976039,
+  "uuid": "4cc4b771-f4e8-4a96-be5e-b04edc747fcf",
+  "is_folder": false,
+  "content": {
+    "_uid": "1484a26d-a4d8-4f7d-adaf-113a48ea2a6a",
+    "badge": "",
+    "brand": "dd7be6a7-07db-4003-97a8-b2a70ed695ca",
+    "image": {
+      "id": 240169011633439,
+      "alt": "Cartoon illustration of a flat barge with round storage tanks and black fenders, with a starburst sticker that reads “PASS IT ALONG!”",
+      "name": "",
+      "focus": "",
+      "title": "Tankerella “Bucket Brigade” Lightering Barge",
+      "filename": "https://a.storyblok.com/f/296484495414277/f6b6eb3b14/tankerella-bucket-brigade-lightering-barge.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "6200000",
+    "specs": [
+      {
+        "_uid": "7b66c98b-007e-4934-a171-5f6ded118ef2",
+        "label": "Capacity",
+        "value": "50,000 bbl",
+        "component": "spec"
+      },
+      {
+        "_uid": "319fc211-3fad-47a8-a18d-4447bf1a7633",
+        "label": "Length",
+        "value": "330 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "2f4342e3-37fb-4360-a3bd-1f743d6a40cf",
+        "label": "Transfer rate",
+        "value": "5,000 bbl/hr",
+        "component": "spec"
+      },
+      {
+        "_uid": "b990b5d7-9391-4f9d-aed7-87a11556514b",
+        "label": "Scuffs",
+        "value": "0",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.5",
+    "tagline": "Takes the oil off big ships so they can get on with their lives.",
+    "component": "product",
+    "fine_print": "Requires a tug. Barges are not self-propelled, no matter how much you believe in them.",
+    "highlights": [
+      {
+        "_uid": "41cb3e90-a8e7-4610-ae25-2f07d72f0d71",
+        "text": "Double-hulled tanks for safe, stable storage.",
+        "title": "50,000 bbl capacity",
+        "component": "highlight"
+      },
+      {
+        "_uid": "0ec252e9-8694-4464-a8da-e7b483463ba5",
+        "text": "Moves 5,000 bbl/hr between vessels.",
+        "title": "High-rate transfer pumps",
+        "component": "highlight"
+      },
+      {
+        "_uid": "3bca99bf-54f4-4bea-a5fc-708cf29dbd19",
+        "text": "Giant rubber fenders for gentle, scuff-free cuddles.",
+        "title": "Snuggle fenders",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Lightering means transferring oil from one ship to another, usually to lighten a big tanker or rescue the cargo from a damaged one. It’s like a bucket brigade, but with 50,000 barrels per bucket.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Bucket Brigade is a double-hulled barge with high-capacity transfer pumps and giant rubber fenders, so it can snuggle right up to a tanker without scuffing anybody’s paint.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "14",
+    "stock_status": "in_stock",
+    "shipping_note": "Towed to you by a Tugzilla.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "tankerella-bucket-brigade-lightering-barge",
+  "path": null,
+  "full_slug": "shop/vessels/tankerella-bucket-brigade-lightering-barge",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169191791953,
+    "uuid": "107d6b84-3ad8-46a4-a103-9ff2effb4a49",
+    "name": "Ships & Tankers",
+    "slug": "vessels",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169191791953,
+      "name": "Ships & Tankers",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "vessels",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -130,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

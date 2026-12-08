@@ -1,0 +1,166 @@
+{
+  "name": "Mudlove “The Final Word” Static Kill Cement Slurry",
+  "parent_id": 240169192516947,
+  "group_id": "9776ddd8-2641-448e-9ad3-285ba4c222b1",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169245801907,
+  "uuid": "6821cae2-f9e0-42d8-be7a-0c3f553cb85d",
+  "is_folder": false,
+  "content": {
+    "_uid": "08881208-c58b-4039-a7f3-939153d67b48",
+    "badge": "",
+    "brand": "ddea66b6-6cb2-4798-b7c8-d181b6afb974",
+    "image": {
+      "id": 240168835390692,
+      "alt": "Cartoon illustration of a large bulk bag of cement, with a starburst sticker that reads “ALWAYS HAS THE LAST WORD”",
+      "name": "",
+      "focus": "",
+      "title": "Mudlove “The Final Word” Static Kill Cement Slurry",
+      "filename": "https://a.storyblok.com/f/296484495414277/c1680a0ca7/mudlove-final-word-static-kill-cement.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "74000",
+    "specs": [
+      {
+        "_uid": "e077e573-1700-47e5-a0cf-4e26ddc382b0",
+        "label": "Batch size",
+        "value": "500 bbl",
+        "component": "spec"
+      },
+      {
+        "_uid": "5e59fafd-15e3-42b8-a5f2-5b592d18567d",
+        "label": "Density",
+        "value": "16.4 lb/gal",
+        "component": "spec"
+      },
+      {
+        "_uid": "364ae100-8ba2-4ff0-aaab-33a681f67c4f",
+        "label": "Set time",
+        "value": "4–6 hours",
+        "component": "spec"
+      },
+      {
+        "_uid": "cdc27277-2315-4dbd-afb9-133cc29a11c7",
+        "label": "Colors",
+        "value": "Classic Gray",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.8",
+    "tagline": "Because every argument with a well should end in cement.",
+    "component": "product",
+    "fine_print": "Do not use for garden paths, statues or that hole in the drywall. It’s overkill. Literally.",
+    "highlights": [
+      {
+        "_uid": "7d9cf44e-8510-45e7-ae16-2b896d25f8ca",
+        "text": "Reaches full strength while your crew is still high-fiving.",
+        "title": "Rapid set",
+        "component": "highlight"
+      },
+      {
+        "_uid": "5fe3e874-6f9d-44d0-a764-e91c46f3b03d",
+        "text": "Seals out sneaky gas migration like a bouncer at a very exclusive club.",
+        "title": "Gas-tight",
+        "component": "highlight"
+      },
+      {
+        "_uid": "c810b86b-0674-4346-a138-b65424da1756",
+        "text": "There’s no undoing The Final Word. That’s why it’s called that.",
+        "title": "Permanent",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Once a well is capped, it still needs to be sealed for good. A static kill pumps heavy mud and then cement into the well, and once that cement sets, the well is done talking. Forever.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Final Word sets hard, sets fast and doesn’t care about anybody’s feelings, least of all the reservoir’s. It comes in Classic Gray, which is also the only color.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "167",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships dry. Just add water and an extremely large pump.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "mudlove-final-word-static-kill-cement",
+  "path": null,
+  "full_slug": "shop/well-control/mudlove-final-word-static-kill-cement",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169192516947,
+    "uuid": "9cf5aba3-812a-4877-843b-1c9318402fb4",
+    "name": "Capping & Well Control",
+    "slug": "well-control",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169192516947,
+      "name": "Capping & Well Control",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "well-control",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -80,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

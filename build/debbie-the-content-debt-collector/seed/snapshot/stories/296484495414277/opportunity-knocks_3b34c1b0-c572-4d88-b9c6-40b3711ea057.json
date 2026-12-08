@@ -1,0 +1,103 @@
+{
+  "name": "Opportunity Knocks Marine",
+  "parent_id": 240169184296258,
+  "group_id": "617f6260-74dc-4a12-a684-8e69063b9557",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169195945305,
+  "uuid": "3b34c1b0-c572-4d88-b9c6-40b3711ea057",
+  "is_folder": false,
+  "content": {
+    "_uid": "8336a6e3-ab47-476e-ac49-bd8eee6b5c27",
+    "logo": {
+      "id": 240168802716891,
+      "alt": "Opportunity Knocks Marine logo: a round emblem with a sturdy tugboat with black fenders, next to the brand name and the slogan “Your fishing boat, but make it heroic.”",
+      "name": "",
+      "focus": "",
+      "title": "Opportunity Knocks Marine logo",
+      "filename": "https://a.storyblok.com/f/296484495414277/e73cc462b8/logo-opportunity-knocks.png",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "slogan": "Your fishing boat, but make it heroic.",
+    "founded": "1972",
+    "component": "brand",
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "When a spill hits the coast, every boat counts. Opportunity Knocks turns shrimp boats, tugs and fireboats into a floating cavalry of boom-towing, oil-skimming, water-cannon-blasting heroes.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "We believe every vessel has a hero inside it. Some just need 500 feet of boom, two water cannons and a slightly bigger engine to find it.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "headquarters": "Grand Isle, Louisiana"
+  },
+  "published": true,
+  "slug": "opportunity-knocks",
+  "path": null,
+  "full_slug": "brands/opportunity-knocks",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169184296258,
+    "uuid": "a0d8fb77-a24c-4dee-9195-d5b912d3f6bd",
+    "name": "Brands",
+    "slug": "brands",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184296258,
+      "name": "Brands",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "brands",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -10,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

@@ -1,0 +1,53 @@
+{
+  "name": "teaser",
+  "display_name": "Teaser (hero)",
+  "description": null,
+  "created_at": "2026-11-10T14:22:12.470Z",
+  "updated_at": "2026-11-10T14:48:21.569Z",
+  "id": 240152299403210,
+  "schema": {
+    "headline": {
+      "type": "text",
+      "id": "s0W2NlbfRA2b5RmxkK69Vg",
+      "pos": 0
+    },
+    "intro": {
+      "type": "textarea",
+      "pos": 1,
+      "id": "UEZ6iKg-THuj7famE2SWhw"
+    },
+    "image": {
+      "type": "asset",
+      "pos": 2,
+      "filetypes": [
+        "images"
+      ],
+      "id": "GjfSHXrLT6iLrF48QqHAgw"
+    },
+    "button_label": {
+      "type": "text",
+      "pos": 3,
+      "id": "JGZIhLdESca9BgpVqFGXjg"
+    },
+    "button_link": {
+      "type": "multilink",
+      "pos": 4,
+      "id": "E1-SKrjMTOSD3m9-Rp3sww"
+    }
+  },
+  "image": null,
+  "preview_field": null,
+  "is_root": false,
+  "preview_tmpl": null,
+  "is_nestable": true,
+  "all_presets": [],
+  "preset_id": null,
+  "real_name": "Teaser (hero)",
+  "component_group_uuid": null,
+  "color": null,
+  "icon": null,
+  "internal_tags_list": [],
+  "internal_tag_ids": [],
+  "content_type_asset_preview": null,
+  "metadata": {}
+}

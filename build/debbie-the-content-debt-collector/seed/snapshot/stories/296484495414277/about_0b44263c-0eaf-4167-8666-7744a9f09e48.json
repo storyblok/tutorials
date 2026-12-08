@@ -1,0 +1,204 @@
+{
+  "name": "About us",
+  "parent_id": 0,
+  "group_id": "b68d60b4-9d38-4b64-a4c3-30ac151321a5",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169185123653,
+  "uuid": "0b44263c-0eaf-4167-8666-7744a9f09e48",
+  "is_folder": false,
+  "content": {
+    "_uid": "20bde009-f338-4ef1-a245-3c2db6146232",
+    "body": [
+      {
+        "_uid": "8a7fd89d-ebb0-4661-ae7a-743b00c78d7e",
+        "image": {
+          "id": 240168712453294,
+          "alt": "Cartoon seascape with a pink oil tanker, a fireboat spraying water and a drilling platform under a blue sky",
+          "name": "",
+          "focus": "",
+          "title": "Open sea hero",
+          "filename": "https://a.storyblok.com/f/296484495414277/e3dee9604b/hero-open-sea.webp",
+          "copyright": "",
+          "fieldtype": "asset",
+          "is_external_url": false
+        },
+        "intro": "From one man, one hat and one very large hose to the world’s friendliest disaster-management superstore.",
+        "headline": "Proudly putting out fires since 1979",
+        "component": "teaser",
+        "button_link": {
+          "id": "ed893f58-fecc-4179-8e49-6d556381adcd",
+          "url": "",
+          "linktype": "story",
+          "fieldtype": "multilink",
+          "cached_url": "brands/",
+          "linktype_story": true
+        },
+        "button_label": "Meet our brands"
+      },
+      {
+        "_uid": "35a264e7-8f00-405e-a3aa-8be0f69a0d62",
+        "text": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "text": "John Texas wasn’t born in Texas, and his name isn’t really John. But in 1979 he walked into a burning oil field with a borrowed hose, a ten-gallon hat and an unshakable belief that every disaster deserves a good deal.",
+                  "type": "text"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "text": "Today, John Texas’ Wild Well Control is the world’s only family-friendly superstore for oil and gas disaster management. We sell everything from five-gallon buckets to semi-submersible drilling platforms, and we believe both deserve the same customer service: enthusiastic, slightly loud and available around the clock.",
+                  "type": "text"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "attrs": {
+                "level": 2
+              },
+              "content": [
+                {
+                  "text": "What we believe",
+                  "type": "text"
+                }
+              ]
+            },
+            {
+              "type": "bullet_list",
+              "content": [
+                {
+                  "type": "list_item",
+                  "content": [
+                    {
+                      "type": "paragraph",
+                      "content": [
+                        {
+                          "text": "Every well deserves a hat.",
+                          "type": "text"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "list_item",
+                  "content": [
+                    {
+                      "type": "paragraph",
+                      "content": [
+                        {
+                          "text": "Every duck deserves a spa day.",
+                          "type": "text"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "list_item",
+                  "content": [
+                    {
+                      "type": "paragraph",
+                      "content": [
+                        {
+                          "text": "Nobody should have to fight a blowout without free shipping.",
+                          "type": "text"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "text": "Our gear is inspired by real disaster response, from the jet-engine fire tanks of the 1991 Kuwait oil fires to the capping stacks, booms and skimmers of the 2010 Gulf of Mexico spill. We just added better names, brighter colors and a loyalty program.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        "headline": "Our story",
+        "component": "rich_text"
+      },
+      {
+        "_uid": "58184f1d-7ef3-4081-a7ce-5059a03ba934",
+        "columns": [
+          {
+            "_uid": "38ed7baa-95b2-412f-a013-031cdacdc155",
+            "name": "100 products",
+            "text": "From $19.99 buckets to $640 million drillships.",
+            "component": "feature"
+          },
+          {
+            "_uid": "756b49e4-d458-4bd3-a743-6ae23a4f1888",
+            "name": "20 brands",
+            "text": "Each one more trustworthy and more absurd than the last.",
+            "component": "feature"
+          },
+          {
+            "_uid": "bab49bac-c3e0-446c-af71-07abfa414aaf",
+            "name": "1 cowboy hat",
+            "text": "John’s original. It’s fireproof now. It wasn’t then.",
+            "component": "feature"
+          },
+          {
+            "_uid": "7ba05db0-a14b-41ad-af0c-072f370feb8d",
+            "name": "0 wells left uncapped",
+            "text": "That we know of. Please call us if you find one.",
+            "component": "feature"
+          }
+        ],
+        "headline": "By the numbers",
+        "component": "grid"
+      }
+    ],
+    "component": "page"
+  },
+  "published": true,
+  "slug": "about",
+  "path": null,
+  "full_slug": "about",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": null,
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -30,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

@@ -1,0 +1,35 @@
+{
+  "name": "rich_text",
+  "display_name": "Rich text",
+  "description": null,
+  "created_at": "2026-11-10T14:47:53.734Z",
+  "updated_at": "2026-11-10T14:47:53.734Z",
+  "id": 240158612420688,
+  "schema": {
+    "headline": {
+      "type": "text",
+      "pos": 0,
+      "id": "7RA1IaOnQkWj61iIe1k-iA"
+    },
+    "text": {
+      "type": "richtext",
+      "pos": 1,
+      "id": "YiQ4S_uQRpWqo22fmUVSAQ"
+    }
+  },
+  "image": null,
+  "preview_field": null,
+  "is_root": false,
+  "preview_tmpl": null,
+  "is_nestable": true,
+  "all_presets": [],
+  "preset_id": null,
+  "real_name": "Rich text",
+  "component_group_uuid": null,
+  "color": null,
+  "icon": null,
+  "internal_tags_list": [],
+  "internal_tag_ids": [],
+  "content_type_asset_preview": null,
+  "metadata": {}
+}

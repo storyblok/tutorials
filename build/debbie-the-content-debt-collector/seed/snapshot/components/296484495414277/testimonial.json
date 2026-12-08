@@ -1,0 +1,42 @@
+{
+  "name": "testimonial",
+  "display_name": "Testimonial",
+  "description": null,
+  "created_at": "2026-11-10T14:47:53.535Z",
+  "updated_at": "2026-11-10T14:47:53.535Z",
+  "id": 240158611609678,
+  "schema": {
+    "quote": {
+      "type": "textarea",
+      "pos": 0,
+      "required": true,
+      "id": "uirP-2gUQAaHfb_p8NiegA"
+    },
+    "author": {
+      "type": "text",
+      "pos": 1,
+      "id": "WNRrsX5ySxufM7KF8RP6JA"
+    },
+    "role": {
+      "type": "text",
+      "pos": 2,
+      "description": "Job title or location shown under the author's name",
+      "id": "3fx1SRqJRLylsDA4yWhUAA"
+    }
+  },
+  "image": null,
+  "preview_field": null,
+  "is_root": false,
+  "preview_tmpl": null,
+  "is_nestable": true,
+  "all_presets": [],
+  "preset_id": null,
+  "real_name": "Testimonial",
+  "component_group_uuid": null,
+  "color": null,
+  "icon": null,
+  "internal_tags_list": [],
+  "internal_tag_ids": [],
+  "content_type_asset_preview": null,
+  "metadata": {}
+}

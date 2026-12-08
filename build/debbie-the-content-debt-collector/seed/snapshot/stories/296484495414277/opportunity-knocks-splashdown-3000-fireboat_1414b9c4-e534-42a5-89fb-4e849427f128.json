@@ -1,0 +1,166 @@
+{
+  "name": "Opportunity Knocks Splashdown 3000 Fireboat",
+  "parent_id": 240169191791953,
+  "group_id": "fbbab8d0-be58-41dc-a319-d230de343d3c",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169253993920,
+  "uuid": "1414b9c4-e534-42a5-89fb-4e849427f128",
+  "is_folder": false,
+  "content": {
+    "_uid": "e9d207ac-5455-490a-a96c-d7d52898b906",
+    "badge": "",
+    "brand": "3b34c1b0-c572-4d88-b9c6-40b3711ea057",
+    "image": {
+      "id": 240168884542715,
+      "alt": "Cartoon illustration of a fireboat spraying three arcs of water, with a starburst sticker that reads “A FLOATING FOUNTAIN OF JOY”",
+      "name": "",
+      "focus": "",
+      "title": "Opportunity Knocks Splashdown 3000 Fireboat",
+      "filename": "https://a.storyblok.com/f/296484495414277/bc053a1c09/opportunity-knocks-splashdown-3000-fireboat.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "14500000",
+    "specs": [
+      {
+        "_uid": "24e57c64-ccfc-4bec-ad47-53dce52f58fb",
+        "label": "Length",
+        "value": "150 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "ada43877-0e01-4ace-ad3a-bf596e45a489",
+        "label": "Pump capacity",
+        "value": "40,000 gal/min",
+        "component": "spec"
+      },
+      {
+        "_uid": "cfc601a7-59f2-4d5d-a123-4a40e2bb74c0",
+        "label": "Top speed",
+        "value": "18 knots",
+        "component": "spec"
+      },
+      {
+        "_uid": "088db0b1-13c2-4699-a136-76069dcf0c93",
+        "label": "Rainbow mode",
+        "value": "Yes",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.9",
+    "tagline": "A floating fountain with very strong opinions about fire.",
+    "component": "product",
+    "fine_print": "Parade mode must not be used during active firefighting. It’s very distracting.",
+    "highlights": [
+      {
+        "_uid": "09f8bab8-7e45-4f0f-a509-6386d927e2c7",
+        "text": "40,000 gal/min combined, aimed by joystick from the bridge.",
+        "title": "Four fire monitors",
+        "component": "highlight"
+      },
+      {
+        "_uid": "8c3f70f8-a936-4d58-adc0-0f39f61cc177",
+        "text": "A water curtain around the hull keeps the boat cool near flames.",
+        "title": "Self-protection spray",
+        "component": "highlight"
+      },
+      {
+        "_uid": "19bab115-9360-4193-ac90-4ff69d604ca1",
+        "text": "Rainbow LED lights for the water jets. Yes, really.",
+        "title": "Parade mode",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "When fire breaks out on an offshore platform, fireboats race in and pump seawater onto it from every angle. The Splashdown 3000 packs four roof monitors that throw 40,000 gallons a minute, enough to make a burning platform reconsider its life choices.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "On calm days, it doubles as the most impressive harbor welcome display you’ve ever seen. Your city will want one for parades.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "44",
+    "stock_status": "made_to_order",
+    "shipping_note": "Sails to you, spraying.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "opportunity-knocks-splashdown-3000-fireboat",
+  "path": null,
+  "full_slug": "shop/vessels/opportunity-knocks-splashdown-3000-fireboat",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169191791953,
+    "uuid": "107d6b84-3ad8-46a4-a103-9ff2effb4a49",
+    "name": "Ships & Tankers",
+    "slug": "vessels",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169191791953,
+      "name": "Ships & Tankers",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "vessels",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -70,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

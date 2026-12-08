@@ -1,0 +1,166 @@
+{
+  "name": "Thermoskin Cool Customer Ice-Pack Cooling Vest",
+  "parent_id": 240169188707661,
+  "group_id": "b5459a38-0ba2-4a6e-b981-4c57dd3a8231",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169282063853,
+  "uuid": "195a8363-dbeb-497f-a320-bc5347fc906a",
+  "is_folder": false,
+  "content": {
+    "_uid": "cdf0e4c3-6eff-4912-adac-fe857e7eb462",
+    "badge": "",
+    "brand": "214e4cbe-8ffc-4742-b4f5-c46e848f909d",
+    "image": {
+      "id": 240169036381481,
+      "alt": "Cartoon illustration of a cooling vest with blue ice packs in its pockets, with a starburst sticker that reads “STAY COOL, STAY CUTE”",
+      "name": "",
+      "focus": "",
+      "title": "Thermoskin Cool Customer Ice-Pack Cooling Vest",
+      "filename": "https://a.storyblok.com/f/296484495414277/c8c7f8c2a4/thermoskin-cool-customer-ice-pack-cooling-vest.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "189",
+    "specs": [
+      {
+        "_uid": "a9ed6303-843f-4a4c-a207-0f6713d4a492",
+        "label": "Packs",
+        "value": "8",
+        "component": "spec"
+      },
+      {
+        "_uid": "a0f3e29f-585f-4773-ab1d-308704259b4a",
+        "label": "Cooling temperature",
+        "value": "58°F",
+        "component": "spec"
+      },
+      {
+        "_uid": "a168e898-e562-4946-a971-2eb13223599d",
+        "label": "Duration",
+        "value": "Up to 3 hours",
+        "component": "spec"
+      },
+      {
+        "_uid": "366f8eab-4003-4947-a884-9497261a5f2d",
+        "label": "Coolness",
+        "value": "Considerable",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.6",
+    "tagline": "Wear it under your suit. Stay cooler than the situation.",
+    "component": "product",
+    "fine_print": "Do not eat the cooling packs. They are not freeze pops.",
+    "highlights": [
+      {
+        "_uid": "a6cbd90f-2be5-416b-a744-55b5ea683648",
+        "text": "Eight packs hold 58°F for up to three hours.",
+        "title": "Phase-change packs",
+        "component": "highlight"
+      },
+      {
+        "_uid": "b35ad65e-f295-486e-aab3-453f7039ff68",
+        "text": "Slim enough to wear under a proximity suit.",
+        "title": "Low profile",
+        "component": "highlight"
+      },
+      {
+        "_uid": "f24a332c-311e-4178-a8b5-95e4750f6955",
+        "text": "Re-freeze the packs in 20 minutes in ice water.",
+        "title": "Quick recharge",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Working near a well fire in the desert sun means your body is fighting heat from every direction. The Cool Customer is a lightweight vest with pockets for eight phase-change cooling packs that stay at a crisp 58°F for up to three hours.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "It fits under proximity suits and coveralls, and the packs recharge in a freezer or a bucket of ice water. Your core stays cool. Your attitude stays even cooler.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "744",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships in 1–2 days with the packs frozen solid (in theory).",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "thermoskin-cool-customer-ice-pack-cooling-vest",
+  "path": null,
+  "full_slug": "shop/protective-gear/thermoskin-cool-customer-ice-pack-cooling-vest",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169188707661,
+    "uuid": "11b1c44a-fd6a-4231-8ab4-38eb517a8787",
+    "name": "Protective Gear & Apparel",
+    "slug": "protective-gear",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169188707661,
+      "name": "Protective Gear & Apparel",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "protective-gear",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -130,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

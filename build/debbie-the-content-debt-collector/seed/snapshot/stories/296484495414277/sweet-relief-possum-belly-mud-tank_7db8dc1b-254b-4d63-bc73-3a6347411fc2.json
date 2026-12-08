@@ -1,0 +1,166 @@
+{
+  "name": "Sweet Relief Possum Belly Mud Tank",
+  "parent_id": 240169189236046,
+  "group_id": "fc349913-6026-4590-9d6b-c1a9591cdfd6",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169273863649,
+  "uuid": "7db8dc1b-254b-4d63-bc73-3a6347411fc2",
+  "is_folder": false,
+  "content": {
+    "_uid": "10fbe1a0-873a-48b1-a085-08c1f46e7da3",
+    "badge": "",
+    "brand": "77a43239-96cc-4fc1-a6f6-ffca5d5fe119",
+    "image": {
+      "id": 240169003580701,
+      "alt": "Cartoon illustration of a steel mud tank with a cute possum stamped on the side, with a starburst sticker that reads “NO POSSUMS WERE HARMED”",
+      "name": "",
+      "focus": "",
+      "title": "Sweet Relief Possum Belly Mud Tank",
+      "filename": "https://a.storyblok.com/f/296484495414277/e3148e3405/sweet-relief-possum-belly-mud-tank.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "56000",
+    "specs": [
+      {
+        "_uid": "a2368848-9b4d-42ed-a519-ad07320554b9",
+        "label": "Capacity",
+        "value": "120 bbl",
+        "component": "spec"
+      },
+      {
+        "_uid": "065b1bd6-a4b0-4b52-a057-dea9481b5f68",
+        "label": "Material",
+        "value": "¼\" carbon steel",
+        "component": "spec"
+      },
+      {
+        "_uid": "c40de948-53b2-4626-a1fd-24bfe8b78c43",
+        "label": "Length",
+        "value": "20 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "e8f6a474-ec84-4085-ab77-f2b450bfc404",
+        "label": "Possums",
+        "value": "0 (1 surprised)",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.3",
+    "tagline": "No possums were harmed. One was mildly surprised.",
+    "component": "product",
+    "fine_print": "If you find a possum in your tank, please call wildlife services, not us.",
+    "highlights": [
+      {
+        "_uid": "ba609fac-75d1-440a-aca2-278e4b043eeb",
+        "text": "Built to handle tons of abrasive mud every hour.",
+        "title": "Heavy-gauge steel",
+        "component": "highlight"
+      },
+      {
+        "_uid": "88440d6e-0893-464a-acfc-f63ad69a048b",
+        "text": "A wide access door for easy mucking out.",
+        "title": "Quick-clean hatch",
+        "component": "highlight"
+      },
+      {
+        "_uid": "4cb88161-eac5-49cf-a1c8-7afdfba1cd43",
+        "text": "Stamped proudly on both sides. Collect them all.",
+        "title": "Possum logo",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The possum belly is the tank at the start of a rig’s mud system, where drilling mud coming back from the well lands first before it’s cleaned and pumped back down. It bulges at the bottom like a possum’s tummy, hence the name.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Ours is built from thick, corrosion-resistant steel with a removable screen and a cute little possum stamped on the side. It’s tough, it’s practical and it’s adorable.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "39",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships on a flatbed. Possums, please stand clear.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "sweet-relief-possum-belly-mud-tank",
+  "path": null,
+  "full_slug": "shop/rigs/sweet-relief-possum-belly-mud-tank",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169189236046,
+    "uuid": "e0b87396-49c5-4876-91fc-6d39e2271899",
+    "name": "Rigs & Relief Wells",
+    "slug": "rigs",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169189236046,
+      "name": "Rigs & Relief Wells",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "rigs",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -80,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

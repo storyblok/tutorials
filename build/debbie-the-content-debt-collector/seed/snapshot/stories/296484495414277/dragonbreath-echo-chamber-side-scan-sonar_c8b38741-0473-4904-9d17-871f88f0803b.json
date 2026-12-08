@@ -1,0 +1,166 @@
+{
+  "name": "Dragonbreath Echo Chamber Side-Scan Sonar Towfish",
+  "parent_id": 240169191816530,
+  "group_id": "ed95fe73-214e-4dd3-8440-e5bbd395cdb1",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169230224794,
+  "uuid": "c8b38741-0473-4904-9d17-871f88f0803b",
+  "is_folder": false,
+  "content": {
+    "_uid": "d8603123-73d6-4b50-a4ba-a3203897da6e",
+    "badge": "",
+    "brand": "b48a728b-9fa8-427c-bce8-3747852082fa",
+    "image": {
+      "id": 240168648064148,
+      "alt": "Cartoon illustration of a torpedo-shaped sonar towfish on a tow cable, with a starburst sticker that reads “FINDS LEAKS & CAR KEYS”",
+      "name": "",
+      "focus": "",
+      "title": "Dragonbreath Echo Chamber Side-Scan Sonar Towfish",
+      "filename": "https://a.storyblok.com/f/296484495414277/ac3c666319/dragonbreath-echo-chamber-side-scan-sonar.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "65000",
+    "specs": [
+      {
+        "_uid": "5246bffd-27a0-49f3-a2ab-17edb162517d",
+        "label": "Range",
+        "value": "300 ft per side",
+        "component": "spec"
+      },
+      {
+        "_uid": "ff3ed1d9-8d31-4233-a678-633f451e5f6e",
+        "label": "Frequency",
+        "value": "300/900 kHz",
+        "component": "spec"
+      },
+      {
+        "_uid": "a92b1fb4-5105-4df1-ae2e-b8b17eecd703",
+        "label": "Tow speed",
+        "value": "2–6 knots",
+        "component": "spec"
+      },
+      {
+        "_uid": "dd747fa0-bf5e-4a29-a87f-c74339f27153",
+        "label": "Car keys found",
+        "value": "1 set",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.6",
+    "tagline": "Sees the seafloor in sound. Hears the leak before you do.",
+    "component": "product",
+    "fine_print": "Not designed for chatting with whales. Whales do not enjoy sonar small talk.",
+    "highlights": [
+      {
+        "_uid": "abc10078-3d4d-49a2-a755-4a0c3adacad6",
+        "text": "Wide-area search at low frequency, crisp detail at high.",
+        "title": "Dual frequency",
+        "component": "highlight"
+      },
+      {
+        "_uid": "ebcdfc37-913d-4321-a34d-a53aaef61f09",
+        "text": "Spots rising bubbles and oil droplets in the water column.",
+        "title": "Plume detection",
+        "component": "highlight"
+      },
+      {
+        "_uid": "efdd040f-f86f-4851-a6a1-bfa943fd5701",
+        "text": "A sleek towfish that looks fast even while sitting on a shelf.",
+        "title": "Torpedo chic",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Side-scan sonar is towed behind a boat and sweeps sound across the seafloor, building a detailed picture of everything down there: pipelines, debris, wrecks and bubbling plumes of leaking gas.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Echo Chamber produces crisp images out to 300 feet on each side. Our engineers swear it once found a set of car keys at the bottom of a lake. Nobody has claimed the keys.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "71",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships with 500 ft of tow cable.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "dragonbreath-echo-chamber-side-scan-sonar",
+  "path": null,
+  "full_slug": "shop/subsea/dragonbreath-echo-chamber-side-scan-sonar",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169191816530,
+    "uuid": "f5d1427e-f3c4-43a0-be65-69f50eab8d58",
+    "name": "Subsea & Submersibles",
+    "slug": "subsea",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169191816530,
+      "name": "Subsea & Submersibles",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "subsea",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -20,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

@@ -1,0 +1,166 @@
+{
+  "name": "Tankerella “Drill Sergeant” Dynamic-Positioning Drillship",
+  "parent_id": 240169189236046,
+  "group_id": "fce4f39a-b5db-4102-80b8-3b62ac7da3af",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169279479275,
+  "uuid": "1db97b0c-647f-439a-84a8-c26880260b22",
+  "is_folder": false,
+  "content": {
+    "_uid": "0b7b95bb-795b-4c6d-abbe-6f42efb8f0d6",
+    "badge": "",
+    "brand": "dd7be6a7-07db-4003-97a8-b2a70ed695ca",
+    "image": {
+      "id": 240169015860514,
+      "alt": "Cartoon illustration of a drillship with a derrick in the middle of its deck, with a starburst sticker that reads “DROP AND DRILL 20,000!”",
+      "name": "",
+      "focus": "",
+      "title": "Tankerella “Drill Sergeant” Dynamic-Positioning Drillship",
+      "filename": "https://a.storyblok.com/f/296484495414277/12da202372/tankerella-drill-sergeant-drillship.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "640000000",
+    "specs": [
+      {
+        "_uid": "67a36462-2cf2-449f-aac9-655ca3881fb6",
+        "label": "Length",
+        "value": "750 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "fcabfcf7-5861-4d94-abd9-18b9038546e0",
+        "label": "Water depth",
+        "value": "12,000 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "f4315490-9481-48cf-a713-b79f065854e7",
+        "label": "Crew",
+        "value": "210",
+        "component": "spec"
+      },
+      {
+        "_uid": "211d6875-02a1-4f8d-a55d-fb11cea168f7",
+        "label": "Pastel finishes",
+        "value": "7",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.7",
+    "tagline": "A ship with a derrick in the middle and a very loud voice.",
+    "component": "product",
+    "fine_print": "Morning announcements cannot be disabled. The Sergeant does not negotiate.",
+    "highlights": [
+      {
+        "_uid": "9f031668-611e-4bcb-ae7a-14a6b45d6d17",
+        "text": "Drills in up to 12,000 ft of water.",
+        "title": "Ultra-deep-water capable",
+        "component": "highlight"
+      },
+      {
+        "_uid": "b3dcd474-1d8f-489c-aad1-5ac94e2f33dc",
+        "text": "Holds position within a few feet, even in a storm.",
+        "title": "Six thrusters",
+        "component": "highlight"
+      },
+      {
+        "_uid": "abf3604a-da36-4d69-a5bb-b4192d10de13",
+        "text": "Wakes the crew with inspiring quotes. The volume knob is welded at 10.",
+        "title": "Motivational PA",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "A drillship is exactly what it sounds like: a ship with a complete drilling rig in the middle, able to sail to a site and start drilling in ultra-deep water. They’re a top choice for relief wells far offshore.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Drill Sergeant holds position over the well using satellite navigation and six thrusters, drills in up to 12,000 feet of water and barks motivational quotes over the PA system every morning.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "9",
+    "stock_status": "made_to_order",
+    "shipping_note": "Sails to you. Bring a big bow.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "tankerella-drill-sergeant-drillship",
+  "path": null,
+  "full_slug": "shop/rigs/tankerella-drill-sergeant-drillship",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169189236046,
+    "uuid": "e0b87396-49c5-4876-91fc-6d39e2271899",
+    "name": "Rigs & Relief Wells",
+    "slug": "rigs",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169189236046,
+      "name": "Rigs & Relief Wells",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "rigs",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -140,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

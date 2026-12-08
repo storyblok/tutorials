@@ -1,0 +1,103 @@
+{
+  "name": "Captain Lid’s Hat Emporium for Wells",
+  "parent_id": 240169184296258,
+  "group_id": "8c38cf18-9216-4159-8c9a-9755191dd0e5",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169195973978,
+  "uuid": "27badcdf-09cf-4750-a111-ef30a2a106e2",
+  "is_folder": false,
+  "content": {
+    "_uid": "63037319-ab04-4a8d-a6ac-4c7aa3b7410a",
+    "logo": {
+      "id": 240168765824200,
+      "alt": "Captain Lid’s Hat Emporium for Wells logo: a round emblem with a giant top hat with a pipe coming out of the crown, next to the brand name and the slogan “Every well deserves a hat.”",
+      "name": "",
+      "focus": "",
+      "title": "Captain Lid’s Hat Emporium for Wells logo",
+      "filename": "https://a.storyblok.com/f/296484495414277/c911e756f2/logo-captain-lid.png",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "slogan": "Every well deserves a hat.",
+    "founded": "1958, as a regular hat shop. It pivoted.",
+    "component": "brand",
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Captain Lid started out making fedoras for oilmen. Then one day a well needed a hat more than the oilmen did. Six decades later, we make the world’s finest capping stacks, containment domes and top hats for wells of every size and temperament.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Our promise: if it gushes, we’ll find a hat that fits. Custom embroidery is available on all models over 40 tons.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "headquarters": "Port Fourchon, Louisiana"
+  },
+  "published": true,
+  "slug": "captain-lid",
+  "path": null,
+  "full_slug": "brands/captain-lid",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169184296258,
+    "uuid": "a0d8fb77-a24c-4dee-9195-d5b912d3f6bd",
+    "name": "Brands",
+    "slug": "brands",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184296258,
+      "name": "Brands",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "brands",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -10,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

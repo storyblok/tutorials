@@ -1,0 +1,166 @@
+{
+  "name": "Kaboomsworth Oxygen Thief Snuffing Charge",
+  "parent_id": 240169187757385,
+  "group_id": "19ae2b23-34c5-48e6-9cc5-68c67e3e4830",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169232866718,
+  "uuid": "09c0e33b-364c-4b0b-a572-c1a0b7fc95f9",
+  "is_folder": false,
+  "content": {
+    "_uid": "75e3aed8-f819-4abc-a808-375acb9c02d4",
+    "badge": "limited",
+    "brand": "42ec667e-3134-4041-84c7-d629f9548add",
+    "image": {
+      "id": 240168720755893,
+      "alt": "Cartoon illustration of a bundle of three red explosive sticks with a lit, sparking fuse, with a starburst sticker that reads “STEALS 100% OF THE OXYGEN”",
+      "name": "",
+      "focus": "",
+      "title": "Kaboomsworth Oxygen Thief Snuffing Charge",
+      "filename": "https://a.storyblok.com/f/296484495414277/0de7223751/kaboomsworth-oxygen-thief-snuffing-charge.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "8750",
+    "specs": [
+      {
+        "_uid": "6a77b4f6-f81d-428c-a9fb-46e5ae529700",
+        "label": "Pack size",
+        "value": "Multipack of 1",
+        "component": "spec"
+      },
+      {
+        "_uid": "62770938-2e72-4e46-a30d-8c6c6ae15fb0",
+        "label": "Delivery method",
+        "value": "80 ft boom, or a very long stick",
+        "component": "spec"
+      },
+      {
+        "_uid": "6ed746dc-b615-4012-a71a-26e9cb0acf06",
+        "label": "Clearance",
+        "value": "Licensed professionals only",
+        "component": "spec"
+      },
+      {
+        "_uid": "9c737a22-44a6-45f2-a83c-337a1d82cacf",
+        "label": "Bang",
+        "value": "Considerable",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.5",
+    "tagline": "It’s not arson if it’s the exact opposite of arson.",
+    "component": "product",
+    "fine_print": "For licensed professional use only. Absolutely do not try this at home, at work or at a gender reveal.",
+    "highlights": [
+      {
+        "_uid": "e08051fb-c501-4134-a3a0-ff25717d34d3",
+        "text": "The blast starves the flame so fast it forgets it was ever a fire.",
+        "title": "Instant oxygen theft",
+        "component": "highlight"
+      },
+      {
+        "_uid": "1d0f6b5d-25d7-40e3-ab32-e05647480f7a",
+        "text": "Clamps onto the end of any long-reach boom wagon for delivery from a respectful distance.",
+        "title": "Boom-mount ready",
+        "component": "highlight"
+      },
+      {
+        "_uid": "e2009fb0-72c8-4099-a252-ed5d89fb9e14",
+        "text": "Arrives looking like a fancy watch. Is not a fancy watch.",
+        "title": "Velvet-lined crate",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Oxygen Thief brings the old-school wellhead firefighter’s favorite trick into the modern age. A charge is carried to the flame on a long boom and detonated, and the blast gobbles up the oxygen around the well in a split second. No oxygen, no fire. Ta-da!",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Every charge is hand-packed by our Precision Poof team and ships in a velvet-lined crate. Sold exclusively to licensed blowout specialists with all 47 permits and a very calm demeanor.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "63",
+    "stock_status": "low_stock",
+    "shipping_note": "Ships by armored courier. Signature, ID and a deep breath required.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "kaboomsworth-oxygen-thief-snuffing-charge",
+  "path": null,
+  "full_slug": "shop/fire-suppression/kaboomsworth-oxygen-thief-snuffing-charge",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169187757385,
+    "uuid": "5a23f7dc-efc8-4422-a2c3-43632027b804",
+    "name": "Fire Suppression",
+    "slug": "fire-suppression",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169187757385,
+      "name": "Fire Suppression",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "fire-suppression",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -50,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

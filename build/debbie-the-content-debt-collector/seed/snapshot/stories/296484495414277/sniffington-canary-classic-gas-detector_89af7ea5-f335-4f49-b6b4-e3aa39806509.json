@@ -1,0 +1,166 @@
+{
+  "name": "Sniffington Canary Classic Gas Detector (No Real Bird)",
+  "parent_id": 240169192553812,
+  "group_id": "21b0e414-92e2-492c-84f0-74fbec293b97",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169267146198,
+  "uuid": "89af7ea5-f335-4f49-b6b4-e3aa39806509",
+  "is_folder": false,
+  "content": {
+    "_uid": "0bae0c9d-ef6a-4531-a112-592b6e65dde7",
+    "badge": "new",
+    "brand": "68d80b9e-466d-469c-b2af-eb0841f563e6",
+    "image": {
+      "id": 240168962600211,
+      "alt": "Cartoon illustration of a yellow robot canary on a perch inside a birdcage, with a starburst sticker that reads “100% BIRD-FREE”",
+      "name": "",
+      "focus": "",
+      "title": "Sniffington Canary Classic Gas Detector (No Real Bird)",
+      "filename": "https://a.storyblok.com/f/296484495414277/b6bfb58a3b/sniffington-canary-classic-gas-detector.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "149",
+    "specs": [
+      {
+        "_uid": "990ddb42-3f03-4362-acd3-c44071a67ffd",
+        "label": "Gases",
+        "value": "CO, LEL",
+        "component": "spec"
+      },
+      {
+        "_uid": "a6af2994-053c-4412-a6b4-b8b5e61f15dc",
+        "label": "Battery life",
+        "value": "1 year",
+        "component": "spec"
+      },
+      {
+        "_uid": "9030de07-14eb-483e-af58-5742f2dc5a45",
+        "label": "Chirp interval",
+        "value": "30 s",
+        "component": "spec"
+      },
+      {
+        "_uid": "eb5ffa06-2833-4fd8-ac41-ccc707dfff17",
+        "label": "Birds",
+        "value": "0",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.6",
+    "tagline": "Sings while the air is safe. Stops when it isn’t. No birds harmed.",
+    "component": "product",
+    "fine_print": "Not a toy, not a pet. Do not feed. Do not teach it words.",
+    "highlights": [
+      {
+        "_uid": "2e0705bc-14ed-4883-aff9-026b393ae228",
+        "text": "Chirps when it’s safe, goes quiet and flashes when it’s not, just like the old days.",
+        "title": "Old-school alarm logic",
+        "component": "highlight"
+      },
+      {
+        "_uid": "419dd5a5-ef54-40dd-af0c-b4e8811ec305",
+        "text": "Electronic sensors with a 5-year life.",
+        "title": "CO and flammable gas sensors",
+        "component": "highlight"
+      },
+      {
+        "_uid": "2cf8b71d-a9f0-4be7-ae38-9dae871e1784",
+        "text": "Zero canaries used, harmed or inconvenienced.",
+        "title": "No real birds",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Miners once carried real canaries underground to warn them about bad air, which was very bad news for the canaries. The Canary Classic replaces the bird with modern electronic sensors housed in an adorable little yellow robot bird.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "It chirps gently every 30 seconds while the air is fine and goes silent, flashing red, when it detects carbon monoxide or flammable gas. Perfect for workshops, cabins and anyone who misses birdsong.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "1910",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships in a tiny birdcage gift box.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "sniffington-canary-classic-gas-detector",
+  "path": null,
+  "full_slug": "shop/detection/sniffington-canary-classic-gas-detector",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169192553812,
+    "uuid": "ec85edfe-e16e-4d99-8048-890e89b7749c",
+    "name": "Detection & Monitoring",
+    "slug": "detection",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169192553812,
+      "name": "Detection & Monitoring",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "detection",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -140,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

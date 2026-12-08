@@ -1,0 +1,166 @@
+{
+  "name": "Dopey Pete’s “Polite Refusal” Snubbing Unit",
+  "parent_id": 240169188703564,
+  "group_id": "a3567022-1f28-4ff5-89a6-8f81f3e759c3",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169213816188,
+  "uuid": "a78da248-9ddb-4b08-8a80-58affbead5d8",
+  "is_folder": false,
+  "content": {
+    "_uid": "e42003ff-c660-4460-adbe-b4e255eb27ac",
+    "badge": "",
+    "brand": "a774e71a-8733-41c3-a027-27d053a2a701",
+    "image": {
+      "id": 240168642870418,
+      "alt": "Cartoon illustration of a snubbing unit with a work basket on top of a wellhead, with a starburst sticker that reads “PUSHES PIPE POLITELY”",
+      "name": "",
+      "focus": "",
+      "title": "Dopey Pete’s “Polite Refusal” Snubbing Unit",
+      "filename": "https://a.storyblok.com/f/296484495414277/acfc22bd7a/dopey-petes-polite-refusal-snubbing-unit.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "3850000",
+    "specs": [
+      {
+        "_uid": "e049c132-2d17-4a87-a58f-c0ff02195d11",
+        "label": "Snub force",
+        "value": "600,000 lb",
+        "component": "spec"
+      },
+      {
+        "_uid": "31408f1c-079d-40a6-ace7-b72ed224a9bd",
+        "label": "Max pressure",
+        "value": "10,000 psi",
+        "component": "spec"
+      },
+      {
+        "_uid": "dd96c475-eb3d-4a0b-a085-87419ad67779",
+        "label": "Pipe range",
+        "value": "1\" to 7\"",
+        "component": "spec"
+      },
+      {
+        "_uid": "43e68874-2f61-4572-a00a-b2e0fac7a451",
+        "label": "Manners",
+        "value": "Excellent",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.5",
+    "tagline": "Pushes pipe into a well that’s pushing back. Politely.",
+    "component": "product",
+    "fine_print": "Please do not use the Polite Refusal to settle arguments.",
+    "highlights": [
+      {
+        "_uid": "6d0300fd-971a-42d8-a41c-4935e31161bd",
+        "text": "Pushes pipe in against serious well pressure.",
+        "title": "600,000 lb snub force",
+        "component": "highlight"
+      },
+      {
+        "_uid": "deda3e7c-36d4-4692-af8b-822844f20dab",
+        "text": "A secure platform up top where the crew operates the unit.",
+        "title": "Work basket",
+        "component": "highlight"
+      },
+      {
+        "_uid": "8749672e-0991-4d56-acef-2270c7909333",
+        "text": "It insists, but nicely.",
+        "title": "Etiquette mode",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "A snubbing unit forces pipe down into a live, pressurized well that really doesn’t want it there. It’s one of the cleverest pieces of kit in well control, because it lets crews work on a well without killing it first.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Polite Refusal uses hydraulic jacks and gripping slips to push pipe with up to 600,000 pounds of force while the well says “no thank you.” The Polite Refusal says “oh, I insist.”",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "34",
+    "stock_status": "made_to_order",
+    "shipping_note": "Made to order. Ships with a thank-you card.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "dopey-petes-polite-refusal-snubbing-unit",
+  "path": null,
+  "full_slug": "shop/heavy-machinery/dopey-petes-polite-refusal-snubbing-unit",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169188703564,
+    "uuid": "f0832e43-db8f-4795-9cfd-ae730d433a4c",
+    "name": "Heavy Machinery",
+    "slug": "heavy-machinery",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169188703564,
+      "name": "Heavy Machinery",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "heavy-machinery",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -10,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

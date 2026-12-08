@@ -1,0 +1,166 @@
+{
+  "name": "Kraken Kuddle Snuggle-Bot 5000 Work-Class ROV",
+  "parent_id": 240169191816530,
+  "group_id": "3caf8613-5ddb-44f4-9cb2-a97123da5b5f",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169245212081,
+  "uuid": "b7774efa-8db8-445e-9b05-929b176b60ab",
+  "is_folder": false,
+  "content": {
+    "_uid": "c6aabe44-5a09-4d85-a22f-82524c518fd7",
+    "badge": "bestseller",
+    "brand": "e6c2a926-604c-4a03-807a-b3e68ba0cfa6",
+    "image": {
+      "id": 240168761633988,
+      "alt": "Cartoon illustration of a yellow underwater robot with thrusters, a camera and two claw arms, with a starburst sticker that reads “HUGS AT 10,000 FT”",
+      "name": "",
+      "focus": "",
+      "title": "Kraken Kuddle Snuggle-Bot 5000 Work-Class ROV",
+      "filename": "https://a.storyblok.com/f/296484495414277/c2eb9be393/kraken-kuddle-snuggle-bot-5000-work-class-rov.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "3400000",
+    "specs": [
+      {
+        "_uid": "f9d3409e-28e7-4f40-af4d-6e7a5ef98f50",
+        "label": "Depth rating",
+        "value": "10,000 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "44b4a1c1-7067-45ed-abc6-fe3e3da47306",
+        "label": "Power",
+        "value": "200 hp hydraulic",
+        "component": "spec"
+      },
+      {
+        "_uid": "3f5e62bd-9a72-4c44-a553-12dd85de889c",
+        "label": "Arms",
+        "value": "2 × 7-function",
+        "component": "spec"
+      },
+      {
+        "_uid": "e56dfbc8-4060-49ea-a931-b30208a004a9",
+        "label": "Hugs",
+        "value": "Unlimited",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.8",
+    "tagline": "A subsea robot with two strong arms and one big heart.",
+    "component": "product",
+    "fine_print": "Hug mode is for morale only. Please don’t hug valves that are under pressure.",
+    "highlights": [
+      {
+        "_uid": "96f8abad-2f86-4020-aaa2-593183ba3113",
+        "text": "Goes where sunlight, fish and most hopes give up.",
+        "title": "10,000 ft depth rating",
+        "component": "highlight"
+      },
+      {
+        "_uid": "28ca4374-4a88-4bd3-a798-e020c8fbe559",
+        "text": "Seven functions each: strong enough to turn a stuck valve, gentle enough to hold an egg.",
+        "title": "Dual manipulator arms",
+        "component": "highlight"
+      },
+      {
+        "_uid": "703ea53a-bb06-4276-a3c3-cb66b0f962ad",
+        "text": "A pre-programmed embrace for wellheads having a hard day.",
+        "title": "Hug mode",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Work-class ROVs are the unsung heroes of deep-water blowouts. They turn valves, cut pipe, inject chemicals and bolt capping stacks into place, all while a pilot steers them from a comfy chair on a ship a mile or more above.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Snuggle-Bot 5000 dives to 10,000 feet, packs two seven-function manipulator arms and greets every wellhead with a gentle, reassuring squeeze. Robots can’t feel love. This one comes close.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "156",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships with a tether management system and a plush toy version.",
+    "compare_at_price": "3900000"
+  },
+  "published": true,
+  "slug": "kraken-kuddle-snuggle-bot-5000-work-class-rov",
+  "path": null,
+  "full_slug": "shop/subsea/kraken-kuddle-snuggle-bot-5000-work-class-rov",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169191816530,
+    "uuid": "f5d1427e-f3c4-43a0-be65-69f50eab8d58",
+    "name": "Subsea & Submersibles",
+    "slug": "subsea",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169191816530,
+      "name": "Subsea & Submersibles",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "subsea",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -120,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

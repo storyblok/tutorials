@@ -1,0 +1,166 @@
+{
+  "name": "O Tannenbaum Gate Expectations 6\" Valve",
+  "parent_id": 240169187757384,
+  "group_id": "b87cd9df-b703-46fa-a0ab-10c74e5be272",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169249230265,
+  "uuid": "a7274af6-6b00-43cd-b555-96f18fa2a97f",
+  "is_folder": false,
+  "content": {
+    "_uid": "c82916ac-3a93-4784-a188-fb45122b173d",
+    "badge": "",
+    "brand": "63b470f3-960f-4aca-a581-1b8bf54d19ff",
+    "image": {
+      "id": 240168859954413,
+      "alt": "Cartoon illustration of a gate valve with a big handwheel, with a starburst sticker that reads “IT WAS THE BEST OF VALVES”",
+      "name": "",
+      "focus": "",
+      "title": "O Tannenbaum Gate Expectations 6\" Valve",
+      "filename": "https://a.storyblok.com/f/296484495414277/9b4474e31f/o-tannenbaum-gate-expectations-6-inch-valve.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "1450",
+    "specs": [
+      {
+        "_uid": "37541a36-a450-467d-a14e-950a9eba1b31",
+        "label": "Size",
+        "value": "6\"",
+        "component": "spec"
+      },
+      {
+        "_uid": "bf9da8ce-a1a1-40af-ae18-df989e6dd792",
+        "label": "Pressure rating",
+        "value": "5,000 psi",
+        "component": "spec"
+      },
+      {
+        "_uid": "ee7853f5-a182-475b-ad87-87e45c9c052d",
+        "label": "Body",
+        "value": "Forged carbon steel",
+        "component": "spec"
+      },
+      {
+        "_uid": "c9ee86c0-98f0-4103-a350-67863bc0a9aa",
+        "label": "Literary references",
+        "value": "2",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.7",
+    "tagline": "It was the best of valves, it was the best of valves.",
+    "component": "product",
+    "fine_print": "Valve does not contain the novel. Novel sold separately at bookstores.",
+    "highlights": [
+      {
+        "_uid": "773581cd-893f-4fe8-ae03-a766ee87a9fa",
+        "text": "No restrictions, no pressure drop, no drama.",
+        "title": "Full-bore design",
+        "component": "highlight"
+      },
+      {
+        "_uid": "d49cd115-7743-4662-aad0-92787db48d2c",
+        "text": "Rated to 5,000 psi and tested with nitrogen.",
+        "title": "Forged steel body",
+        "component": "highlight"
+      },
+      {
+        "_uid": "48ba9134-80b3-4b62-a02e-3ac5c96e2ac4",
+        "text": "Opens and closes with one hand. Very satisfying.",
+        "title": "Buttery handwheel",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "A great valve opens smoothly, closes tightly and never, ever surprises you. Gate Expectations is a 6-inch forged steel gate valve with a full-bore design and a big, satisfying handwheel that turns like butter.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "It’s rated to 5,000 psi and tested with nitrogen before it leaves the factory, so it lives up to every expectation you’ve ever had. Please, sir, may we have another?",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "288",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships in 2 days. Complimentary bookmark included.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "o-tannenbaum-gate-expectations-6-inch-valve",
+  "path": null,
+  "full_slug": "shop/hand-tools/o-tannenbaum-gate-expectations-6-inch-valve",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169187757384,
+    "uuid": "a078f78b-bd3b-4113-9b70-51ab59ee16d5",
+    "name": "Hand Tools & Pipes",
+    "slug": "hand-tools",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169187757384,
+      "name": "Hand Tools & Pipes",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "hand-tools",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -50,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

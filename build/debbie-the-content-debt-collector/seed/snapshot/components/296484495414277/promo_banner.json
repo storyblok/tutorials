@@ -1,0 +1,52 @@
+{
+  "name": "promo_banner",
+  "display_name": "Promo banner",
+  "description": null,
+  "created_at": "2026-11-10T14:47:53.827Z",
+  "updated_at": "2026-11-10T14:47:53.827Z",
+  "id": 240158612805713,
+  "schema": {
+    "headline": {
+      "type": "text",
+      "pos": 0,
+      "required": true,
+      "id": "K5dlLeJ-SUGMfoEGkAVbpw"
+    },
+    "intro": {
+      "type": "textarea",
+      "pos": 1,
+      "id": "eHDbAhd-QA-qLD9N_cDhCw"
+    },
+    "code": {
+      "type": "text",
+      "pos": 2,
+      "description": "Discount code shown in the banner",
+      "id": "vIxPkNL3RH2z0pK4XbbADA"
+    },
+    "button_label": {
+      "type": "text",
+      "pos": 3,
+      "id": "nUVfisdFSqiq9rZUKhsJ3Q"
+    },
+    "button_link": {
+      "type": "multilink",
+      "pos": 4,
+      "id": "m6Xov8jJRzKnZzwQsch8tQ"
+    }
+  },
+  "image": null,
+  "preview_field": null,
+  "is_root": false,
+  "preview_tmpl": null,
+  "is_nestable": true,
+  "all_presets": [],
+  "preset_id": null,
+  "real_name": "Promo banner",
+  "component_group_uuid": null,
+  "color": null,
+  "icon": null,
+  "internal_tags_list": [],
+  "internal_tag_ids": [],
+  "content_type_asset_preview": null,
+  "metadata": {}
+}

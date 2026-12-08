@@ -1,0 +1,166 @@
+{
+  "name": "Tsunami-in-a-Box 9000 Wellhead Water Cannon",
+  "parent_id": 240169187757385,
+  "group_id": "a0ba4087-c91a-4131-91c8-a56ad9d0e584",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169282751983,
+  "uuid": "576cd476-8854-42da-80c3-7cea7b4c93bd",
+  "is_folder": false,
+  "content": {
+    "_uid": "b4ecf5c2-87c0-4c54-a4da-def8cba45e61",
+    "badge": "bestseller",
+    "brand": "e4645369-42f4-43c8-9936-26bc38dc4265",
+    "image": {
+      "id": 240169060998445,
+      "alt": "Cartoon illustration of a wellhead water cannon on a tripod blasting a jet of water, with a starburst sticker that reads “8,000 GPM OF PURE SASS”",
+      "name": "",
+      "focus": "",
+      "title": "Tsunami-in-a-Box 9000 Wellhead Water Cannon",
+      "filename": "https://a.storyblok.com/f/296484495414277/9ecf33f51a/tsunami-in-a-box-9000-water-cannon.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "14999",
+    "specs": [
+      {
+        "_uid": "f0db8448-915c-4bca-a7d2-f95dc0fdf41c",
+        "label": "Flow rate",
+        "value": "8,000 gal/min",
+        "component": "spec"
+      },
+      {
+        "_uid": "ec87acc2-5151-480d-a430-be7643cf349a",
+        "label": "Throw range",
+        "value": "340 ft (more with enthusiasm)",
+        "component": "spec"
+      },
+      {
+        "_uid": "e83536df-05a9-45da-af33-540b8f00d82d",
+        "label": "Inlet",
+        "value": "2 × 6\" Storz couplings",
+        "component": "spec"
+      },
+      {
+        "_uid": "faf09547-ce1a-4128-a52b-0bb1d85f0feb",
+        "label": "Weight",
+        "value": "412 lb",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.8",
+    "tagline": "Point it at the problem. Watch the problem leave.",
+    "component": "product",
+    "fine_print": "Do not point at pets, neighbors or neighbors’ pets. Not a pool toy, no matter how tempting.",
+    "highlights": [
+      {
+        "_uid": "cda8ff0a-b8e4-4c10-a8d0-e5240033d8ce",
+        "text": "Keeps the wellhead cool enough that your crew can work right next to it without turning into toast.",
+        "title": "Cools steel on contact",
+        "component": "highlight"
+      },
+      {
+        "_uid": "78735f80-631d-4974-ac4e-477ac653773a",
+        "text": "Aims anywhere, including at that one coworker who keeps saying “it’s not that hot.”",
+        "title": "360° swivel mount",
+        "component": "highlight"
+      },
+      {
+        "_uid": "d7927b45-4871-4ed2-a1d0-7741d1cb033d",
+        "text": "Twist from a wide fog curtain to a laser-straight jet in one satisfying click.",
+        "title": "Fog-to-jet nozzle",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Meet the water cannon that made a wellhead fire cry. The Tsunami-in-a-Box 9000 hurls 8,000 gallons of water per minute in a tight, furious stream, cooling the wellhead so your crew can walk right up and do their thing.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "It sits on a tripod, swivels 360 degrees and comes in Blazenhoff Red, because putting out fires in any other color would just feel wrong. Hook it up to a lagoon, a lake or a really ambitious garden hose and let the good times flow.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "1287",
+    "stock_status": "in_stock",
+    "shipping_note": "Free shipping. Arrives pre-soaked.",
+    "compare_at_price": "17999"
+  },
+  "published": false,
+  "slug": "tsunami-in-a-box-9000-water-cannon",
+  "path": null,
+  "full_slug": "shop/fire-suppression/tsunami-in-a-box-9000-water-cannon",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169187757385,
+    "uuid": "5a23f7dc-efc8-4422-a2c3-43632027b804",
+    "name": "Fire Suppression",
+    "slug": "fire-suppression",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169187757385,
+      "name": "Fire Suppression",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "fire-suppression",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -110,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

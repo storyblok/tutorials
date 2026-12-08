@@ -1,0 +1,103 @@
+{
+  "name": "Kaboomsworth Precision Detonations",
+  "parent_id": 240169184296258,
+  "group_id": "57999319-bc14-4f81-8393-3b4801c35c62",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169201565030,
+  "uuid": "42ec667e-3134-4041-84c7-d629f9548add",
+  "is_folder": false,
+  "content": {
+    "_uid": "26bbd348-a87b-444f-ad01-95e080ab6bd9",
+    "logo": {
+      "id": 240168790297815,
+      "alt": "Kaboomsworth Precision Detonations logo: a round emblem with a bundle of three red explosive sticks with a lit, sparking fuse, next to the brand name and the slogan “Sometimes the answer is a bigger bang.”",
+      "name": "",
+      "focus": "",
+      "title": "Kaboomsworth Precision Detonations logo",
+      "filename": "https://a.storyblok.com/f/296484495414277/587fb3ff3b/logo-kaboomsworth.png",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "slogan": "Sometimes the answer is a bigger bang.",
+    "founded": "1911",
+    "component": "brand",
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Fun fact: one of the oldest ways to put out an oil well fire is to set off an explosion right next to it. The blast gobbles up the oxygen and, poof, no more fire. Kaboomsworth has been perfecting the poof for over a century.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Our products are sold exclusively to licensed blowout professionals with all 47 permits and a very calm demeanor. Please do not try this at home. Please do not try this at your neighbor’s home either.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "headquarters": "An undisclosed and extremely remote location"
+  },
+  "published": true,
+  "slug": "kaboomsworth",
+  "path": null,
+  "full_slug": "brands/kaboomsworth",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169184296258,
+    "uuid": "a0d8fb77-a24c-4dee-9195-d5b912d3f6bd",
+    "name": "Brands",
+    "slug": "brands",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184296258,
+      "name": "Brands",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "brands",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -90,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

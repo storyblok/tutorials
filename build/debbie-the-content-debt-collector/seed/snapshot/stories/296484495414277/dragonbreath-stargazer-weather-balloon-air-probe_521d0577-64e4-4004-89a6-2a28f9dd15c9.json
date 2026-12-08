@@ -1,0 +1,166 @@
+{
+  "name": "Dragonbreath Stargazer Weather Balloon & Air Quality Probe",
+  "parent_id": 240169192553812,
+  "group_id": "2405efe7-79dd-450e-867f-006fffabf4c5",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169234361762,
+  "uuid": "521d0577-64e4-4004-89a6-2a28f9dd15c9",
+  "is_folder": false,
+  "content": {
+    "_uid": "2e393dd7-1ed7-496f-a110-5663c38d5fd6",
+    "badge": "",
+    "brand": "b48a728b-9fa8-427c-bce8-3747852082fa",
+    "image": {
+      "id": 240168671591588,
+      "alt": "Cartoon illustration of a white weather balloon carrying a probe and a folded parachute, with a starburst sticker that reads “UP, UP AND AWAY!”",
+      "name": "",
+      "focus": "",
+      "title": "Dragonbreath Stargazer Weather Balloon & Air Quality Probe",
+      "filename": "https://a.storyblok.com/f/296484495414277/7d27fc3e55/dragonbreath-stargazer-weather-balloon-air-probe.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "2200",
+    "specs": [
+      {
+        "_uid": "50cfc4ee-fa44-47ff-a5e5-26cb2a01ffe7",
+        "label": "Max altitude",
+        "value": "100,000 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "e3b0b01b-95ae-4796-a3e2-529447aebeab",
+        "label": "Flight time",
+        "value": "2 hours",
+        "component": "spec"
+      },
+      {
+        "_uid": "3092453e-12c8-4529-a79d-70350facf11e",
+        "label": "Sensors",
+        "value": "6",
+        "component": "spec"
+      },
+      {
+        "_uid": "eefba993-f2ef-4337-aa70-bf1b73d83173",
+        "label": "Parachute",
+        "value": "Orange",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.5",
+    "tagline": "Floats up through the smoke and tells you what’s in it.",
+    "component": "product",
+    "fine_print": "Launch only where permitted. Not suitable for gender reveals, birthday parties or “just to see what happens.”",
+    "highlights": [
+      {
+        "_uid": "94e5f978-1efc-4ab9-a80e-7d29aa231d17",
+        "text": "Particulates, CO, SO₂, temperature and humidity.",
+        "title": "Air quality sensors",
+        "component": "highlight"
+      },
+      {
+        "_uid": "cb995fce-2fd7-4eb6-a258-f18cee3f0676",
+        "text": "Streams to the Dragonbreath app as it climbs.",
+        "title": "Live data",
+        "component": "highlight"
+      },
+      {
+        "_uid": "3233ff60-e73c-4a8b-ac8f-baf72c8c14fc",
+        "text": "Floats back down with a GPS beacon for easy pickup.",
+        "title": "Parachute recovery",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Big oil fires send smoke miles into the sky, and knowing where it goes and what’s in it matters to everyone downwind. The Stargazer is a weather balloon with a lightweight probe that measures smoke particles, gases, temperature and wind as it rises.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Data streams to your phone in real time, and the probe floats back down on a little orange parachute. Kids think it’s the coolest thing they’ve ever seen. So do grown-ups.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "211",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships in 2 days. Helium shipped separately.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "dragonbreath-stargazer-weather-balloon-air-probe",
+  "path": null,
+  "full_slug": "shop/detection/dragonbreath-stargazer-weather-balloon-air-probe",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169192553812,
+    "uuid": "ec85edfe-e16e-4d99-8048-890e89b7749c",
+    "name": "Detection & Monitoring",
+    "slug": "detection",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169192553812,
+      "name": "Detection & Monitoring",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "detection",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -80,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

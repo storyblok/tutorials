@@ -1,0 +1,111 @@
+{
+  "name": "Detection & Monitoring",
+  "parent_id": 240169192553812,
+  "group_id": "f954e6dc-c724-428f-b4d0-a29cb5f96f9c",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169229442457,
+  "uuid": "571a4804-a24c-4109-8065-34e03ed61115",
+  "is_folder": false,
+  "content": {
+    "_uid": "33a823ec-d8af-458e-a79f-85f0805d1864",
+    "image": {
+      "id": 240168577297533,
+      "alt": "Cartoon banner showing a quadcopter drone with a camera underneath, a handheld gas detector with a green display and a red alarm light and a cute pink pipeline-inspection pig with metal bands and sensor wheels",
+      "name": "",
+      "focus": "",
+      "title": "Detection & Monitoring",
+      "filename": "https://a.storyblok.com/f/296484495414277/67768411f3/category-detection.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "tagline": "Know before it blows.",
+    "component": "category",
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Gas detectors, thermal cameras, drones, radar, pressure gauges and pipeline pigs that tell you what’s going on before it becomes a headline.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The best disaster is the one you catch early. Our detection range sniffs, sees, hears and measures everything a well might be plotting.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "published": true,
+  "slug": "detection",
+  "path": null,
+  "full_slug": "shop/detection/",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169192553812,
+    "uuid": "ec85edfe-e16e-4d99-8048-890e89b7749c",
+    "name": "Detection & Monitoring",
+    "slug": "detection",
+    "disble_fe_editor": false
+  },
+  "is_startpage": true,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169192553812,
+      "name": "Detection & Monitoring",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "detection",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -170,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

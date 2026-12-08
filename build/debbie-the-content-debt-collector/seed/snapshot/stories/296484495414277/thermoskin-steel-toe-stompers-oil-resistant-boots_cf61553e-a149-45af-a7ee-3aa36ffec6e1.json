@@ -1,0 +1,166 @@
+{
+  "name": "Thermoskin Steel-Toe Stompers Oil-Resistant Boots",
+  "parent_id": 240169188707661,
+  "group_id": "41f65cb6-28db-4b78-b58c-ddc52bb30e47",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169275346405,
+  "uuid": "cf61553e-a149-45af-a7ee-3aa36ffec6e1",
+  "is_folder": false,
+  "content": {
+    "_uid": "7ec206f4-abcd-432f-af17-0c2758c3b891",
+    "badge": "sale",
+    "brand": "214e4cbe-8ffc-4742-b4f5-c46e848f909d",
+    "image": {
+      "id": 240169069157682,
+      "alt": "Cartoon illustration of a tall steel-toe work boot with a tiny flame on the pull loop, with a starburst sticker that reads “STOMP RESPONSIBLY”",
+      "name": "",
+      "focus": "",
+      "title": "Thermoskin Steel-Toe Stompers Oil-Resistant Boots",
+      "filename": "https://a.storyblok.com/f/296484495414277/430c2d868e/thermoskin-steel-toe-stompers-oil-resistant-boots.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "239",
+    "specs": [
+      {
+        "_uid": "86c4d016-de5c-4dc2-a229-dea746373222",
+        "label": "Height",
+        "value": "12\"",
+        "component": "spec"
+      },
+      {
+        "_uid": "ef75c615-f9da-46c9-a60c-2f4e90dec40f",
+        "label": "Toe",
+        "value": "Steel, ASTM rated",
+        "component": "spec"
+      },
+      {
+        "_uid": "8e41b3e5-131e-4bd1-a38f-8f0ea200569b",
+        "label": "Outsole heat rating",
+        "value": "570°F",
+        "component": "spec"
+      },
+      {
+        "_uid": "00184a26-9047-408b-a300-e413084a48cc",
+        "label": "Sizes",
+        "value": "5 to 16",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.7",
+    "tagline": "Stomp through oil, mud and other people’s opinions.",
+    "component": "product",
+    "fine_print": "Stomping is encouraged. Kicking is not.",
+    "highlights": [
+      {
+        "_uid": "1288c22a-1d0a-4e36-a8ea-4985a8c05d95",
+        "text": "Protects against falling tools, pipe and dropped donuts.",
+        "title": "Steel toe",
+        "component": "highlight"
+      },
+      {
+        "_uid": "b781a320-597d-43f8-aa4e-8b114bc6de12",
+        "text": "Grips slick, oily surfaces and resists heat up to 570°F.",
+        "title": "Oil-resistant outsole",
+        "component": "highlight"
+      },
+      {
+        "_uid": "90611425-0fb1-43a7-a1ff-ddc08eb629fa",
+        "text": "Sealed seams keep your feet dry in mud and marsh.",
+        "title": "Waterproof",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Stompers are tall steel-toe work boots with oil- and heat-resistant rubber outsoles that grip slick rig floors and hot ground alike. They’re waterproof up to the shin and comfortable enough for 14-hour shifts.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Each boot has a reflective heel stripe for night work and a pull-on loop shaped like a tiny flame. It’s the little things.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "2215",
+    "stock_status": "in_stock",
+    "shipping_note": "Free shipping and free size exchanges.",
+    "compare_at_price": "279"
+  },
+  "published": true,
+  "slug": "thermoskin-steel-toe-stompers-oil-resistant-boots",
+  "path": null,
+  "full_slug": "shop/protective-gear/thermoskin-steel-toe-stompers-oil-resistant-boots",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169188707661,
+    "uuid": "11b1c44a-fd6a-4231-8ab4-38eb517a8787",
+    "name": "Protective Gear & Apparel",
+    "slug": "protective-gear",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169188707661,
+      "name": "Protective Gear & Apparel",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "protective-gear",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -90,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

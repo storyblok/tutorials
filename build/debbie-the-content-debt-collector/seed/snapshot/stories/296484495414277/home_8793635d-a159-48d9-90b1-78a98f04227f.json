@@ -1,0 +1,235 @@
+{
+  "name": "Home",
+  "parent_id": 0,
+  "group_id": "ba2d145d-0928-4757-93aa-756445b21f3b",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240152299606054,
+  "uuid": "8793635d-a159-48d9-90b1-78a98f04227f",
+  "is_folder": false,
+  "content": {
+    "_uid": "6e414a9c-1507-4bd2-a960-bc1a21a2c339",
+    "body": [
+      {
+        "_uid": "caa9d494-dd3f-474c-aa8f-6996ddcb1dc9",
+        "image": {
+          "id": 240168696155307,
+          "alt": "Cartoon desert at sunset: a jet-engine tank and a water cannon take on a burning oil derrick under a cloud of smoke",
+          "name": "",
+          "focus": "",
+          "title": "Desert inferno hero",
+          "filename": "https://a.storyblok.com/f/296484495414277/752e249854/hero-desert-inferno.webp",
+          "copyright": "",
+          "fieldtype": "asset",
+          "is_external_url": false
+        },
+        "intro": "Capping stacks, jet-powered fire blowers, hair booms and 97 other things you never knew you needed. Free shipping on orders over 40 tons.",
+        "headline": "When your well goes wild, go wilder.",
+        "component": "teaser",
+        "button_link": {
+          "id": "3f6c9a2e-7b1d-4e8a-9c5f-2d4b6e8a1c3f",
+          "url": "",
+          "linktype": "story",
+          "fieldtype": "multilink",
+          "cached_url": "shop/fall-blowout-sale",
+          "linktype_story": true
+        },
+        "button_label": "Shop the Fall Blowout Sale"
+      },
+      {
+        "_uid": "d57884d0-f64d-4480-a275-ef61232e7595",
+        "code": "GUSHER30",
+        "intro": "Prices so low they’re practically underground. The sale ends when the well runs dry, or on Sunday, whichever comes first.",
+        "headline": "Fall Blowout Sale: up to 30% off booms, bulldozers and more!",
+        "component": "promo_banner",
+        "button_link": {
+          "id": "d9dd5f53-9b41-4258-a8ba-9e175a23b81f",
+          "url": "",
+          "linktype": "story",
+          "fieldtype": "multilink",
+          "cached_url": "shop/",
+          "linktype_story": true
+        },
+        "button_label": "Grab the deals"
+      },
+      {
+        "_uid": "7db98f48-c346-48dc-aa77-7a92407e64fe",
+        "intro": "Whatever’s on fire, leaking or upside down, we have an aisle for it.",
+        "headline": "Shop by disaster",
+        "component": "category_grid",
+        "categories": [
+          "7058d4ea-3307-406f-a904-bf614277e798",
+          "e85a1927-a3a6-4df2-bcf5-5124a03c5e51",
+          "162380a3-fd14-4db4-8d5e-d0b4a2440e6f",
+          "0da0fc2b-f247-41a2-b793-1a9edd0e2ebc",
+          "94cf3e45-a146-49f7-90c5-96ac4dd7c731",
+          "fb0f67f6-9cbf-47f3-83b5-d8025bbb7d09",
+          "37308217-2899-4de1-877f-deeac03dd633",
+          "19c7afb3-a5c2-4205-bba2-513aed281791",
+          "a02fc7bd-3b73-40c5-9f18-4cbd1fab1e36",
+          "571a4804-a24c-4109-8065-34e03ed61115"
+        ]
+      },
+      {
+        "_uid": "4f9306b9-167e-4a31-a834-8562bf4f3400",
+        "intro": "Our bestsellers, as chosen by people who have stared into the abyss and still bought a shovel.",
+        "headline": "Flying off the shelves (sometimes literally)",
+        "products": [
+          "576cd476-8854-42da-80c3-7cea7b4c93bd",
+          "75909346-452a-40e3-a088-1e9b598b8c5f",
+          "e8bae915-4495-438e-bd14-77e0814c6832",
+          "f725bfc9-f130-436a-a4f8-e5d5125fbab7",
+          "83bc7b7a-4c44-4158-8a7e-1865ff2b8010",
+          "b7774efa-8db8-445e-9b05-929b176b60ab",
+          "d1d22d31-156a-47cb-bb67-d04f897a62a1",
+          "f37bce83-bbd5-46a7-83fa-3b3f68d49ac8"
+        ],
+        "component": "product_grid",
+        "button_link": {
+          "id": "d9dd5f53-9b41-4258-a8ba-9e175a23b81f",
+          "url": "",
+          "linktype": "story",
+          "fieldtype": "multilink",
+          "cached_url": "shop/",
+          "linktype_story": true
+        },
+        "button_label": "See all products"
+      },
+      {
+        "_uid": "db1e891d-2b43-4c09-a3ad-b6f259db4282",
+        "columns": [
+          {
+            "_uid": "9b4fd33f-8817-41bf-aa87-494fe0002b55",
+            "name": "Free shipping over 40 tons",
+            "text": "Everything from a $19.99 bucket to a $640 million drillship ships free, as long as your order outweighs a pickup truck.",
+            "component": "feature"
+          },
+          {
+            "_uid": "354b1f0f-6803-470b-af6e-301cdcf09a43",
+            "name": "30-day happy returns",
+            "text": "Didn’t love your capping stack? Send it back within 30 days. Please don’t uncap the well first.",
+            "component": "feature"
+          },
+          {
+            "_uid": "976202a6-35f6-40a9-a0d2-873788d2a585",
+            "name": "Experts named Tex",
+            "text": "Our 24/7 hotline is staffed by blowout veterans, all named Tex. Even the ones named Linda.",
+            "component": "feature"
+          },
+          {
+            "_uid": "0ee7918f-bc39-4c26-a9bf-0bf82fe5df4f",
+            "name": "Price match promise",
+            "text": "Found a cheaper relief well rig? We’ll match the price and throw in a free bucket.",
+            "component": "feature"
+          }
+        ],
+        "headline": "Why shop with John Texas?",
+        "component": "grid"
+      },
+      {
+        "_uid": "2cd70627-4be1-452a-a13b-0a8c75ef7ec4",
+        "intro": "Fresh off the boat, the truck and, in one case, the helicopter.",
+        "headline": "New arrivals",
+        "products": [
+          "ed2f82d3-7c3f-497f-ab53-43928eeb7427",
+          "2e3b46e3-0bec-4f01-baf0-2dd71918ec67",
+          "157d485a-424a-478d-9c4e-41d52abd0f66",
+          "928c2fe2-1eeb-472f-9fde-922bcce920b4",
+          "1e784189-1562-4dc3-82ce-4e3342c313c1",
+          "d4b8bf17-9b05-48be-831a-2395506e5214",
+          "238ff5cb-8990-4ac0-b792-9f9b8c635f87",
+          "5c784f5f-0740-4c76-ad0c-44d0d894162f"
+        ],
+        "component": "product_grid",
+        "button_link": {
+          "id": "d9dd5f53-9b41-4258-a8ba-9e175a23b81f",
+          "url": "",
+          "linktype": "story",
+          "fieldtype": "multilink",
+          "cached_url": "shop/",
+          "linktype_story": true
+        },
+        "button_label": "See all products"
+      },
+      {
+        "_uid": "d7cc6934-5917-453a-ae6b-4ef50db864d5",
+        "intro": "Twenty of the most reputable, most ridiculous names in disaster management, all under one (fireproof) roof.",
+        "brands": [
+          "e4645369-42f4-43c8-9936-26bc38dc4265",
+          "d4908b0f-e7cd-4293-9902-9084c8c5c278",
+          "27badcdf-09cf-4750-a111-ef30a2a106e2",
+          "ddea66b6-6cb2-4798-b7c8-d181b6afb974",
+          "de2ee476-d5e9-4bc1-b745-064b080d6eb5",
+          "63b470f3-960f-4aca-a581-1b8bf54d19ff",
+          "e6c2a926-604c-4a03-807a-b3e68ba0cfa6",
+          "9b10bf8d-1db9-44aa-a352-8fca8880cd10",
+          "9ffa84c1-7211-42d0-a791-69715a7a4445",
+          "97de91cd-a4f9-48ec-9e18-d9e30ca71eeb",
+          "214e4cbe-8ffc-4742-b4f5-c46e848f909d",
+          "dd7be6a7-07db-4003-97a8-b2a70ed695ca",
+          "77a43239-96cc-4fc1-a6f6-ffca5d5fe119",
+          "42ec667e-3134-4041-84c7-d629f9548add",
+          "68d80b9e-466d-469c-b2af-eb0841f563e6",
+          "a774e71a-8733-41c3-a027-27d053a2a701",
+          "4854bef2-d8ee-4cef-8e78-6ffe574cf18d",
+          "3b34c1b0-c572-4d88-b9c6-40b3711ea057",
+          "b48a728b-9fa8-427c-bce8-3747852082fa",
+          "f5b25a83-2b0d-4886-90a6-4cc394d1a28f"
+        ],
+        "headline": "Brands you’ll learn to trust",
+        "component": "brand_strip"
+      },
+      {
+        "_uid": "a94c7a67-70dd-43d0-a916-d39451436ce0",
+        "code": "BLOWOUTCLUB",
+        "intro": "Take 10% off your first order, whether it’s a bucket or a semi-submersible.",
+        "headline": "New here? Welcome to the Blowout Club.",
+        "component": "promo_banner",
+        "button_link": {
+          "id": "",
+          "url": "https://john-texas.invalid/blowout-club",
+          "linktype": "url",
+          "fieldtype": "multilink",
+          "cached_url": "https://john-texas.invalid/blowout-club"
+        },
+        "button_label": "Start shopping"
+      }
+    ],
+    "component": "page"
+  },
+  "published": true,
+  "slug": "home",
+  "path": null,
+  "full_slug": "home",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": null,
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": 0,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

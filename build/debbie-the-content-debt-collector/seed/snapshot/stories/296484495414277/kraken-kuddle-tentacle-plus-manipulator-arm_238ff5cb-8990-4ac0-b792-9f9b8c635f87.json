@@ -1,0 +1,166 @@
+{
+  "name": "Kraken Kuddle Tentacle Plus Manipulator Arm Upgrade",
+  "parent_id": 240169191816530,
+  "group_id": "4c08ad98-355c-44d9-baec-6a17c63f2a1d",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169245875636,
+  "uuid": "238ff5cb-8990-4ac0-b792-9f9b8c635f87",
+  "is_folder": false,
+  "content": {
+    "_uid": "cc9eb40b-03c6-4c8e-a0da-19468ee1a799",
+    "badge": "new",
+    "brand": "e6c2a926-604c-4a03-807a-b3e68ba0cfa6",
+    "image": {
+      "id": 240168761720005,
+      "alt": "Cartoon illustration of a robotic manipulator arm with a titanium claw, with a starburst sticker that reads “ARM DAY, EVERY DAY”",
+      "name": "",
+      "focus": "",
+      "title": "Kraken Kuddle Tentacle Plus Manipulator Arm Upgrade",
+      "filename": "https://a.storyblok.com/f/296484495414277/5741d43ae3/kraken-kuddle-tentacle-plus-manipulator-arm.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "175000",
+    "specs": [
+      {
+        "_uid": "b7e65e42-c06c-45b0-a3e0-782377f2cc9b",
+        "label": "Reach",
+        "value": "6.5 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "f4c66c1c-9a02-41e3-a3c7-4e89a05bd965",
+        "label": "Lift capacity",
+        "value": "550 lb",
+        "component": "spec"
+      },
+      {
+        "_uid": "271d6675-f9f8-4123-a00c-6ede441160d6",
+        "label": "Depth rating",
+        "value": "13,000 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "9fb7b227-9c9f-459d-ad78-894777bc8e1e",
+        "label": "Grip",
+        "value": "Octopus with a grudge",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.7",
+    "tagline": "Give your ROV the arm day it deserves.",
+    "component": "product",
+    "fine_print": "Arm wrestling the Tentacle Plus voids your warranty and your dignity.",
+    "highlights": [
+      {
+        "_uid": "67ca5110-86ce-40b3-a514-b9a0a2d1880f",
+        "text": "Shoulder, elbow, wrist and claw movements for nimble subsea work.",
+        "title": "Seven functions",
+        "component": "highlight"
+      },
+      {
+        "_uid": "811fe5e9-d14c-4f14-a5e5-f3cc76ef766a",
+        "text": "Pilots feel resistance through the joystick, so they never squeeze too hard.",
+        "title": "Force feedback",
+        "component": "highlight"
+      },
+      {
+        "_uid": "bec7f290-78fb-4d8c-a464-da98445208f4",
+        "text": "Lightweight, corrosion-proof and very grippy.",
+        "title": "Titanium claw",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Tentacle Plus is a seven-function hydraulic manipulator arm that bolts onto most work-class ROVs and gives them the reach, grip and finesse to turn valves, attach hoses and bolt things together on the seafloor.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "A force-feedback joystick lets the pilot feel every squeeze, and the titanium claw has the grip of an octopus with something to prove.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "53",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships with a mounting kit and a sweatband.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "kraken-kuddle-tentacle-plus-manipulator-arm",
+  "path": null,
+  "full_slug": "shop/subsea/kraken-kuddle-tentacle-plus-manipulator-arm",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169191816530,
+    "uuid": "f5d1427e-f3c4-43a0-be65-69f50eab8d58",
+    "name": "Subsea & Submersibles",
+    "slug": "subsea",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169191816530,
+      "name": "Subsea & Submersibles",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "subsea",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -140,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

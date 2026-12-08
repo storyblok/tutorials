@@ -1,0 +1,103 @@
+{
+  "name": "O Tannenbaum Wellhead Co.",
+  "parent_id": 240169184296258,
+  "group_id": "d833a2b5-e159-4f1c-8f92-2b742c3664e6",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169200794980,
+  "uuid": "63b470f3-960f-4aca-a581-1b8bf54d19ff",
+  "is_folder": false,
+  "content": {
+    "_uid": "2762279d-b56b-465e-a902-542eb1d67cc9",
+    "logo": {
+      "id": 240168835550438,
+      "alt": "O Tannenbaum Wellhead Co. logo: a round emblem with a wellhead Christmas tree of valves and handwheels with a gold star on top, next to the brand name and the slogan “Christmas trees that hold back 15,000 psi.”",
+      "name": "",
+      "focus": "",
+      "title": "O Tannenbaum Wellhead Co. logo",
+      "filename": "https://a.storyblok.com/f/296484495414277/ec9bcc17b8/logo-tannenbaum.png",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "slogan": "Christmas trees that hold back 15,000 psi.",
+    "founded": "1903, on Christmas Eve",
+    "component": "brand",
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "In the oil patch, a “Christmas tree” is the stack of valves and fittings that sits on top of a well. We took that very literally and never looked back.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Our trees never drop needles, never need watering and stay up all year. Ornaments are not recommended, but we’ve seen it done.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "headquarters": "Tulsa, Oklahoma"
+  },
+  "published": true,
+  "slug": "tannenbaum",
+  "path": null,
+  "full_slug": "brands/tannenbaum",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169184296258,
+    "uuid": "a0d8fb77-a24c-4dee-9195-d5b912d3f6bd",
+    "name": "Brands",
+    "slug": "brands",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184296258,
+      "name": "Brands",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "brands",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -50,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

@@ -1,0 +1,166 @@
+{
+  "name": "Opportunity Knocks Tugzilla Anchor-Handling Tug",
+  "parent_id": 240169191791953,
+  "group_id": "080e478a-8e35-4328-90e8-76a1a1b493bb",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169262992847,
+  "uuid": "44e083f5-16f4-4678-be2e-bdf147d3b4f5",
+  "is_folder": false,
+  "content": {
+    "_uid": "41bd14b2-e876-48af-a09a-a57723a71447",
+    "badge": "",
+    "brand": "3b34c1b0-c572-4d88-b9c6-40b3711ea057",
+    "image": {
+      "id": 240168884698364,
+      "alt": "Cartoon illustration of a sturdy tugboat with black fenders, with a starburst sticker that reads “TUGS AT YOUR HEARTSTRINGS”",
+      "name": "",
+      "focus": "",
+      "title": "Opportunity Knocks Tugzilla Anchor-Handling Tug",
+      "filename": "https://a.storyblok.com/f/296484495414277/152604d6bd/opportunity-knocks-tugzilla-anchor-handling-tug.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "42000000",
+    "specs": [
+      {
+        "_uid": "f5e0617c-7fcf-43cd-adee-d42798c6a334",
+        "label": "Length",
+        "value": "280 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "3a0486c9-e1b2-4e43-ad45-64d6fb4f6223",
+        "label": "Power",
+        "value": "25,000 hp",
+        "component": "spec"
+      },
+      {
+        "_uid": "fd0637bc-9c86-4fcf-a977-569745a69fe6",
+        "label": "Bollard pull",
+        "value": "300 tons",
+        "component": "spec"
+      },
+      {
+        "_uid": "4f5fcd7a-cbfa-4e52-a6e2-136bf33f057d",
+        "label": "Horn",
+        "value": "Very deep",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.7",
+    "tagline": "Small boat. Big pull. Even bigger feelings.",
+    "component": "product",
+    "fine_print": "Not suitable for towing your friend’s car out of a ditch. Overkill.",
+    "highlights": [
+      {
+        "_uid": "170844f7-cdfd-43b7-a897-f78fe94cfd50",
+        "text": "Tows rigs, barges and the occasional stubborn iceberg.",
+        "title": "300-ton bollard pull",
+        "component": "highlight"
+      },
+      {
+        "_uid": "4babc77d-1632-4971-a695-58017a57e554",
+        "text": "Handles anchors that weigh as much as a house.",
+        "title": "Big winches",
+        "component": "highlight"
+      },
+      {
+        "_uid": "f6cc618e-8151-4fd7-a76f-116ad600db86",
+        "text": "A deep, rumbling horn for dramatic arrivals.",
+        "title": "Victory horn",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Anchor-handling tugs tow drilling rigs into place, set their anchors and keep them steady. They’re short, stocky and astonishingly strong, like a bulldog that bench-presses.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Tugzilla has 25,000 horsepower and a 300-ton bollard pull, which means it can tow a jack-up rig across the Gulf and still have energy left for a victory lap.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "28",
+    "stock_status": "made_to_order",
+    "shipping_note": "Tows itself to you.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "opportunity-knocks-tugzilla-anchor-handling-tug",
+  "path": null,
+  "full_slug": "shop/vessels/opportunity-knocks-tugzilla-anchor-handling-tug",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169191791953,
+    "uuid": "107d6b84-3ad8-46a4-a103-9ff2effb4a49",
+    "name": "Ships & Tankers",
+    "slug": "vessels",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169191791953,
+      "name": "Ships & Tankers",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "vessels",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -90,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

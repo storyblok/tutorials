@@ -1,0 +1,166 @@
+{
+  "name": "Dragonbreath Sweetheart Acoustic Leak Listening Kit",
+  "parent_id": 240169192553812,
+  "group_id": "3bc4bd0c-3081-43cc-a15f-39f116a0d253",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169234296225,
+  "uuid": "586aa03e-729e-4a61-b1b0-569aa2bd68b0",
+  "is_folder": false,
+  "content": {
+    "_uid": "d1a2d592-ee8f-4232-a883-d64b52db5084",
+    "badge": "",
+    "brand": "b48a728b-9fa8-427c-bce8-3747852082fa",
+    "image": {
+      "id": 240168680049832,
+      "alt": "Cartoon illustration of a pair of studio headphones with a cable, with a starburst sticker that reads “LISTENS TO YOUR WELL’S FEELINGS”",
+      "name": "",
+      "focus": "",
+      "title": "Dragonbreath Sweetheart Acoustic Leak Listening Kit",
+      "filename": "https://a.storyblok.com/f/296484495414277/2758c8776c/dragonbreath-sweetheart-acoustic-leak-listening-kit.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "18750",
+    "specs": [
+      {
+        "_uid": "c25cec15-20bd-4547-a6bb-6f5dbc43417d",
+        "label": "Depth rating",
+        "value": "20,000 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "71efc0b1-7d3c-48cb-a971-409b2e8738d0",
+        "label": "Frequency range",
+        "value": "0.1–60 kHz",
+        "component": "spec"
+      },
+      {
+        "_uid": "43871f6c-65c8-4206-a725-b79e34dc5880",
+        "label": "Accuracy",
+        "value": "±3 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "459383cf-e3fa-44d1-a171-7c02390ac45f",
+        "label": "Feelings",
+        "value": "Many",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.6",
+    "tagline": "Finally, someone who listens to your well’s feelings.",
+    "component": "product",
+    "fine_print": "Wells do not actually have feelings. We are legally required to stop saying that they do.",
+    "highlights": [
+      {
+        "_uid": "7b551032-7d97-41f0-a992-f5bf3858eb5f",
+        "text": "An ultra-sensitive acoustic sensor lowered into the well.",
+        "title": "Downhole microphone",
+        "component": "highlight"
+      },
+      {
+        "_uid": "739e8601-587a-4d7e-a131-1d114a43de32",
+        "text": "Locates leaks to within a few feet.",
+        "title": "Leak pinpointing",
+        "component": "highlight"
+      },
+      {
+        "_uid": "206a8333-5690-4e4d-a17b-856e2d87efb7",
+        "text": "Hear every hiss, gurgle and sigh in high fidelity.",
+        "title": "Studio headphones",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Leaking gas and fluids make tiny sounds as they squeeze through cracks in casing and cement. Acoustic logging tools listen for those sounds from inside the well and pinpoint where a leak is hiding.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Sweetheart kit includes a downhole listening probe, a surface processor and a very comfortable pair of headphones. Listen closely. Your well has a lot to say, and most of it is hissing.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "46",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships in 3 days with a box of tissues.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "dragonbreath-sweetheart-acoustic-leak-listening-kit",
+  "path": null,
+  "full_slug": "shop/detection/dragonbreath-sweetheart-acoustic-leak-listening-kit",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169192553812,
+    "uuid": "ec85edfe-e16e-4d99-8048-890e89b7749c",
+    "name": "Detection & Monitoring",
+    "slug": "detection",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169192553812,
+      "name": "Detection & Monitoring",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "detection",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -60,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

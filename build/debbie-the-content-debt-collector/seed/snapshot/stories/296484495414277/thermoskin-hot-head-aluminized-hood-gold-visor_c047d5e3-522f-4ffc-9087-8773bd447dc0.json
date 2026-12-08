@@ -1,0 +1,166 @@
+{
+  "name": "Thermoskin Hot Head Aluminized Hood with Gold Visor",
+  "parent_id": 240169188707661,
+  "group_id": "1a073b28-0916-4344-982d-4ca0c20bbcd4",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169282706926,
+  "uuid": "c047d5e3-522f-4ffc-9087-8773bd447dc0",
+  "is_folder": false,
+  "content": {
+    "_uid": "4fb46c8b-85d8-487b-a44e-22adb32d4fb4",
+    "badge": "",
+    "brand": "214e4cbe-8ffc-4742-b4f5-c46e848f909d",
+    "image": {
+      "id": 240169056656682,
+      "alt": "Cartoon illustration of an aluminized firefighting hood with a gold visor, with a starburst sticker that reads “REAL GOLD VISOR!”",
+      "name": "",
+      "focus": "",
+      "title": "Thermoskin Hot Head Aluminized Hood with Gold Visor",
+      "filename": "https://a.storyblok.com/f/296484495414277/cb21380145/thermoskin-hot-head-aluminized-hood-gold-visor.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "679",
+    "specs": [
+      {
+        "_uid": "8ecb2c69-1440-46e8-a832-d9f14da2cab9",
+        "label": "Visor",
+        "value": "Gold-coated polycarbonate",
+        "component": "spec"
+      },
+      {
+        "_uid": "149e5b31-2ccb-4909-ac9b-96f8fe1deea2",
+        "label": "Shell",
+        "value": "Aluminized aramid",
+        "component": "spec"
+      },
+      {
+        "_uid": "21a5b701-c5bd-48b5-a5e9-a83226177cec",
+        "label": "Weight",
+        "value": "2.4 lb",
+        "component": "spec"
+      },
+      {
+        "_uid": "3ca38ac8-d5b9-4b56-a010-bb4ef4031c21",
+        "label": "Space-rated",
+        "value": "No (spiritually, yes)",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.7",
+    "tagline": "A real gold-coated visor. You’re welcome.",
+    "component": "product",
+    "fine_print": "The gold is not resellable. We know, we checked.",
+    "highlights": [
+      {
+        "_uid": "199c055b-c831-4ecc-aa8f-9a5b5130e805",
+        "text": "An ultra-thin gold layer reflects infrared heat.",
+        "title": "Gold-coated visor",
+        "component": "highlight"
+      },
+      {
+        "_uid": "57844610-a399-431a-ae4b-2a945faf1236",
+        "text": "Fits over most hard hats with adjustable suspension.",
+        "title": "Hard hat compatible",
+        "component": "highlight"
+      },
+      {
+        "_uid": "ae43b8d1-27c5-4a99-af44-9461251e4203",
+        "text": "Not technically space-rated. Spiritually, absolutely.",
+        "title": "Astronaut vibes",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Hot Head is a fully aluminized hood with a thin gold-coated visor, the same trick astronauts use to block the sun. It reflects infrared heat away from your face, so you can look at the fire without the fire looking back.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "It fits over a hard hat, seals to the Baked Potato suit and makes you look like the coolest astronaut in the desert.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "403",
+    "stock_status": "low_stock",
+    "shipping_note": "Ships in 2 days in a cushioned helmet box.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "thermoskin-hot-head-aluminized-hood-gold-visor",
+  "path": null,
+  "full_slug": "shop/protective-gear/thermoskin-hot-head-aluminized-hood-gold-visor",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169188707661,
+    "uuid": "11b1c44a-fd6a-4231-8ab4-38eb517a8787",
+    "name": "Protective Gear & Apparel",
+    "slug": "protective-gear",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169188707661,
+      "name": "Protective Gear & Apparel",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "protective-gear",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -150,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

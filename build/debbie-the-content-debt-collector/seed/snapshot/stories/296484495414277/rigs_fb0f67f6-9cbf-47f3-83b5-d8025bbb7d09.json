@@ -1,0 +1,111 @@
+{
+  "name": "Rigs & Relief Wells",
+  "parent_id": 240169189236046,
+  "group_id": "9eae9159-5bdf-4076-99fb-5e7d36ccedc7",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169226120596,
+  "uuid": "fb0f67f6-9cbf-47f3-83b5-d8025bbb7d09",
+  "is_folder": false,
+  "content": {
+    "_uid": "d3e65872-9ddc-4a39-affa-206593b73f72",
+    "image": {
+      "id": 240168593673347,
+      "alt": "Cartoon banner showing a drilling rig with a lattice derrick tower and a driller's cabin, a semi-submersible drilling platform on the sea with a helipad and a sparkling drill bit studded with diamond cutters",
+      "name": "",
+      "focus": "",
+      "title": "Rigs & Relief Wells",
+      "filename": "https://a.storyblok.com/f/296484495414277/b9b52c0b11/category-rigs.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "tagline": "When one hole is too many, drill another.",
+    "component": "category",
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Relief well rigs, jack-ups, semi-submersibles, drillships and the drill bits that make them useful.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The ultimate fix for a runaway well is a relief well: a second well drilled miles down to intercept the first and plug it from the bottom. It’s the patient person’s blowout solution, and our rigs have patience to spare.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "published": true,
+  "slug": "rigs",
+  "path": null,
+  "full_slug": "shop/rigs/",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169189236046,
+    "uuid": "e0b87396-49c5-4876-91fc-6d39e2271899",
+    "name": "Rigs & Relief Wells",
+    "slug": "rigs",
+    "disble_fe_editor": false
+  },
+  "is_startpage": true,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169189236046,
+      "name": "Rigs & Relief Wells",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "rigs",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -150,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

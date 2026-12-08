@@ -1,0 +1,166 @@
+{
+  "name": "Sir Skimsalot “The Gentleman” Floating Containment Boom, 500 ft",
+  "parent_id": 240169189989711,
+  "group_id": "d173dad0-894b-43d8-9907-c42f38e75344",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169262263758,
+  "uuid": "83bc7b7a-4c44-4158-8a7e-1865ff2b8010",
+  "is_folder": false,
+  "content": {
+    "_uid": "e3796e3e-50ad-4c72-a03f-a342f54dbcff",
+    "badge": "bestseller",
+    "brand": "9b10bf8d-1db9-44aa-a352-8fca8880cd10",
+    "image": {
+      "id": 240168929791239,
+      "alt": "Cartoon illustration of a yellow floating boom curved around a dark oil slick on the water, with a starburst sticker that reads “HOLDS OIL WITH MANNERS”",
+      "name": "",
+      "focus": "",
+      "title": "Sir Skimsalot “The Gentleman” Floating Containment Boom, 500 ft",
+      "filename": "https://a.storyblok.com/f/296484495414277/4a53ee5e4f/sir-skimsalot-gentleman-containment-boom-500-ft.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "7800",
+    "specs": [
+      {
+        "_uid": "637ecbb3-c4cb-4181-abc1-fc6458e74b83",
+        "label": "Length",
+        "value": "500 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "aa9850aa-6c19-4b37-adee-0980c69b8d88",
+        "label": "Height",
+        "value": "24\" (8\" above, 16\" below)",
+        "component": "spec"
+      },
+      {
+        "_uid": "16bac0a3-90b3-45bb-a71a-79c31f8b78e4",
+        "label": "Material",
+        "value": "PVC-coated polyester",
+        "component": "spec"
+      },
+      {
+        "_uid": "683c58b3-0fb6-4ff3-a4de-02f7bda62f67",
+        "label": "Manners",
+        "value": "Impeccable",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.7",
+    "tagline": "A floating fence with impeccable manners.",
+    "component": "product",
+    "fine_print": "Booms work best in calm water. Not effective against waves taller than Sir Skimsalot himself.",
+    "highlights": [
+      {
+        "_uid": "d143974a-f1f1-42ec-a898-ef18dadec4e0",
+        "text": "Keeps oil from splashing over the top in moderate chop.",
+        "title": "Tall freeboard",
+        "component": "highlight"
+      },
+      {
+        "_uid": "7702c618-3804-4642-a38d-08176763ea22",
+        "text": "Hangs below the surface to stop oil from sneaking underneath.",
+        "title": "Weighted skirt",
+        "component": "highlight"
+      },
+      {
+        "_uid": "d75738f6-0016-4b9c-a48d-44f1522b4913",
+        "text": "Highly visible from planes, helicopters and very curious seagulls.",
+        "title": "Gentleman’s yellow",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Gentleman is a 500-foot inflatable boom that corrals spilled oil on the water’s surface and keeps it politely contained until a skimmer can collect it. It stands tall above the waves while its weighted skirt hangs below them, like a proper suit with excellent tailoring.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "It’s bright yellow so you can spot it from the air, and tough enough to handle choppy coastal water. Tow it, anchor it or form a circle and have a very serious meeting with the slick.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "1112",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships rolled on a reel. Bow tie included.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "sir-skimsalot-gentleman-containment-boom-500-ft",
+  "path": null,
+  "full_slug": "shop/spill-response/sir-skimsalot-gentleman-containment-boom-500-ft",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169189989711,
+    "uuid": "55e2b436-327c-4156-ae0e-2c97fcaf00f6",
+    "name": "Spill Response & Cleanup",
+    "slug": "spill-response",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169189989711,
+      "name": "Spill Response & Cleanup",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "spill-response",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -60,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

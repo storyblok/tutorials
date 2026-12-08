@@ -1,0 +1,166 @@
+{
+  "name": "Shovelution Bucket List 5-Gallon Oil-Proof Bucket",
+  "parent_id": 240169187757384,
+  "group_id": "42af92f3-b3e4-4289-82a0-114c05aeb335",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169258941896,
+  "uuid": "b7bd36ac-9ea4-45b5-936b-a847c24adf4f",
+  "is_folder": false,
+  "content": {
+    "_uid": "9250ffc6-d6f0-4ea3-a4a3-5a0cbe454eb3",
+    "badge": "",
+    "brand": "4854bef2-d8ee-4cef-8e78-6ffe574cf18d",
+    "image": {
+      "id": 240168933936395,
+      "alt": "Cartoon illustration of a five-gallon bucket with a checkmark label, with a starburst sticker that reads “CROSS IT OFF YOUR LIST”",
+      "name": "",
+      "focus": "",
+      "title": "Shovelution Bucket List 5-Gallon Oil-Proof Bucket",
+      "filename": "https://a.storyblok.com/f/296484495414277/dd4680b390/shovelution-bucket-list-5-gallon-oil-proof-bucket.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "19.99",
+    "specs": [
+      {
+        "_uid": "74cbcb54-bfcb-42d6-aa51-7640606b0436",
+        "label": "Capacity",
+        "value": "5 gal",
+        "component": "spec"
+      },
+      {
+        "_uid": "7e78ae24-acf5-4b6f-a327-0e419e23001c",
+        "label": "Material",
+        "value": "HDPE, 90 mil",
+        "component": "spec"
+      },
+      {
+        "_uid": "45b9c83f-9491-47bf-a10a-ef75981b89ce",
+        "label": "Lid",
+        "value": "Gasketed, snap-on",
+        "component": "spec"
+      },
+      {
+        "_uid": "806e04e0-f7a6-4944-ade2-9375d74d3ee1",
+        "label": "Lists completed",
+        "value": "1",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.8",
+    "tagline": "The bucket everyone should own at least once in their life.",
+    "component": "product",
+    "fine_print": "Not suitable as a hat, a drum kit or a helmet. We know you’ll try.",
+    "highlights": [
+      {
+        "_uid": "dbf9599c-a9db-49e9-a3b0-70f07e55f53b",
+        "text": "Won’t crack, warp or stain from crude, diesel or solvents.",
+        "title": "Oil-resistant",
+        "component": "highlight"
+      },
+      {
+        "_uid": "a970b5ce-b467-4c6f-af2c-4bb717c574b4",
+        "text": "A gasketed lid snaps tight for spill-free transport.",
+        "title": "Sealing lid",
+        "component": "highlight"
+      },
+      {
+        "_uid": "054a7525-56fe-44f5-a3a9-b4f2974f9d3d",
+        "text": "A padded handle that won’t bite into your fingers.",
+        "title": "Comfy grip",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "It’s a bucket. But it’s the best bucket. Thick, oil-resistant plastic, a steel handle with a comfy grip and a tight-sealing lid, so you can carry tarballs, oily rags or mud without sloshing.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Stackable, practically unbreakable and available in Shovelution Green. It’s the one item on your bucket list you can cross off today.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "6210",
+    "stock_status": "in_stock",
+    "shipping_note": "",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "shovelution-bucket-list-5-gallon-oil-proof-bucket",
+  "path": null,
+  "full_slug": "shop/hand-tools/shovelution-bucket-list-5-gallon-oil-proof-bucket",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169187757384,
+    "uuid": "a078f78b-bd3b-4113-9b70-51ab59ee16d5",
+    "name": "Hand Tools & Pipes",
+    "slug": "hand-tools",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169187757384,
+      "name": "Hand Tools & Pipes",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "hand-tools",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -90,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

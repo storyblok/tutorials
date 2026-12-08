@@ -1,0 +1,166 @@
+{
+  "name": "Dragonbreath Smoke Signal Satellite Plume Tracker (Monthly Subscription)",
+  "parent_id": 240169192553812,
+  "group_id": "0d4759ab-f5e0-4e4f-b6ae-53f2591c2ad0",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169233538464,
+  "uuid": "1e5fbc47-45ac-4d4f-81f5-b11d86427f9c",
+  "is_folder": false,
+  "content": {
+    "_uid": "869dc50a-93dc-442a-a0e7-2e7a9507b620",
+    "badge": "",
+    "brand": "b48a728b-9fa8-427c-bce8-3747852082fa",
+    "image": {
+      "id": 240168663280802,
+      "alt": "Cartoon illustration of a satellite with blue solar panels above a smoke plume, with a starburst sticker that reads “WATCH SMOKE FROM SPACE”",
+      "name": "",
+      "focus": "",
+      "title": "Dragonbreath Smoke Signal Satellite Plume Tracker (Monthly Subscription)",
+      "filename": "https://a.storyblok.com/f/296484495414277/1f695c708d/dragonbreath-smoke-signal-satellite-plume-tracker.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "199",
+    "specs": [
+      {
+        "_uid": "a063717c-8e07-47fa-a909-509453326b67",
+        "label": "Billing",
+        "value": "Monthly",
+        "component": "spec"
+      },
+      {
+        "_uid": "feb665b1-b79e-4cd7-ac00-5a1da7540edd",
+        "label": "Coverage",
+        "value": "Global",
+        "component": "spec"
+      },
+      {
+        "_uid": "ef8d1e2c-d71e-447c-a330-054ef94a0337",
+        "label": "Alert speed",
+        "value": "Within 3 hours of detection",
+        "component": "spec"
+      },
+      {
+        "_uid": "e496b59e-1c97-4d34-a1e7-2ea2eec705a5",
+        "label": "Barbecue mode",
+        "value": "Unfortunately, yes",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.4",
+    "tagline": "Watches smoke plumes from orbit. Also your neighbor’s barbecue.",
+    "component": "product",
+    "fine_print": "Subscription renews monthly. Barbecue mode is for fun only and is not a substitute for being invited.",
+    "highlights": [
+      {
+        "_uid": "86376fbd-afcb-4392-a43e-4a1e6d19e353",
+        "text": "Fresh satellite views of your site every day.",
+        "title": "Daily imagery",
+        "component": "highlight"
+      },
+      {
+        "_uid": "bf83e052-4f1a-4593-ab18-f7847e7ef4c0",
+        "text": "Automatic alerts when new heat signatures appear.",
+        "title": "Hot-spot alerts",
+        "component": "highlight"
+      },
+      {
+        "_uid": "c38439c9-1434-4181-a0d3-76043c8a5ef8",
+        "text": "See where the smoke is headed, hour by hour.",
+        "title": "Plume forecasts",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Satellites have watched oil fires from space for decades. The smoke plumes from the 1991 Kuwait fires were visible from orbit, and NASA satellites tracked burning wells in northern Iraq in 2016. Now you can watch along from your couch.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Smoke Signal sends you daily satellite imagery, hot-spot alerts and plume forecasts for any site you choose. It also includes a “barbecue mode” we probably shouldn’t have built.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "333",
+    "stock_status": "in_stock",
+    "shipping_note": "Instant digital delivery. No box. Sorry.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "dragonbreath-smoke-signal-satellite-plume-tracker",
+  "path": null,
+  "full_slug": "shop/detection/dragonbreath-smoke-signal-satellite-plume-tracker",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169192553812,
+    "uuid": "ec85edfe-e16e-4d99-8048-890e89b7749c",
+    "name": "Detection & Monitoring",
+    "slug": "detection",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169192553812,
+      "name": "Detection & Monitoring",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "detection",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -40,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

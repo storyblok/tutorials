@@ -1,0 +1,166 @@
+{
+  "name": "Kraken Kuddle Mini Kuddle Observation ROV",
+  "parent_id": 240169191816530,
+  "group_id": "7de770b6-d0c3-4e59-9100-a2cd763d3aaa",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169242541487,
+  "uuid": "d4b8bf17-9b05-48be-831a-2395506e5214",
+  "is_folder": false,
+  "content": {
+    "_uid": "ceb1e396-6d3d-4bab-a110-e53ac85379ba",
+    "badge": "new",
+    "brand": "e6c2a926-604c-4a03-807a-b3e68ba0cfa6",
+    "image": {
+      "id": 240168737045691,
+      "alt": "Cartoon illustration of a small, cute underwater robot with two big camera eyes and a smile, with a starburst sticker that reads “FITS IN A HATCHBACK”",
+      "name": "",
+      "focus": "",
+      "title": "Kraken Kuddle Mini Kuddle Observation ROV",
+      "filename": "https://a.storyblok.com/f/296484495414277/ca92d40302/kraken-kuddle-mini-kuddle-observation-rov.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "89000",
+    "specs": [
+      {
+        "_uid": "d720315e-e8da-4ede-a1d2-e6a5746a8871",
+        "label": "Depth rating",
+        "value": "1,000 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "7a80434f-ebcd-4530-a6cc-ecff07d886aa",
+        "label": "Weight",
+        "value": "90 lb",
+        "component": "spec"
+      },
+      {
+        "_uid": "534e5e0c-813d-4e53-a266-4a1b46d7894b",
+        "label": "Camera",
+        "value": "4K, 180° tilt",
+        "component": "spec"
+      },
+      {
+        "_uid": "2efd0b68-8580-4f40-a255-6f2439c03d47",
+        "label": "Lights",
+        "value": "4 × 5,000 lumen LEDs",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.6",
+    "tagline": "Small, curious and extremely nosy about leaks.",
+    "component": "product",
+    "fine_print": "Not a toy, despite the face.",
+    "highlights": [
+      {
+        "_uid": "93f01214-f1f1-4eb6-a81f-d258c8b6e3c4",
+        "text": "Crisp footage of leaks, welds and very startled fish.",
+        "title": "4K camera",
+        "component": "highlight"
+      },
+      {
+        "_uid": "984db5f5-b69c-46d3-a6e1-f2b9129c1662",
+        "text": "If you’ve played a video game, you can fly a Mini Kuddle.",
+        "title": "Game-controller piloting",
+        "component": "highlight"
+      },
+      {
+        "_uid": "1f5c8767-d6c3-46e1-aadf-30ff223c080e",
+        "text": "Weighs 90 lb and travels in any small car with the seats folded.",
+        "title": "Hatchback size",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Not every subsea job needs a four-ton robot. The Mini Kuddle is a compact observation ROV that zips down to inspect wellheads, pipelines and hulls with a 4K camera and bright LED lights.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "It’s small enough to fit in a hatchback, simple enough to fly with a game controller and curious enough to peek into every nook. Perfect for inspections, or for finding out what’s really living under your dock.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "433",
+    "stock_status": "in_stock",
+    "shipping_note": "Free shipping. Ships in a hard case with a cute face on it.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "kraken-kuddle-mini-kuddle-observation-rov",
+  "path": null,
+  "full_slug": "shop/subsea/kraken-kuddle-mini-kuddle-observation-rov",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169191816530,
+    "uuid": "f5d1427e-f3c4-43a0-be65-69f50eab8d58",
+    "name": "Subsea & Submersibles",
+    "slug": "subsea",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169191816530,
+      "name": "Subsea & Submersibles",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "subsea",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -100,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

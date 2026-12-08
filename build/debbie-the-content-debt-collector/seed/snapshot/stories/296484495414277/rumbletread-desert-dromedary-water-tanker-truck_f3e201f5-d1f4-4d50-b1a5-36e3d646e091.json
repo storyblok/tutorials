@@ -1,0 +1,166 @@
+{
+  "name": "Rumbletread Desert Dromedary Water Tanker Truck",
+  "parent_id": 240169188703564,
+  "group_id": "d651ea55-6ed1-4bc9-bf1f-8119cf0f6946",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169249902010,
+  "uuid": "f3e201f5-d1f4-4d50-b1a5-36e3d646e091",
+  "is_folder": false,
+  "content": {
+    "_uid": "f1a60ed9-9509-4db9-a92f-c369021fac64",
+    "badge": "",
+    "brand": "97de91cd-a4f9-48ec-9e18-d9e30ca71eeb",
+    "image": {
+      "id": 240168892923135,
+      "alt": "Cartoon illustration of a six-wheel water tanker truck, with a starburst sticker that reads “10,000 GAL. HOLDS A GRUDGE”",
+      "name": "",
+      "focus": "",
+      "title": "Rumbletread Desert Dromedary Water Tanker Truck",
+      "filename": "https://a.storyblok.com/f/296484495414277/486ed9d9fc/rumbletread-desert-dromedary-water-tanker-truck.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "310000",
+    "specs": [
+      {
+        "_uid": "9a0f5f96-e4b7-4d2a-a36c-76afc1bbdac7",
+        "label": "Capacity",
+        "value": "10,000 gal",
+        "component": "spec"
+      },
+      {
+        "_uid": "d3177644-2d23-4113-a81b-97e95076ee1a",
+        "label": "Engine",
+        "value": "500 hp",
+        "component": "spec"
+      },
+      {
+        "_uid": "48046375-57d9-41fe-ab81-d1465e2a0c03",
+        "label": "Drive",
+        "value": "6×6",
+        "component": "spec"
+      },
+      {
+        "_uid": "05ee566b-cde3-4924-ace1-d2eec8a30208",
+        "label": "Humps",
+        "value": "0 (despite the name)",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.5",
+    "tagline": "Carries 10,000 gallons and holds a grudge.",
+    "component": "product",
+    "fine_print": "The spit valve is not intended for use on people. Even the rude ones.",
+    "highlights": [
+      {
+        "_uid": "5f8c7699-02cb-44cf-aeb8-d8995e763b19",
+        "text": "A baffled stainless tank, so the water doesn’t slosh you off the road.",
+        "title": "10,000 gal tank",
+        "component": "highlight"
+      },
+      {
+        "_uid": "04a21277-1410-49ea-a87a-494246addb69",
+        "text": "Wide, low-pressure tires float over dunes.",
+        "title": "Sand tires",
+        "component": "highlight"
+      },
+      {
+        "_uid": "fa480c43-866b-4c06-a89a-28a2a072524c",
+        "text": "Rear spray bar for dust control, or for revenge.",
+        "title": "Spit valve",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "In the desert, water is life, and in a desert oil fire, water is everything. The Desert Dromedary hauls 10,000 gallons wherever the road ends, with sand tires, a high-flow pump and a cab that stays cool in 130°F heat.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Like its namesake, it goes a very long way without stopping, it doesn’t complain (much) and it will absolutely spit on you if you’re rude to it.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "121",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships empty. Fill up at your nearest oasis.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "rumbletread-desert-dromedary-water-tanker-truck",
+  "path": null,
+  "full_slug": "shop/heavy-machinery/rumbletread-desert-dromedary-water-tanker-truck",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169188703564,
+    "uuid": "f0832e43-db8f-4795-9cfd-ae730d433a4c",
+    "name": "Heavy Machinery",
+    "slug": "heavy-machinery",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169188703564,
+      "name": "Heavy Machinery",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "heavy-machinery",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -50,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

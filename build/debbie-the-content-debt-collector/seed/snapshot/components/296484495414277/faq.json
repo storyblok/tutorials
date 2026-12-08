@@ -1,0 +1,44 @@
+{
+  "name": "faq",
+  "display_name": "FAQ",
+  "description": null,
+  "created_at": "2026-11-10T14:48:08.719Z",
+  "updated_at": "2026-11-10T14:48:08.719Z",
+  "id": 240158673799253,
+  "schema": {
+    "headline": {
+      "type": "text",
+      "pos": 0,
+      "id": "VfLcHIaaQluj8HM1XsDEmw"
+    },
+    "intro": {
+      "type": "textarea",
+      "pos": 1,
+      "id": "ak7umibiTaOQv2fNrFBvYQ"
+    },
+    "items": {
+      "type": "bloks",
+      "pos": 2,
+      "restrict_components": true,
+      "component_whitelist": [
+        "faq_item"
+      ],
+      "id": "iX2PNicvQOelgQ_Rh9uatA"
+    }
+  },
+  "image": null,
+  "preview_field": null,
+  "is_root": false,
+  "preview_tmpl": null,
+  "is_nestable": true,
+  "all_presets": [],
+  "preset_id": null,
+  "real_name": "FAQ",
+  "component_group_uuid": null,
+  "color": null,
+  "icon": null,
+  "internal_tags_list": [],
+  "internal_tag_ids": [],
+  "content_type_asset_preview": null,
+  "metadata": {}
+}

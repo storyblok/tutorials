@@ -1,0 +1,166 @@
+{
+  "name": "Sniffington Bloodhound 4-Gas Detector",
+  "parent_id": 240169192553812,
+  "group_id": "2c132b64-80df-46a1-9a75-2bead4e83cd9",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169266302420,
+  "uuid": "a6d09349-c630-484b-83db-e99f00710c87",
+  "is_folder": false,
+  "content": {
+    "_uid": "decacea5-593c-41c9-ae8c-8d1de6651617",
+    "badge": "bestseller",
+    "brand": "68d80b9e-466d-469c-b2af-eb0841f563e6",
+    "image": {
+      "id": 240168958332178,
+      "alt": "Cartoon illustration of a handheld gas detector with a green display and a red alarm light, with a starburst sticker that reads “SNIFFS SO YOU DON’T HAVE TO”",
+      "name": "",
+      "focus": "",
+      "title": "Sniffington Bloodhound 4-Gas Detector",
+      "filename": "https://a.storyblok.com/f/296484495414277/89bcf78388/sniffington-bloodhound-4-gas-detector.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "899",
+    "specs": [
+      {
+        "_uid": "be320bd8-3e9f-4053-a540-a81fef48444c",
+        "label": "Gases",
+        "value": "H₂S, CO, LEL, O₂",
+        "component": "spec"
+      },
+      {
+        "_uid": "0e960624-9e5d-4b93-a126-17fc465af96a",
+        "label": "Battery life",
+        "value": "24 hours",
+        "component": "spec"
+      },
+      {
+        "_uid": "2aec75b2-4c82-4b4a-acef-9b6266de648b",
+        "label": "Drop rating",
+        "value": "10 ft onto concrete",
+        "component": "spec"
+      },
+      {
+        "_uid": "3b506fc8-a9be-4a66-ad3c-de5ec891156f",
+        "label": "Barks",
+        "value": "1 per startup",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.9",
+    "tagline": "A nose for trouble. Four noses, actually.",
+    "component": "product",
+    "fine_print": "Calibrate and bump test as directed. The bark does not indicate safety. It indicates joy.",
+    "highlights": [
+      {
+        "_uid": "ea07faf8-97ea-415b-ae06-cef0c04b67f0",
+        "text": "H₂S, CO, LEL (flammable gas) and O₂.",
+        "title": "Four-gas sensing",
+        "component": "highlight"
+      },
+      {
+        "_uid": "b86bc370-fc55-4d73-a3f7-e6c23153693f",
+        "text": "A loud beep, a bright flash and a strong vibration.",
+        "title": "Triple alarm",
+        "component": "highlight"
+      },
+      {
+        "_uid": "25b4c3f6-cacf-4bda-ad92-99a209a13ea1",
+        "text": "The startup sound can be disabled, but why would you?",
+        "title": "Cheerful bark",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Bloodhound clips to your collar and constantly sniffs the air for four common dangers on a well site: hydrogen sulfide, carbon monoxide, flammable gas and low oxygen. If anything goes wrong, it beeps, flashes and vibrates until you get out.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "It runs for 24 hours on a charge, survives drops onto concrete and plays a cheerful little bark when you switch it on. The bark can be turned off. Nobody turns it off.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "2876",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships in 1 day. Pre-calibrated.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "sniffington-bloodhound-4-gas-detector",
+  "path": null,
+  "full_slug": "shop/detection/sniffington-bloodhound-4-gas-detector",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169192553812,
+    "uuid": "ec85edfe-e16e-4d99-8048-890e89b7749c",
+    "name": "Detection & Monitoring",
+    "slug": "detection",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169192553812,
+      "name": "Detection & Monitoring",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "detection",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -120,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

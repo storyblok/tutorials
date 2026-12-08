@@ -1,0 +1,166 @@
+{
+  "name": "Blazenhoff Hose of Theseus 1,000 ft Fire Hose",
+  "parent_id": 240169187757385,
+  "group_id": "4d41d790-3598-4945-a5b8-491b2250a2ce",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169212333430,
+  "uuid": "ddb77adf-dff6-4d4e-9997-e65fe11d0884",
+  "is_folder": false,
+  "content": {
+    "_uid": "1c786330-4785-423c-aa20-fa1582ee2f6b",
+    "badge": "sale",
+    "brand": "e4645369-42f4-43c8-9936-26bc38dc4265",
+    "image": {
+      "id": 240168544480367,
+      "alt": "Cartoon illustration of a coiled red fire hose with a brass nozzle, with a starburst sticker that reads “1,000 FT OF PHILOSOPHY”",
+      "name": "",
+      "focus": "",
+      "title": "Blazenhoff Hose of Theseus 1,000 ft Fire Hose",
+      "filename": "https://a.storyblok.com/f/296484495414277/2b802ddd04/blazenhoff-hose-of-theseus-1000-ft.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "4200",
+    "specs": [
+      {
+        "_uid": "7dde5aec-4d91-469d-acd4-7b234de44905",
+        "label": "Length",
+        "value": "1,000 ft (10 × 100 ft)",
+        "component": "spec"
+      },
+      {
+        "_uid": "35d7d6f9-8e10-433f-a2dd-fc43aadfa9b0",
+        "label": "Diameter",
+        "value": "5\"",
+        "component": "spec"
+      },
+      {
+        "_uid": "8cfa256b-6bdd-4b7a-a7ce-4d78f33380e5",
+        "label": "Working pressure",
+        "value": "400 psi",
+        "component": "spec"
+      },
+      {
+        "_uid": "2945ded0-d29d-4af9-a243-698890a6d409",
+        "label": "Weight",
+        "value": "1,100 lb (the whole philosophy)",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.6",
+    "tagline": "If you replace every section, is it still the same hose? Yes. And it’s still great.",
+    "component": "product",
+    "fine_print": "Hose identity is not guaranteed after 100% section replacement. Please consult a philosopher.",
+    "highlights": [
+      {
+        "_uid": "4d2d96b6-6ed5-4c1c-a257-3ff960e6ba94",
+        "text": "Ten 100-ft lengths with Storz couplings. Mix, match and philosophize.",
+        "title": "Modular sections",
+        "component": "highlight"
+      },
+      {
+        "_uid": "48a4a8cc-070a-4d88-abf3-2987494c82c4",
+        "text": "Shrugs off abrasion, hot debris and existential questions.",
+        "title": "Double jacketed",
+        "component": "highlight"
+      },
+      {
+        "_uid": "186d0f61-27c9-4e70-aa77-779d7cb82a92",
+        "text": "Lies flat, rolls neat and never gets tangled up in its own thoughts.",
+        "title": "Kink resistant",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Hose of Theseus comes in ten 100-foot sections you can swap, repair and replace forever. Over the years every piece might change, but the hose remains. Ancient philosophers argued about this for centuries. Firefighters just use it.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Double-jacketed polyester with a rubber liner handles 400 psi without breaking a sweat, and the fire-engine red finish looks great coiled on a truck, on a reel or on the floor of your hallway.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "845",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships coiled. Uncoiling is a team-building exercise.",
+    "compare_at_price": "4800"
+  },
+  "published": true,
+  "slug": "blazenhoff-hose-of-theseus-1000-ft",
+  "path": null,
+  "full_slug": "shop/fire-suppression/blazenhoff-hose-of-theseus-1000-ft",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169187757385,
+    "uuid": "5a23f7dc-efc8-4422-a2c3-43632027b804",
+    "name": "Fire Suppression",
+    "slug": "fire-suppression",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169187757385,
+      "name": "Fire Suppression",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "fire-suppression",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -20,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

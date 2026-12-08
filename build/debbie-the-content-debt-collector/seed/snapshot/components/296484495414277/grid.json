@@ -1,0 +1,40 @@
+{
+  "name": "grid",
+  "display_name": "Grid",
+  "description": null,
+  "created_at": "2026-11-10T14:22:12.483Z",
+  "updated_at": "2026-11-10T14:48:21.790Z",
+  "id": 240152299456459,
+  "schema": {
+    "headline": {
+      "type": "text",
+      "pos": 0,
+      "id": "bwZxMAD6TnS08p-exM2g6Q"
+    },
+    "columns": {
+      "type": "bloks",
+      "id": "xPh9wkN6RJe_KHEmG6QZaw",
+      "pos": 1,
+      "restrict_components": true,
+      "component_whitelist": [
+        "feature",
+        "testimonial"
+      ]
+    }
+  },
+  "image": null,
+  "preview_field": null,
+  "is_root": false,
+  "preview_tmpl": null,
+  "is_nestable": true,
+  "all_presets": [],
+  "preset_id": null,
+  "real_name": "Grid",
+  "component_group_uuid": null,
+  "color": null,
+  "icon": null,
+  "internal_tags_list": [],
+  "internal_tag_ids": [],
+  "content_type_asset_preview": null,
+  "metadata": {}
+}

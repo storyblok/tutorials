@@ -1,0 +1,166 @@
+{
+  "name": "Tankerella “Bunk Bed Boulevard” Floating Hotel",
+  "parent_id": 240169189236046,
+  "group_id": "89e320e7-570e-4311-95c0-39255042ea66",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169278639592,
+  "uuid": "70093c63-dfc5-44f4-8c30-24225ec0ccc7",
+  "is_folder": false,
+  "content": {
+    "_uid": "77d28b7b-4cc8-4c6f-a990-d5f5467b08c2",
+    "badge": "",
+    "brand": "dd7be6a7-07db-4003-97a8-b2a70ed695ca",
+    "image": {
+      "id": 240169011772704,
+      "alt": "Cartoon illustration of a ship carrying a big hotel block with rows of windows, with a starburst sticker that reads “ALL-YOU-CAN- EAT BREAKFAST”",
+      "name": "",
+      "focus": "",
+      "title": "Tankerella “Bunk Bed Boulevard” Floating Hotel",
+      "filename": "https://a.storyblok.com/f/296484495414277/086457eaf5/tankerella-bunk-bed-boulevard-floating-hotel.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "88000000",
+    "specs": [
+      {
+        "_uid": "12806225-ab8e-46d5-aa06-9dc46992f919",
+        "label": "Beds",
+        "value": "500",
+        "component": "spec"
+      },
+      {
+        "_uid": "d8638e58-1ff1-4eb9-a7e1-ef19f11bd1fb",
+        "label": "Length",
+        "value": "430 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "ad31d69c-7100-407f-acbc-181a2f719fb7",
+        "label": "Gym",
+        "value": "Yes",
+        "component": "spec"
+      },
+      {
+        "_uid": "ab58d96d-62e4-44ad-a3ab-157324798701",
+        "label": "Waffles per day",
+        "value": "3,000",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.9",
+    "tagline": "Bunks for 500, breakfast for 5,000.",
+    "component": "product",
+    "fine_print": "Housekeeping does not make bunk beds after 10 a.m. Please hang the sign.",
+    "highlights": [
+      {
+        "_uid": "293a5227-5f73-4ee2-aba9-77503690aa18",
+        "text": "Cozy two-person cabins, each with a porthole and a reading light.",
+        "title": "500 bunks",
+        "component": "highlight"
+      },
+      {
+        "_uid": "75bb48ab-b0ff-48c9-af6e-5f3e31ba883e",
+        "text": "A telescopic walkway links straight to the neighboring platform.",
+        "title": "Gangway connection",
+        "component": "highlight"
+      },
+      {
+        "_uid": "8ee31218-c60e-468d-a134-0fd43ce749ae",
+        "text": "Waffles. Omelets. A pancake robot. You’ll see.",
+        "title": "Legendary buffet",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Big offshore responses need big crews, and big crews need somewhere to sleep. A “flotel” is a floating hotel that parks next to a platform or response site, so hundreds of workers can eat, sleep and recover close to the action.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Bunk Bed Boulevard has 500 beds, a cinema, a gym and a breakfast buffet so legendary that crews have been known to extend their rotation just for the waffles.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "31",
+    "stock_status": "made_to_order",
+    "shipping_note": "Sails to you. Check-in at 3 p.m.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "tankerella-bunk-bed-boulevard-floating-hotel",
+  "path": null,
+  "full_slug": "shop/rigs/tankerella-bunk-bed-boulevard-floating-hotel",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169189236046,
+    "uuid": "e0b87396-49c5-4876-91fc-6d39e2271899",
+    "name": "Rigs & Relief Wells",
+    "slug": "rigs",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169189236046,
+      "name": "Rigs & Relief Wells",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "rigs",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -120,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

@@ -1,0 +1,166 @@
+{
+  "name": "Sir Skimsalot Skimmy McSkimface Dedicated Skimming Vessel",
+  "parent_id": 240169191791953,
+  "group_id": "7501a501-e70c-41fc-9602-9c47d509d8b0",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169265622481,
+  "uuid": "a13f003b-0abf-4e88-ac11-5cfac12d03db",
+  "is_folder": false,
+  "content": {
+    "_uid": "c0a69e8d-5e73-4dd2-a875-e6b447d11994",
+    "badge": "bestseller",
+    "brand": "9b10bf8d-1db9-44aa-a352-8fca8880cd10",
+    "image": {
+      "id": 240168954203408,
+      "alt": "Cartoon illustration of a boat with yellow sweeping arms pushing through an oil slick, with a starburst sticker that reads “THE PUBLIC NAMED IT”",
+      "name": "",
+      "focus": "",
+      "title": "Sir Skimsalot Skimmy McSkimface Dedicated Skimming Vessel",
+      "filename": "https://a.storyblok.com/f/296484495414277/079fd63e6a/sir-skimsalot-skimmy-mcskimface-skimming-vessel.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "9750000",
+    "specs": [
+      {
+        "_uid": "da8f0b4f-d629-400b-a4b9-bbf50c81b07c",
+        "label": "Length",
+        "value": "210 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "fa578593-7184-4be6-a846-4c121eb18ede",
+        "label": "Recovery rate",
+        "value": "2,000 bbl/day",
+        "component": "spec"
+      },
+      {
+        "_uid": "91bf58d4-b52c-451a-a6af-8898241b59a7",
+        "label": "Storage",
+        "value": "4,000 bbl",
+        "component": "spec"
+      },
+      {
+        "_uid": "d1ca17cd-06b7-48e3-a678-40aecb8d4989",
+        "label": "Followers",
+        "value": "2.4 million",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.9",
+    "tagline": "The public voted. We regret nothing.",
+    "component": "product",
+    "fine_print": "Name changes are not available. We tried. The internet said no.",
+    "highlights": [
+      {
+        "_uid": "2bc09191-4fad-4ee7-a518-6a6c599bf60e",
+        "text": "Twin outrigger booms funnel oil straight into the skimmers.",
+        "title": "Sweeping arms",
+        "component": "highlight"
+      },
+      {
+        "_uid": "76ec8f13-0a99-4c13-a56b-5c35d3ac33d7",
+        "text": "Rotating brushes grab even thick, weathered oil.",
+        "title": "Brush skimmers",
+        "component": "highlight"
+      },
+      {
+        "_uid": "e6653ea3-eec4-415f-a6d3-2b4d1ed7d80b",
+        "text": "2.4 million followers. Posts mostly selfies with seagulls.",
+        "title": "Internet famous",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "We held an online poll to name our new purpose-built skimming vessel. We should have seen this coming. Skimmy McSkimface has sweeping arms on both sides that funnel oil into built-in brush skimmers, recovering oil as it cruises through a slick.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "It recovers up to 2,000 barrels a day, stores 4,000 barrels on board and has the most popular social media account in the entire spill-response industry.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "1532",
+    "stock_status": "in_stock",
+    "shipping_note": "Sails to you. Expect paparazzi.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "sir-skimsalot-skimmy-mcskimface-skimming-vessel",
+  "path": null,
+  "full_slug": "shop/vessels/sir-skimsalot-skimmy-mcskimface-skimming-vessel",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169191791953,
+    "uuid": "107d6b84-3ad8-46a4-a103-9ff2effb4a49",
+    "name": "Ships & Tankers",
+    "slug": "vessels",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169191791953,
+      "name": "Ships & Tankers",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "vessels",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -110,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

@@ -1,0 +1,166 @@
+{
+  "name": "Thermoskin Heat-Shield Folding Privacy Screen",
+  "parent_id": 240169187757385,
+  "group_id": "04a1e4b3-f2fa-429f-ba3b-a911ef71974f",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169282002412,
+  "uuid": "2e3b46e3-0bec-4f01-baf0-2dd71918ec67",
+  "is_folder": false,
+  "content": {
+    "_uid": "94fc857a-b399-4020-ac7b-954f89c8f286",
+    "badge": "new",
+    "brand": "214e4cbe-8ffc-4742-b4f5-c46e848f909d",
+    "image": {
+      "id": 240169032129830,
+      "alt": "Cartoon illustration of a four-panel folding metal heat shield with a small window, with a starburst sticker that reads “BLOCKS 2,000°F & NOSY LOOKS”",
+      "name": "",
+      "focus": "",
+      "title": "Thermoskin Heat-Shield Folding Privacy Screen",
+      "filename": "https://a.storyblok.com/f/296484495414277/27a19f19f5/thermoskin-heat-shield-folding-privacy-screen.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "3150",
+    "specs": [
+      {
+        "_uid": "6b9e32f1-1862-43ba-abd8-18ea65933861",
+        "label": "Panels",
+        "value": "4 × 3 ft × 7 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "a7d8ef71-efcf-4c27-af21-21b2fe4a167f",
+        "label": "Max radiant heat",
+        "value": "2,000°F",
+        "component": "spec"
+      },
+      {
+        "_uid": "aa99a0c9-c3f6-494b-a5b8-75585a3b16bb",
+        "label": "Weight",
+        "value": "88 lb",
+        "component": "spec"
+      },
+      {
+        "_uid": "d32b8092-827c-4087-a437-861f31abcac3",
+        "label": "Finish",
+        "value": "Mirror-shiny",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.4",
+    "tagline": "A wall between you and the fire. Also between you and your neighbors.",
+    "component": "product",
+    "fine_print": "Not a substitute for distance, common sense or a proximity suit. Very good at blocking selfies.",
+    "highlights": [
+      {
+        "_uid": "23f15b1f-9161-4926-afbd-ccacc2467503",
+        "text": "Aluminized panels bounce back up to 95% of the heat. The fire takes it personally.",
+        "title": "Reflects radiant heat",
+        "component": "highlight"
+      },
+      {
+        "_uid": "4f90e341-ef18-47ad-a10c-dd740404e52e",
+        "text": "Four hinged panels pack down to the size of a large pizza box. A very large pizza.",
+        "title": "Folds flat",
+        "component": "highlight"
+      },
+      {
+        "_uid": "827ac5f2-4b1b-4520-abec-01bad465cd1e",
+        "text": "A heat-resistant viewing port lets you keep an eye on the fire without the fire keeping an eye on you.",
+        "title": "Peekaboo window",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Wellhead crews have long crept up on fires from behind sheets of corrugated steel. The Thermoskin Heat-Shield turns that idea into a four-panel folding screen with an aluminized face that bounces radiant heat right back where it came from.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Unfold it next to a burning well and work in relative comfort. Fold it up and use it as a windbreak at the beach, a privacy screen at the spa or a dramatic backdrop for your podcast.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "312",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships flat. Arrives looking like a giant gift.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "thermoskin-heat-shield-folding-privacy-screen",
+  "path": null,
+  "full_slug": "shop/fire-suppression/thermoskin-heat-shield-folding-privacy-screen",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169187757385,
+    "uuid": "5a23f7dc-efc8-4422-a2c3-43632027b804",
+    "name": "Fire Suppression",
+    "slug": "fire-suppression",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169187757385,
+      "name": "Fire Suppression",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "fire-suppression",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -90,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

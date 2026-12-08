@@ -1,0 +1,166 @@
+{
+  "name": "Mudlove Top Kill Heavyweight Mud, 16 ppg, 1,000 Barrels",
+  "parent_id": 240169192516947,
+  "group_id": "89eb8d7c-6388-4a04-a8b9-fe4264119f8e",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169246596534,
+  "uuid": "567d3a62-ce44-4395-87c1-03d25876ffa3",
+  "is_folder": false,
+  "content": {
+    "_uid": "3d4de5c1-f2fc-48e9-a029-e0265934aa98",
+    "badge": "staff_pick",
+    "brand": "ddea66b6-6cb2-4798-b7c8-d181b6afb974",
+    "image": {
+      "id": 240168839486695,
+      "alt": "Cartoon illustration of a drum overflowing with thick brown drilling mud, with a starburst sticker that reads “HEAVIER THAN YOUR PROBLEMS”",
+      "name": "",
+      "focus": "",
+      "title": "Mudlove Top Kill Heavyweight Mud, 16 ppg, 1,000 Barrels",
+      "filename": "https://a.storyblok.com/f/296484495414277/98a11bbf47/mudlove-top-kill-heavyweight-mud-1000-bbl.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "58000",
+    "specs": [
+      {
+        "_uid": "289d82cf-d811-4cac-a935-d4e484948a64",
+        "label": "Volume",
+        "value": "1,000 bbl",
+        "component": "spec"
+      },
+      {
+        "_uid": "00263a45-f3bc-446b-ad3a-57d75ab374a4",
+        "label": "Density",
+        "value": "16 lb/gal",
+        "component": "spec"
+      },
+      {
+        "_uid": "7057a086-01e1-4944-a375-e972c4cbece8",
+        "label": "Base",
+        "value": "Water-based, barite weighted",
+        "component": "spec"
+      },
+      {
+        "_uid": "15e9343f-56bb-462d-a3be-cd0d46b18aae",
+        "label": "Texture",
+        "value": "Chocolate pudding",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.4",
+    "tagline": "Push down harder than the well pushes up.",
+    "component": "product",
+    "fine_print": "Not a face mask. Not a pudding. We know it looks like both.",
+    "highlights": [
+      {
+        "_uid": "239e77e4-fbf9-4aa9-a084-7e0371e95f37",
+        "text": "Nearly twice as heavy as water, and twice as stubborn.",
+        "title": "16 ppg density",
+        "component": "highlight"
+      },
+      {
+        "_uid": "b5ad06d3-968b-4d5c-a0d0-593835e18ac2",
+        "text": "Fine-ground mineral weight for a smooth, even push.",
+        "title": "Barite blend",
+        "component": "highlight"
+      },
+      {
+        "_uid": "1717f9ac-b018-46b9-a99f-7b1eeefaf92a",
+        "text": "Our customers’ pores have never looked better. We don’t recommend asking how they know.",
+        "title": "Spa grade",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "A “top kill” means pumping super-heavy drilling mud into a well from the top, faster than oil can rush out, until the mud’s sheer weight pins the reservoir back down. It takes a lot of pumps, a lot of mud and a lot of nerve.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Mudlove’s 16-pounds-per-gallon formula is blended from premium barite and the tears of reservoirs that thought they could win. Smooth, dense and spa-grade, it’s the heaviest hug your well will ever get.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "298",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships by tanker truck convoy. Wear old shoes.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "mudlove-top-kill-heavyweight-mud-1000-bbl",
+  "path": null,
+  "full_slug": "shop/well-control/mudlove-top-kill-heavyweight-mud-1000-bbl",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169192516947,
+    "uuid": "9cf5aba3-812a-4877-843b-1c9318402fb4",
+    "name": "Capping & Well Control",
+    "slug": "well-control",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169192516947,
+      "name": "Capping & Well Control",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "well-control",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -100,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

@@ -1,0 +1,166 @@
+{
+  "name": "Shovelution Rathole & Mousehole Drill-Floor Broom Set",
+  "parent_id": 240169187757384,
+  "group_id": "0b4dc65c-15c1-493c-97d4-d06a2151e640",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169258991049,
+  "uuid": "c1e43c92-4f3b-4a53-b908-ea41143312a3",
+  "is_folder": false,
+  "content": {
+    "_uid": "732bac8f-8cdd-4a4c-ade9-2f1d6bac35f3",
+    "badge": "",
+    "brand": "4854bef2-d8ee-4cef-8e78-6ffe574cf18d",
+    "image": {
+      "id": 240168933887242,
+      "alt": "Cartoon illustration of a stiff-bristled broom, with a starburst sticker that reads “NO RATS. NO MICE.”",
+      "name": "",
+      "focus": "",
+      "title": "Shovelution Rathole & Mousehole Drill-Floor Broom Set",
+      "filename": "https://a.storyblok.com/f/296484495414277/e6934da656/shovelution-rathole-mousehole-broom-set.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "44.99",
+    "specs": [
+      {
+        "_uid": "1ff1e551-6db2-4486-a1ad-10117c2a7f6e",
+        "label": "Floor broom",
+        "value": "24\" head",
+        "component": "spec"
+      },
+      {
+        "_uid": "5159490e-0d52-42e7-a024-f07f690f625e",
+        "label": "Hole broom",
+        "value": "6\" head",
+        "component": "spec"
+      },
+      {
+        "_uid": "7981b494-0519-47db-a1da-697c2c2c76ad",
+        "label": "Handle",
+        "value": "60\" fiberglass",
+        "component": "spec"
+      },
+      {
+        "_uid": "52564c06-bb8b-4b09-abc6-a37f1a9379e3",
+        "label": "Rodents",
+        "value": "0",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.5",
+    "tagline": "Named after two holes in the rig floor. Contains no rodents.",
+    "component": "product",
+    "fine_print": "The rodent-free guarantee covers the product, not your rig.",
+    "highlights": [
+      {
+        "_uid": "99131889-9a13-495f-a54d-39d1031a114b",
+        "text": "A wide floor broom and a slim hole broom.",
+        "title": "Two brooms",
+        "component": "highlight"
+      },
+      {
+        "_uid": "6e41c6c1-c7a3-41fc-abb0-047c635e6a5c",
+        "text": "Stiff synthetic bristles that won’t soften or stain.",
+        "title": "Oil-proof bristles",
+        "component": "highlight"
+      },
+      {
+        "_uid": "f2f1c90e-cdb2-4559-af53-f13ee08e1094",
+        "text": "Guaranteed. We checked twice.",
+        "title": "Rodent-free",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "On a drilling rig floor, the “rathole” and “mousehole” are holes where the kelly and the next joint of pipe wait their turn. They’re also where all the mud ends up. This two-broom set is built to scrub them out.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The big broom handles the rig floor, the skinny broom reaches into the holes and both have stiff, oil-resistant bristles. Absolutely zero rats or mice are included.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "674",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships in 1–2 days.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "shovelution-rathole-mousehole-broom-set",
+  "path": null,
+  "full_slug": "shop/hand-tools/shovelution-rathole-mousehole-broom-set",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169187757384,
+    "uuid": "a078f78b-bd3b-4113-9b70-51ab59ee16d5",
+    "name": "Hand Tools & Pipes",
+    "slug": "hand-tools",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169187757384,
+      "name": "Hand Tools & Pipes",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "hand-tools",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -90,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

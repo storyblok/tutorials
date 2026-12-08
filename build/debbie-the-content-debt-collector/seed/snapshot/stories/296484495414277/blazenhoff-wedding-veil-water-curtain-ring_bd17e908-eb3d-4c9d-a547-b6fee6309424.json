@@ -1,0 +1,166 @@
+{
+  "name": "Blazenhoff “Wedding Veil” Water Curtain Sprinkler Ring",
+  "parent_id": 240169187757385,
+  "group_id": "5e3fb8db-48c0-451a-8531-b82882f9bd64",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169213058426,
+  "uuid": "bd17e908-eb3d-4c9d-a547-b6fee6309424",
+  "is_folder": false,
+  "content": {
+    "_uid": "3e1e8e53-4bc0-412a-a510-d296f65e207e",
+    "badge": "",
+    "brand": "e4645369-42f4-43c8-9936-26bc38dc4265",
+    "image": {
+      "id": 240168548584563,
+      "alt": "Cartoon illustration of a ring of sprinkler nozzles around a wellhead, spraying a curtain of water, with a starburst sticker that reads “SAY “I DO” TO SAFETY”",
+      "name": "",
+      "focus": "",
+      "title": "Blazenhoff “Wedding Veil” Water Curtain Sprinkler Ring",
+      "filename": "https://a.storyblok.com/f/296484495414277/70ca6b468d/blazenhoff-wedding-veil-water-curtain-ring.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "22000",
+    "specs": [
+      {
+        "_uid": "4b63ee15-90d1-4bf3-a099-3ede80f26f58",
+        "label": "Diameter",
+        "value": "Up to 20 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "c6c76277-f034-47d0-a8be-6ae5d0c64a04",
+        "label": "Nozzles",
+        "value": "64",
+        "component": "spec"
+      },
+      {
+        "_uid": "8ff2aad2-3e1e-44ee-a51d-d81bd2a2ed26",
+        "label": "Water demand",
+        "value": "1,500 gal/min",
+        "component": "spec"
+      },
+      {
+        "_uid": "2ff3515e-95c6-4867-ada5-909a74e23e7f",
+        "label": "Assembly time",
+        "value": "12 min (plus vows)",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.5",
+    "tagline": "Something old, something new, something borrowed, something with 64 nozzles.",
+    "component": "product",
+    "fine_print": "Not suitable for actual weddings. Okay, it’s suitable, but please check with the venue first.",
+    "highlights": [
+      {
+        "_uid": "ae6fd0e9-10fa-4ceb-a560-442b8b3c0553",
+        "text": "An even, 360° curtain of mist that keeps heat away from your crew.",
+        "title": "64 fan nozzles",
+        "component": "highlight"
+      },
+      {
+        "_uid": "fdc1fe80-f1e1-4e2a-a133-651124c9d66a",
+        "text": "Eight lightweight sections click together around the wellhead in minutes.",
+        "title": "Snap-ring design",
+        "component": "highlight"
+      },
+      {
+        "_uid": "54a6aeb3-4edd-4a20-ac2a-e367af3092b2",
+        "text": "Optional white finish for the sentimental firefighter.",
+        "title": "Ceremony ready",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Wedding Veil wraps your wellhead in a shimmering curtain of water mist that cools the air and shields your crew from radiant heat while they work. It’s the most romantic thing that has ever happened to a burning oil well.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The ring snaps together in eight sections around any wellhead up to 20 feet wide, and its 64 fan nozzles create a perfect veil of protection. Bring tissues. People cry.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "88",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships in 3 days. Rice not included.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "blazenhoff-wedding-veil-water-curtain-ring",
+  "path": null,
+  "full_slug": "shop/fire-suppression/blazenhoff-wedding-veil-water-curtain-ring",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169187757385,
+    "uuid": "5a23f7dc-efc8-4422-a2c3-43632027b804",
+    "name": "Fire Suppression",
+    "slug": "fire-suppression",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169187757385,
+      "name": "Fire Suppression",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "fire-suppression",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -30,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

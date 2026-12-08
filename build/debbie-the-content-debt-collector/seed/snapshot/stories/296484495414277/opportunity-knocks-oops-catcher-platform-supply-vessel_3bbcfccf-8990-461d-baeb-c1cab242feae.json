@@ -1,0 +1,166 @@
+{
+  "name": "Opportunity Knocks “Oops-Catcher” Platform Supply Vessel",
+  "parent_id": 240169191791953,
+  "group_id": "8855d561-fe55-42ab-a7a8-66c2e6cf9652",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169253330367,
+  "uuid": "3bbcfccf-8990-461d-baeb-c1cab242feae",
+  "is_folder": false,
+  "content": {
+    "_uid": "9962a50d-3fa7-4dd0-ac08-49fc28172ff1",
+    "badge": "",
+    "brand": "3b34c1b0-c572-4d88-b9c6-40b3711ea057",
+    "image": {
+      "id": 240168868506869,
+      "alt": "Cartoon illustration of a supply vessel with cargo containers on its long deck, with a starburst sticker that reads “DELIVERS EVERYTHING BUT EXCUSES”",
+      "name": "",
+      "focus": "",
+      "title": "Opportunity Knocks “Oops-Catcher” Platform Supply Vessel",
+      "filename": "https://a.storyblok.com/f/296484495414277/0a724d3555/opportunity-knocks-oops-catcher-platform-supply-vessel.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "31000000",
+    "specs": [
+      {
+        "_uid": "3a6d4149-ec4b-4bc3-aa4f-5ff6ad75a15b",
+        "label": "Length",
+        "value": "290 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "012dc489-01a0-4d33-af78-3ceed8a5de20",
+        "label": "Deck area",
+        "value": "10,000 sq ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "19885359-7f9b-4237-ac4d-91f91c2fd097",
+        "label": "Mud capacity",
+        "value": "8,000 bbl",
+        "component": "spec"
+      },
+      {
+        "_uid": "4dabba73-0e35-4a36-a5f6-4075ba57b1fe",
+        "label": "Cookies",
+        "value": "Unlimited",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.8",
+    "tagline": "Delivers mud, fuel, food and pep talks to platforms far, far away.",
+    "component": "product",
+    "fine_print": "Cookies may contain nuts, gluten and an irresponsible amount of butter.",
+    "highlights": [
+      {
+        "_uid": "585a1b1a-5691-4daa-a13f-841e40d41724",
+        "text": "10,000 sq ft of open deck for pipe, containers and equipment.",
+        "title": "Huge cargo deck",
+        "component": "highlight"
+      },
+      {
+        "_uid": "8fa063ab-5214-464c-ae79-8c7b8524b55a",
+        "text": "Separate tanks for mud, brine, fuel, water and methanol.",
+        "title": "Multi-fluid tanks",
+        "component": "highlight"
+      },
+      {
+        "_uid": "60c06eaa-fa82-49c8-a49b-ef0e3066a058",
+        "text": "Fresh-baked cookies with every delivery. Customer satisfaction: 100%.",
+        "title": "Cookie galley",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Platform supply vessels are the delivery vans of the offshore world. They haul drilling mud, cement, fuel, water, pipe and groceries out to rigs, and during a blowout response they’re the lifeline that keeps everything running.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Oops-Catcher has a giant open deck, tanks for every kind of liquid and a galley that bakes cookies for every platform it visits. Delivery has never been so delicious.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "36",
+    "stock_status": "in_stock",
+    "shipping_note": "Sails to you. With cookies.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "opportunity-knocks-oops-catcher-platform-supply-vessel",
+  "path": null,
+  "full_slug": "shop/vessels/opportunity-knocks-oops-catcher-platform-supply-vessel",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169191791953,
+    "uuid": "107d6b84-3ad8-46a4-a103-9ff2effb4a49",
+    "name": "Ships & Tankers",
+    "slug": "vessels",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169191791953,
+      "name": "Ships & Tankers",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "vessels",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -50,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

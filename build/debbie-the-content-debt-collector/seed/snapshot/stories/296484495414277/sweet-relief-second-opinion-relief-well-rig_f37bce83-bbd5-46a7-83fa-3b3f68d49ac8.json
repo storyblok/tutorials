@@ -1,0 +1,166 @@
+{
+  "name": "Sweet Relief “Second Opinion” Relief Well Drilling Rig",
+  "parent_id": 240169189236046,
+  "group_id": "52fbe843-6a63-49e8-bdd8-054ee1ad9ea6",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169274584547,
+  "uuid": "f37bce83-bbd5-46a7-83fa-3b3f68d49ac8",
+  "is_folder": false,
+  "content": {
+    "_uid": "bf7feda5-a6f7-4bd4-ab50-aeba01397a81",
+    "badge": "bestseller",
+    "brand": "77a43239-96cc-4fc1-a6f6-ffca5d5fe119",
+    "image": {
+      "id": 240169007488286,
+      "alt": "Cartoon illustration of a drilling rig with a lattice derrick tower and a driller's cabin, with a starburst sticker that reads “ALWAYS GET A SECOND OPINION”",
+      "name": "",
+      "focus": "",
+      "title": "Sweet Relief “Second Opinion” Relief Well Drilling Rig",
+      "filename": "https://a.storyblok.com/f/296484495414277/3c8d7a28c7/sweet-relief-second-opinion-relief-well-rig.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "95000000",
+    "specs": [
+      {
+        "_uid": "b4e36d18-7588-4986-a858-08d087182d4c",
+        "label": "Depth capacity",
+        "value": "25,000 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "5e02c9cf-504f-40c7-a38f-27b48b8ec149",
+        "label": "Drawworks",
+        "value": "2,000 hp",
+        "component": "spec"
+      },
+      {
+        "_uid": "a4f9b524-a603-4e78-a871-20a745f5aa01",
+        "label": "Mast height",
+        "value": "152 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "f65a8baf-e229-461f-a818-525c34da1219",
+        "label": "Bells",
+        "value": "1",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.9",
+    "tagline": "When one well is too many, drill another.",
+    "component": "product",
+    "fine_print": "Interception accuracy depends on geology, survey data and good karma.",
+    "highlights": [
+      {
+        "_uid": "8efc0f52-4931-4719-acb3-719b5207b6bf",
+        "text": "Directional drilling tools steer the bit to a target the size of a dinner plate, miles away.",
+        "title": "Precision steering",
+        "component": "highlight"
+      },
+      {
+        "_uid": "0d6ffeea-9197-457e-a9c1-0209b9c50c5f",
+        "text": "The muscle to drill deep and pull long strings of pipe.",
+        "title": "2,000 hp drawworks",
+        "component": "highlight"
+      },
+      {
+        "_uid": "eae3e2f0-c01e-4441-ad49-46f0f9fe63f2",
+        "text": "Ring it when you intercept. It’s tradition (as of now).",
+        "title": "Victory bell",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "A relief well is the gold standard for killing a blowout for good. You drill a second well, sometimes miles deep, steer it into the original wellbore and pump in heavy mud and cement from below. In 2010, the runaway Gulf of Mexico well was finally declared dead this way after months of work.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Second Opinion is a land rig built for exactly that job, with precision steering and a crew cabin that smells faintly of victory and fresh coffee.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "27",
+    "stock_status": "made_to_order",
+    "shipping_note": "Ships on 60 trucks. Rig-up included.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "sweet-relief-second-opinion-relief-well-rig",
+  "path": null,
+  "full_slug": "shop/rigs/sweet-relief-second-opinion-relief-well-rig",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169189236046,
+    "uuid": "e0b87396-49c5-4876-91fc-6d39e2271899",
+    "name": "Rigs & Relief Wells",
+    "slug": "rigs",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169189236046,
+      "name": "Rigs & Relief Wells",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "rigs",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -100,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

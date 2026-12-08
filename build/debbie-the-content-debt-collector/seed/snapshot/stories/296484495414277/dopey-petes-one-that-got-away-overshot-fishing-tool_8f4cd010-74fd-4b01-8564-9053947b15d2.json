@@ -1,0 +1,166 @@
+{
+  "name": "Dopey Pete’s “The One That Got Away” Overshot Fishing Tool",
+  "parent_id": 240169187757384,
+  "group_id": "f12d63a7-18ef-4293-b2ed-8fc8b4903a06",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169221217673,
+  "uuid": "8f4cd010-74fd-4b01-8564-9053947b15d2",
+  "is_folder": false,
+  "content": {
+    "_uid": "37a37aef-73f2-4b91-af3f-7a7b5df01e73",
+    "badge": "",
+    "brand": "a774e71a-8733-41c3-a027-27d053a2a701",
+    "image": {
+      "id": 240168630516877,
+      "alt": "Cartoon illustration of a giant fishing hook catching a piece of pipe, with a starburst sticker that reads “CATCH OF THE DAY”",
+      "name": "",
+      "focus": "",
+      "title": "Dopey Pete’s “The One That Got Away” Overshot Fishing Tool",
+      "filename": "https://a.storyblok.com/f/296484495414277/8932b37412/dopey-petes-one-that-got-away-overshot-fishing-tool.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "8400",
+    "specs": [
+      {
+        "_uid": "bef08e89-9bd2-4620-ac37-4f2c54257387",
+        "label": "Catch range",
+        "value": "2⅜\" to 5\" pipe",
+        "component": "spec"
+      },
+      {
+        "_uid": "1063c48d-e886-43e6-ac89-e128c0117ca3",
+        "label": "Max pull",
+        "value": "400,000 lb",
+        "component": "spec"
+      },
+      {
+        "_uid": "83438355-9e32-49d0-ab7c-56ede82b2a71",
+        "label": "Length",
+        "value": "6 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "3123901b-a438-4b8f-a797-796fe81e10cf",
+        "label": "Fish caught",
+        "value": "3,000+",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.7",
+    "tagline": "Catches the pipe you dropped two miles down.",
+    "component": "product",
+    "fine_print": "Not for catching actual fish. The bass have filed complaints.",
+    "highlights": [
+      {
+        "_uid": "7fec2112-4984-4618-a154-5cc958802bd0",
+        "text": "Slides over lost pipe and bites down when you pull up.",
+        "title": "Spiral grapple",
+        "component": "highlight"
+      },
+      {
+        "_uid": "1fce6d41-54ef-45e4-a257-514841ce4a23",
+        "text": "Lets go cleanly if the fish won’t budge.",
+        "title": "Release mechanism",
+        "component": "highlight"
+      },
+      {
+        "_uid": "a08543e1-5bab-4211-a3b0-e18f46e679e0",
+        "text": "Includes a logbook to record your catches.",
+        "title": "Bragging rights",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "In oilfield speak, “fishing” means retrieving tools or pipe that broke off or got dropped down a well. An overshot slides down over the lost pipe, grabs it with a spiral grapple and pulls it back up.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The One That Got Away has caught more than 3,000 lost pieces of pipe in its career, and every single catch makes a great story. The best fishermen are never in a hurry.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "87",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships in a tackle box. A very big tackle box.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "dopey-petes-one-that-got-away-overshot-fishing-tool",
+  "path": null,
+  "full_slug": "shop/hand-tools/dopey-petes-one-that-got-away-overshot-fishing-tool",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169187757384,
+    "uuid": "a078f78b-bd3b-4113-9b70-51ab59ee16d5",
+    "name": "Hand Tools & Pipes",
+    "slug": "hand-tools",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169187757384,
+      "name": "Hand Tools & Pipes",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "hand-tools",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -20,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

@@ -1,0 +1,166 @@
+{
+  "name": "Dopey Pete’s “The Long Story” 31 ft Joint of Drill Pipe",
+  "parent_id": 240169187757384,
+  "group_id": "ed33f0a4-3a9d-4f96-93e2-f5370d6f324e",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169221987724,
+  "uuid": "501fe80a-d0d7-4ded-aced-ab4fd0466646",
+  "is_folder": false,
+  "content": {
+    "_uid": "d82c2901-627a-4318-a700-8710af53c7bb",
+    "badge": "",
+    "brand": "a774e71a-8733-41c3-a027-27d053a2a701",
+    "image": {
+      "id": 240168646962323,
+      "alt": "Cartoon illustration of a long joint of drill pipe with a stripe, with a starburst sticker that reads “IT’S A LONG STORY”",
+      "name": "",
+      "focus": "",
+      "title": "Dopey Pete’s “The Long Story” 31 ft Joint of Drill Pipe",
+      "filename": "https://a.storyblok.com/f/296484495414277/14930b8022/dopey-petes-the-long-story-drill-pipe-joint.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "2890",
+    "specs": [
+      {
+        "_uid": "98cf4152-ec17-41dc-a657-e35c95162c37",
+        "label": "Length",
+        "value": "31 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "11978dd8-b55c-497a-affe-f35b0cc0248e",
+        "label": "Diameter",
+        "value": "5\"",
+        "component": "spec"
+      },
+      {
+        "_uid": "49a55017-22f5-4673-a217-d9a13122697b",
+        "label": "Grade",
+        "value": "S-135",
+        "component": "spec"
+      },
+      {
+        "_uid": "681fdb70-8578-49cb-ae7d-92da3251a728",
+        "label": "Weight",
+        "value": "610 lb",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.6",
+    "tagline": "Thirty-one feet of steel and a very long story.",
+    "component": "product",
+    "fine_print": "Not a curtain rod. Not a flagpole. Okay, it could be a flagpole.",
+    "highlights": [
+      {
+        "_uid": "029d7b71-029e-4e35-a565-75cea4df3a8b",
+        "text": "High-strength grade for deep, demanding wells.",
+        "title": "S-135 steel",
+        "component": "highlight"
+      },
+      {
+        "_uid": "bf7f9931-3fd8-4c6a-adf9-79b5b26fcc70",
+        "text": "A wear-resistant coating protects the connections from abrasion.",
+        "title": "Hardbanded tool joints",
+        "component": "highlight"
+      },
+      {
+        "_uid": "0856ba91-eb28-4f20-a891-1d68c9295874",
+        "text": "Identifies genuine Dopey Pete’s pipe. The story behind it is classified.",
+        "title": "Pete’s stripe",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Drill pipe comes in “joints” about 31 feet long, screwed together by the hundreds to reach thousands of feet down. Each one is heat-treated steel with thick tool joints at either end, built to twist, pull and push for years.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Long Story is premium 5-inch S-135 pipe, inspected end to end and painted with a stripe so you know it’s one of Pete’s. Ask Pete about the stripe. Actually, don’t. It’s a long story.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "412",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships by flatbed. Minimum order: 1 (a long one).",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "dopey-petes-the-long-story-drill-pipe-joint",
+  "path": null,
+  "full_slug": "shop/hand-tools/dopey-petes-the-long-story-drill-pipe-joint",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169187757384,
+    "uuid": "a078f78b-bd3b-4113-9b70-51ab59ee16d5",
+    "name": "Hand Tools & Pipes",
+    "slug": "hand-tools",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169187757384,
+      "name": "Hand Tools & Pipes",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "hand-tools",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -30,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

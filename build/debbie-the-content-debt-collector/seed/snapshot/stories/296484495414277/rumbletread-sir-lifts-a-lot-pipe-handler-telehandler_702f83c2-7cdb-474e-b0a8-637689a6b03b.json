@@ -1,0 +1,166 @@
+{
+  "name": "Rumbletread Sir Lifts-a-Lot Pipe Handler Telehandler",
+  "parent_id": 240169188703564,
+  "group_id": "7fb7f762-5db0-4ab9-8ae9-be75401424a1",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169257430468,
+  "uuid": "702f83c2-7cdb-474e-b0a8-637689a6b03b",
+  "is_folder": false,
+  "content": {
+    "_uid": "64f37e03-a039-4e81-a94b-73d88369d23b",
+    "badge": "",
+    "brand": "97de91cd-a4f9-48ec-9e18-d9e30ca71eeb",
+    "image": {
+      "id": 240168909290754,
+      "alt": "Cartoon illustration of a wheeled telehandler lifting a pipe on its forks, with a starburst sticker that reads “PIPES? HE LOVES PIPES”",
+      "name": "",
+      "focus": "",
+      "title": "Rumbletread Sir Lifts-a-Lot Pipe Handler Telehandler",
+      "filename": "https://a.storyblok.com/f/296484495414277/80c82b4b76/rumbletread-sir-lifts-a-lot-pipe-handler-telehandler.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "189000",
+    "specs": [
+      {
+        "_uid": "32950e32-faaa-4877-a6a6-38a22353a365",
+        "label": "Lift capacity",
+        "value": "12,000 lb",
+        "component": "spec"
+      },
+      {
+        "_uid": "0bc69eaa-ca0d-4e9a-ad8e-304bbc5691ef",
+        "label": "Max lift height",
+        "value": "55 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "2e5d688a-cca6-4962-ab6e-108eab958c28",
+        "label": "Engine",
+        "value": "130 hp",
+        "component": "spec"
+      },
+      {
+        "_uid": "1b9f687e-de75-4aca-afa4-9c39c3b50044",
+        "label": "Lifts per day",
+        "value": "A lot",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.4",
+    "tagline": "He lifts. A lot. Mostly pipe.",
+    "component": "product",
+    "fine_print": "Knighthood is honorary and not recognized by any monarchy.",
+    "highlights": [
+      {
+        "_uid": "48a7c676-36ec-409a-a2dc-1e00dfed331a",
+        "text": "Places pipe on racks, decks and trucks with precision.",
+        "title": "55 ft telescopic boom",
+        "component": "highlight"
+      },
+      {
+        "_uid": "94b2224f-30d9-4a8e-ace0-f1bd99925955",
+        "text": "Grip and rotate pipe without scratching the threads.",
+        "title": "Pipe-handling forks",
+        "component": "highlight"
+      },
+      {
+        "_uid": "a693444a-4e82-4fbd-a50d-60a4d02624c5",
+        "text": "Panoramic glass and cameras. No more blind spots.",
+        "title": "360° visibility cab",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Sir Lifts-a-Lot is a telescopic handler with pipe-handling forks, built to move drill pipe, casing and equipment around a busy well site without any drama.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Its boom stretches 55 feet and lifts 12,000 pounds, and the cab has 360° visibility, so the operator can see everything, including the guy who keeps standing in the way.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "92",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships on a flatbed with a knighthood certificate.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "rumbletread-sir-lifts-a-lot-pipe-handler-telehandler",
+  "path": null,
+  "full_slug": "shop/heavy-machinery/rumbletread-sir-lifts-a-lot-pipe-handler-telehandler",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169188703564,
+    "uuid": "f0832e43-db8f-4795-9cfd-ae730d433a4c",
+    "name": "Heavy Machinery",
+    "slug": "heavy-machinery",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169188703564,
+      "name": "Heavy Machinery",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "heavy-machinery",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -90,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

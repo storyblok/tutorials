@@ -1,0 +1,226 @@
+{
+  "name": "FAQ",
+  "parent_id": 0,
+  "group_id": "9c7ed7dc-8906-4faa-9fb2-2fc0db01a879",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169185082692,
+  "uuid": "8e9885c0-c693-4041-b5ae-f3be0e12f388",
+  "is_folder": false,
+  "content": {
+    "_uid": "d684827c-9885-478b-afdc-76e1be6ca672",
+    "body": [
+      {
+        "_uid": "607a1d6b-e6b8-4c8c-affb-416d4162241d",
+        "intro": "Answers to the questions our customers ask most, and a few they really shouldn’t.",
+        "headline": "Frequently asked questions",
+        "component": "teaser",
+        "button_link": {
+          "id": "d9dd5f53-9b41-4258-a8ba-9e175a23b81f",
+          "url": "",
+          "linktype": "story",
+          "fieldtype": "multilink",
+          "cached_url": "shop/",
+          "linktype_story": true
+        },
+        "button_label": "Start shopping"
+      },
+      {
+        "_uid": "1af45af6-d3b2-4362-ab48-b77e1a604faf",
+        "intro": "Still stuck? Our hotline is staffed 24/7 by blowout veterans, all named Tex.",
+        "items": [
+          {
+            "_uid": "ddb25fb9-9fbe-4948-a2e1-15b0a0e01b97",
+            "answer": {
+              "type": "doc",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "Yes! Platforms, drillships and supertankers ship free, either under their own power or towed by our friends at Opportunity Knocks Marine. Please make sure your driveway is at least 400 feet deep.",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            "question": "Do you really ship drilling platforms?",
+            "component": "faq_item"
+          },
+          {
+            "_uid": "07f80460-27e6-424e-af84-d519b2fed232",
+            "answer": {
+              "type": "doc",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "Absolutely, within 30 days. We do ask that you uncap the well first, which, now that we think about it, you really shouldn’t do. Keep the capping stack.",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            "question": "Can I return a capping stack after using it?",
+            "component": "faq_item"
+          },
+          {
+            "_uid": "5a18b632-081b-443c-ab9c-e3e517ba3be8",
+            "answer": {
+              "type": "doc",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "It’s a display model with a big red button that isn’t connected to anything. You can buy it. You cannot use it. Nobody can use it. That’s the whole point.",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            "question": "Is the Peaceful Atom™ really not for sale?",
+            "component": "faq_item"
+          },
+          {
+            "_uid": "760ff544-0210-4ae2-af9b-6674e9f88c0d",
+            "answer": {
+              "type": "doc",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "Yes. Kaboomsworth products are sold exclusively to licensed blowout professionals with every permit. Our checkout will ask for them. All 47.",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            "question": "Do I need a license to buy explosives?",
+            "component": "faq_item"
+          },
+          {
+            "_uid": "0e393635-4f3e-485b-a904-79cac63e577e",
+            "answer": {
+              "type": "doc",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "Find a cheaper relief well rig, skimming vessel or bucket from an authorized dealer, and we’ll match the price and throw in a free bucket.",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            "question": "What’s your price match policy?",
+            "component": "faq_item"
+          },
+          {
+            "_uid": "678d4143-9f8a-4aee-a6a7-8034695c66a5",
+            "answer": {
+              "type": "doc",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "In the oil patch, the things that sit on top of wells are called caps, hats, Christmas trees and stacks. We didn’t start it. We just leaned in.",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            "question": "Why are so many products named after hats?",
+            "component": "faq_item"
+          },
+          {
+            "_uid": "30bf22d6-c477-44c8-aa2d-2600f838a4a6",
+            "answer": {
+              "type": "doc",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "Of course. Any product over $1 million can be split into 48 easy monthly payments, or 4,800 slightly less easy ones.",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            "question": "Can I pay in installments?",
+            "component": "faq_item"
+          },
+          {
+            "_uid": "a289c92c-10c9-47ba-a0ae-a42ddbdeeb47",
+            "answer": {
+              "type": "doc",
+              "content": [
+                {
+                  "type": "paragraph",
+                  "content": [
+                    {
+                      "text": "The disasters are real, and so are the techniques that inspired our products: jet-engine fire tanks, junk shots full of golf balls, hair booms and capping stacks all really happened. Our brands, products and prices are entirely made up. Please don’t try to order a supertanker.",
+                      "type": "text"
+                    }
+                  ]
+                }
+              ]
+            },
+            "question": "Is any of this real?",
+            "component": "faq_item"
+          }
+        ],
+        "headline": "Shopping, shipping and blowouts",
+        "component": "faq"
+      }
+    ],
+    "component": "page"
+  },
+  "published": true,
+  "slug": "faq",
+  "path": null,
+  "full_slug": "faq",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": null,
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -30,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

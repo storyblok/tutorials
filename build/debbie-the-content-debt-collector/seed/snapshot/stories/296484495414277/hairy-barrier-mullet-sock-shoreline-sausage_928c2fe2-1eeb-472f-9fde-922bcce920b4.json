@@ -1,0 +1,166 @@
+{
+  "name": "Hairy Barrier Mullet Sock Shoreline Sausage",
+  "parent_id": 240169189989711,
+  "group_id": "a6f0f655-6ae0-4ed9-a063-611f503349ea",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169236950436,
+  "uuid": "928c2fe2-1eeb-472f-9fde-922bcce920b4",
+  "is_folder": false,
+  "content": {
+    "_uid": "a59ce3bb-f66d-4b83-a81d-e70b57f53ffd",
+    "badge": "new",
+    "brand": "9ffa84c1-7211-42d0-a791-69715a7a4445",
+    "image": {
+      "id": 240168683895978,
+      "alt": "Cartoon illustration of a long sausage-shaped absorbent sock with a fluffy mullet tail, with a starburst sticker that reads “BUSINESS IN FRONT, PARTY IN BACK”",
+      "name": "",
+      "focus": "",
+      "title": "Hairy Barrier Mullet Sock Shoreline Sausage",
+      "filename": "https://a.storyblok.com/f/296484495414277/7210b71d89/hairy-barrier-mullet-sock-shoreline-sausage.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "59",
+    "specs": [
+      {
+        "_uid": "73c1940b-bbbe-4c9c-af0f-aa5f6c04d7ad",
+        "label": "Length",
+        "value": "10 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "1c70728a-dfe9-4e87-ae44-5c740ebd6026",
+        "label": "Diameter",
+        "value": "5\"",
+        "component": "spec"
+      },
+      {
+        "_uid": "109e8b56-d4c8-47fe-a2d8-793dbebbb60d",
+        "label": "Fill",
+        "value": "Hair, fur and recycled cotton",
+        "component": "spec"
+      },
+      {
+        "_uid": "01dfd791-89a7-405b-aad1-951b1f7f199b",
+        "label": "Hairstyle",
+        "value": "Mullet",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.6",
+    "tagline": "Business in the front. Absorption in the back.",
+    "component": "product",
+    "fine_print": "Mullet styling is not reversible. Please be sure.",
+    "highlights": [
+      {
+        "_uid": "083466a7-a796-44f1-a984-789b8869cbd1",
+        "text": "Firm in front, fluffy in back, absorbent throughout.",
+        "title": "Two-zone design",
+        "component": "highlight"
+      },
+      {
+        "_uid": "c667fbce-5918-43ea-a179-de331824b736",
+        "text": "Wraps around corners, drains and tree roots.",
+        "title": "Bendable",
+        "component": "highlight"
+      },
+      {
+        "_uid": "ebe29d5e-9143-4c97-ae46-e25fc4072620",
+        "text": "Available in Feathered Brown and Bleached Glam.",
+        "title": "Retro chic",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Mullet Sock is a long, sausage-shaped absorbent filled with a blend of hair, fur and recycled cotton. Lay it along the waterline, around storm drains or at the base of leaky machinery and it will drink up oil all day long.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The front section is tightly packed for a firm seal against the ground. The back is loose and fluffy for maximum soak. It’s the most iconic hairstyle of 1987, repurposed for environmental good.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "517",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships with a complimentary comb.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "hairy-barrier-mullet-sock-shoreline-sausage",
+  "path": null,
+  "full_slug": "shop/spill-response/hairy-barrier-mullet-sock-shoreline-sausage",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169189989711,
+    "uuid": "55e2b436-327c-4156-ae0e-2c97fcaf00f6",
+    "name": "Spill Response & Cleanup",
+    "slug": "spill-response",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169189989711,
+      "name": "Spill Response & Cleanup",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "spill-response",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -20,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

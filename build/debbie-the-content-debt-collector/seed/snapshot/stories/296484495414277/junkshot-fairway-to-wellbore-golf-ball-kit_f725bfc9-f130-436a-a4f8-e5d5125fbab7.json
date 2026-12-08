@@ -1,0 +1,166 @@
+{
+  "name": "Junkshot Fairway-to-Wellbore Golf Ball Junk Shot Kit (5,000 Balls)",
+  "parent_id": 240169192516947,
+  "group_id": "27ccd2ae-747f-4fdc-8d90-7425485e9246",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169238441385,
+  "uuid": "f725bfc9-f130-436a-a4f8-e5d5125fbab7",
+  "is_folder": false,
+  "content": {
+    "_uid": "6020a891-b463-497d-a2e2-cca69b4555d1",
+    "badge": "bestseller",
+    "brand": "de2ee476-d5e9-4bc1-b745-064b080d6eb5",
+    "image": {
+      "id": 240168716700851,
+      "alt": "Cartoon illustration of a pyramid of golf balls with a little golf flag, with a starburst sticker that reads “FORE!!!”",
+      "name": "",
+      "focus": "",
+      "title": "Junkshot Fairway-to-Wellbore Golf Ball Junk Shot Kit (5,000 Balls)",
+      "filename": "https://a.storyblok.com/f/296484495414277/e0d61d6acf/junkshot-fairway-to-wellbore-golf-ball-kit.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "2499",
+    "specs": [
+      {
+        "_uid": "7424b2e4-00ca-45ae-adb7-989da2fc22ef",
+        "label": "Quantity",
+        "value": "5,000",
+        "component": "spec"
+      },
+      {
+        "_uid": "da738202-50a5-4118-aeed-9e3296a1dde1",
+        "label": "Diameter",
+        "value": "1.68\"",
+        "component": "spec"
+      },
+      {
+        "_uid": "544aa9e2-18bb-4671-a7a4-d98809baece8",
+        "label": "Color",
+        "value": "Junkshot Green",
+        "component": "spec"
+      },
+      {
+        "_uid": "315af968-31fd-4d1a-a3fa-344512d4f4d8",
+        "label": "Handicap",
+        "value": "Scratch",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.1",
+    "tagline": "Your worst slice, finally put to good use.",
+    "component": "product",
+    "fine_print": "Results not guaranteed. Neither is your short game.",
+    "highlights": [
+      {
+        "_uid": "7d3105d2-2228-4698-a741-1cb609d258a2",
+        "text": "Enough to clog a blowout preventer or fill a really fun ball pit.",
+        "title": "5,000 balls",
+        "component": "highlight"
+      },
+      {
+        "_uid": "9fc6b358-3b4a-4995-a9db-798d0d09161a",
+        "text": "Built to squish into gaps and stay put under enormous pressure.",
+        "title": "High compression",
+        "component": "highlight"
+      },
+      {
+        "_uid": "77e31279-c20c-4bf3-a94f-fa95268ca43c",
+        "text": "Every ball has been hit at least once at our driving range. Quality control!",
+        "title": "Pre-practiced",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "A junk shot is exactly what it sounds like: when a blowout preventer is leaking, you pump junk into it and hope the junk clogs it up. Golf balls were famously on the menu during the 2010 Gulf of Mexico blowout, alongside shredded tires and knotted rope.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Our kit contains 5,000 high-compression balls in Junkshot Green, sized and weighted for maximum clogging. Each ball is dimpled for aerodynamics, which makes no difference downhole but looks very professional.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "976",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships in 50 buckets. Free tees.",
+    "compare_at_price": "2999"
+  },
+  "published": true,
+  "slug": "junkshot-fairway-to-wellbore-golf-ball-kit",
+  "path": null,
+  "full_slug": "shop/well-control/junkshot-fairway-to-wellbore-golf-ball-kit",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169192516947,
+    "uuid": "9cf5aba3-812a-4877-843b-1c9318402fb4",
+    "name": "Capping & Well Control",
+    "slug": "well-control",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169192516947,
+      "name": "Capping & Well Control",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "well-control",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -40,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

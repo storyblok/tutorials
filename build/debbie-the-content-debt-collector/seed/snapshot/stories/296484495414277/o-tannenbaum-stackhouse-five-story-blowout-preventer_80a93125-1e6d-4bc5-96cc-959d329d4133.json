@@ -1,0 +1,166 @@
+{
+  "name": "O Tannenbaum Stackhouse Five-Story Blowout Preventer",
+  "parent_id": 240169192516947,
+  "group_id": "9351773e-55ed-4c51-b1bf-ba7af5212dbd",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169250741693,
+  "uuid": "80a93125-1e6d-4bc5-96cc-959d329d4133",
+  "is_folder": false,
+  "content": {
+    "_uid": "9dba2d9a-a77b-4454-a270-ed0828dc719a",
+    "badge": "",
+    "brand": "63b470f3-960f-4aca-a581-1b8bf54d19ff",
+    "image": {
+      "id": 240168868293876,
+      "alt": "Cartoon illustration of a five-story blowout preventer stack with hydraulic rams on each side, with a starburst sticker that reads “PINCHES ANY PIPE”",
+      "name": "",
+      "focus": "",
+      "title": "O Tannenbaum Stackhouse Five-Story Blowout Preventer",
+      "filename": "https://a.storyblok.com/f/296484495414277/a518b81e0c/o-tannenbaum-stackhouse-five-story-blowout-preventer.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "9800000",
+    "specs": [
+      {
+        "_uid": "7d42838b-3595-4fe4-a572-397321d720d7",
+        "label": "Ram sets",
+        "value": "5",
+        "component": "spec"
+      },
+      {
+        "_uid": "e084db09-2cca-44d9-a5df-552ac31fcaa1",
+        "label": "Bore",
+        "value": "18¾\"",
+        "component": "spec"
+      },
+      {
+        "_uid": "d5e1a2f3-9df8-4b6b-a7da-533e2e7dd34f",
+        "label": "Pressure rating",
+        "value": "15,000 psi",
+        "component": "spec"
+      },
+      {
+        "_uid": "116ccd23-d49f-45a2-a7f4-60bf6fc5338a",
+        "label": "Height",
+        "value": "53 ft",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.7",
+    "tagline": "A five-story wall of “absolutely not” between your well and the world.",
+    "component": "product",
+    "fine_print": "Regular maintenance required. Gary may call you to check in. Please pick up.",
+    "highlights": [
+      {
+        "_uid": "970a570a-2041-4333-a94d-3154d37668fc",
+        "text": "Cut clean through drill pipe and seal the well in one motion.",
+        "title": "Blind shear rams",
+        "component": "highlight"
+      },
+      {
+        "_uid": "608d06fa-5403-4470-a3a6-23eaea9bf02e",
+        "text": "Two control pods, three backup systems and one very serious engineer named Gary.",
+        "title": "Redundant controls",
+        "component": "highlight"
+      },
+      {
+        "_uid": "0fe04b0e-fd3c-4a83-a81c-99ad1f4f53a5",
+        "text": "Every function is pressure tested before shipping, after shipping and whenever Gary feels nervous.",
+        "title": "Tested obsessively",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The blowout preventer is the last line of defense on top of a well. If the pressure goes wild, its massive hydraulic rams slam shut, squeeze the pipe and, if necessary, slice right through it to seal everything off.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Stackhouse stacks five sets of rams into one fabulous tower, and every one is tested, re-tested and tested again by engineers who take “last line of defense” extremely personally. Backup batteries included. Lots of them.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "141",
+    "stock_status": "made_to_order",
+    "shipping_note": "Made to order. Ships with Gary (optional).",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "o-tannenbaum-stackhouse-five-story-blowout-preventer",
+  "path": null,
+  "full_slug": "shop/well-control/o-tannenbaum-stackhouse-five-story-blowout-preventer",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169192516947,
+    "uuid": "9cf5aba3-812a-4877-843b-1c9318402fb4",
+    "name": "Capping & Well Control",
+    "slug": "well-control",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169192516947,
+      "name": "Capping & Well Control",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "well-control",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -140,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

@@ -1,0 +1,166 @@
+{
+  "name": "Tankerella “Princess Crudella” VLCC Oil Tanker",
+  "parent_id": 240169191791953,
+  "group_id": "35206905-2e03-4a3d-8d75-ed287d9187a7",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169279450602,
+  "uuid": "1b1b481a-ab9b-4411-b185-8b4ec8fbb4e1",
+  "is_folder": false,
+  "content": {
+    "_uid": "dabe9d8d-53d6-49a9-ada6-e9588682f325",
+    "badge": "sale",
+    "brand": "dd7be6a7-07db-4003-97a8-b2a70ed695ca",
+    "image": {
+      "id": 240169028164900,
+      "alt": "Cartoon illustration of an oil tanker on the sea, with a starburst sticker that reads “2 MILLION BARRELS OF FABULOUS”",
+      "name": "",
+      "focus": "",
+      "title": "Tankerella “Princess Crudella” VLCC Oil Tanker",
+      "filename": "https://a.storyblok.com/f/296484495414277/5c30f65482/tankerella-princess-crudella-vlcc-oil-tanker.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "120000000",
+    "specs": [
+      {
+        "_uid": "8e1dfe56-20ad-4186-aed1-a0bf7a4697ac",
+        "label": "Length",
+        "value": "1,090 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "f1d1fb9a-73a0-4c70-ae10-55c7b6b28ce1",
+        "label": "Deadweight",
+        "value": "300,000 tons",
+        "component": "spec"
+      },
+      {
+        "_uid": "46fd7c59-e11c-4242-a9d0-0067579290a2",
+        "label": "Cargo capacity",
+        "value": "2,000,000 bbl",
+        "component": "spec"
+      },
+      {
+        "_uid": "d0fb130d-bc3a-4948-a776-fed4d84ef92e",
+        "label": "Hull color",
+        "value": "Princess Pink",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.5",
+    "tagline": "Carries 2 million barrels and zero judgment.",
+    "component": "product",
+    "fine_print": "Pink may fade in tropical sun. Fabulousness will not.",
+    "highlights": [
+      {
+        "_uid": "926f9bb2-da31-483d-a696-17543198ede2",
+        "text": "Two layers of steel between the cargo and the sea.",
+        "title": "Double hull",
+        "component": "highlight"
+      },
+      {
+        "_uid": "937d1335-ee28-4fd0-abf5-3ce7eb61ef4b",
+        "text": "Enough oil to fill about 127 Olympic swimming pools. Please don’t.",
+        "title": "Two-million-barrel capacity",
+        "component": "highlight"
+      },
+      {
+        "_uid": "fb73fb4d-692a-4820-a9e7-0c4bde440c7e",
+        "text": "Clawfoot tub, sea views and a minibar stocked only with sparkling water.",
+        "title": "Captain’s suite",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Once a blowout is under control, all that captured oil has to go somewhere. Princess Crudella is a Very Large Crude Carrier that holds two million barrels, which is a lot of barrels. More than you’d think. More than that.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "She has a double hull for safety, a pink superstructure for style and a captain’s suite with a clawfoot bathtub. Very Large. Very Fabulous.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "17",
+    "stock_status": "in_stock",
+    "shipping_note": "Sails to you with a 40-ft bow on top.",
+    "compare_at_price": "135000000"
+  },
+  "published": true,
+  "slug": "tankerella-princess-crudella-vlcc-oil-tanker",
+  "path": null,
+  "full_slug": "shop/vessels/tankerella-princess-crudella-vlcc-oil-tanker",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169191791953,
+    "uuid": "107d6b84-3ad8-46a4-a103-9ff2effb4a49",
+    "name": "Ships & Tankers",
+    "slug": "vessels",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169191791953,
+      "name": "Ships & Tankers",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "vessels",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -170,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

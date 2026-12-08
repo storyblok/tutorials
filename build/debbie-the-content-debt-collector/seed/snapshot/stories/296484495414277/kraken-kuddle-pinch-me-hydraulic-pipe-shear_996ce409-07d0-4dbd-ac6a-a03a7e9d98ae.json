@@ -1,0 +1,166 @@
+{
+  "name": "Kraken Kuddle Pinch Me Hydraulic Pipe Shear",
+  "parent_id": 240169191816530,
+  "group_id": "02bb33ba-e31d-4b5e-b736-b50b94c8c52c",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169245154736,
+  "uuid": "996ce409-07d0-4dbd-ac6a-a03a7e9d98ae",
+  "is_folder": false,
+  "content": {
+    "_uid": "2d158f6f-802c-4555-aaa4-fa2ad034182f",
+    "badge": "",
+    "brand": "e6c2a926-604c-4a03-807a-b3e68ba0cfa6",
+    "image": {
+      "id": 240168757550273,
+      "alt": "Cartoon illustration of a giant hydraulic pipe shear with mirror-polished blades, with a starburst sticker that reads “SNIP SNIP!”",
+      "name": "",
+      "focus": "",
+      "title": "Kraken Kuddle Pinch Me Hydraulic Pipe Shear",
+      "filename": "https://a.storyblok.com/f/296484495414277/74852413ed/kraken-kuddle-pinch-me-hydraulic-pipe-shear.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "210000",
+    "specs": [
+      {
+        "_uid": "2f6f7f61-9671-4fd8-a736-a1162b74db59",
+        "label": "Max pipe diameter",
+        "value": "21\"",
+        "component": "spec"
+      },
+      {
+        "_uid": "4ae7ddd0-5101-4c11-a805-386f59f9abb8",
+        "label": "Cutting force",
+        "value": "2,000 tons",
+        "component": "spec"
+      },
+      {
+        "_uid": "b9b8b33e-8ead-4227-a216-61cd5a65fdfe",
+        "label": "Depth rating",
+        "value": "10,000 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "e46d8a42-069e-4675-a5e2-0819de41b13d",
+        "label": "Cut time",
+        "value": "Under 60 seconds",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.6",
+    "tagline": "Snips through 21-inch pipe like it’s a birthday ribbon.",
+    "component": "product",
+    "fine_print": "Do not use on ribbons, birthday cakes or anything you love.",
+    "highlights": [
+      {
+        "_uid": "eb9714cf-64d7-4560-ad53-cccc2d9510c0",
+        "text": "Cuts through thick-walled drill pipe and risers.",
+        "title": "2,000 tons of force",
+        "component": "highlight"
+      },
+      {
+        "_uid": "e8da31b9-ba46-40bb-a0d6-d9f9b0ac56b3",
+        "text": "Operated remotely by a pilot with a very steady hand.",
+        "title": "ROV mounted",
+        "component": "highlight"
+      },
+      {
+        "_uid": "a0e9d84f-4b80-4017-a914-652edd1fe505",
+        "text": "Gleaming, sharp and frankly a little intimidating.",
+        "title": "Mirror-polished jaws",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Sometimes the only way to fix a leaking riser is to cut it off clean and start fresh. The Pinch Me is a giant hydraulic shear that mounts on an ROV and slices through pipe with up to 2,000 tons of force.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The jaws are hardened tool steel polished to a mirror finish, because if you’re going to snip a riser a mile down, you might as well look good doing it.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "41",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships in a padded case. Sharp end first.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "kraken-kuddle-pinch-me-hydraulic-pipe-shear",
+  "path": null,
+  "full_slug": "shop/subsea/kraken-kuddle-pinch-me-hydraulic-pipe-shear",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169191816530,
+    "uuid": "f5d1427e-f3c4-43a0-be65-69f50eab8d58",
+    "name": "Subsea & Submersibles",
+    "slug": "subsea",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169191816530,
+      "name": "Subsea & Submersibles",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "subsea",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -120,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

@@ -1,0 +1,141 @@
+{
+  "name": "Shop",
+  "parent_id": 240169184591171,
+  "group_id": "fbc2ac1e-e1e2-4e84-9152-a20595b830fa",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169200016736,
+  "uuid": "d9dd5f53-9b41-4258-a8ba-9e175a23b81f",
+  "is_folder": false,
+  "content": {
+    "_uid": "c77e4021-1c3c-4318-ae24-27dde71c881e",
+    "body": [
+      {
+        "_uid": "7028d5e7-fa19-44d8-aba6-7ee4bb960386",
+        "image": {
+          "id": 240168716631217,
+          "alt": "Cartoon collage of a capping stack, an underwater robot, a fire truck, a shovel, a rubber duck, a hard hat and golf balls on a yellow sunburst, with an “Up to 30% off” sticker",
+          "name": "",
+          "focus": "",
+          "title": "Shop sale hero",
+          "filename": "https://a.storyblok.com/f/296484495414277/ed51b6f9ae/hero-shop-sale.webp",
+          "copyright": "",
+          "fieldtype": "asset",
+          "is_external_url": false
+        },
+        "intro": "100 products, 20 brands, 10 aisles and zero judgment. Whatever’s on fire, leaking or upside down, we’ve got you covered.",
+        "headline": "The disaster superstore",
+        "component": "teaser"
+      },
+      {
+        "_uid": "d93e3eb4-b001-4beb-adee-d504f105d2c9",
+        "intro": "Pick an aisle. Any aisle. They’re all fireproof.",
+        "headline": "Shop by disaster",
+        "component": "category_grid",
+        "categories": [
+          "7058d4ea-3307-406f-a904-bf614277e798",
+          "e85a1927-a3a6-4df2-bcf5-5124a03c5e51",
+          "162380a3-fd14-4db4-8d5e-d0b4a2440e6f",
+          "0da0fc2b-f247-41a2-b793-1a9edd0e2ebc",
+          "94cf3e45-a146-49f7-90c5-96ac4dd7c731",
+          "fb0f67f6-9cbf-47f3-83b5-d8025bbb7d09",
+          "37308217-2899-4de1-877f-deeac03dd633",
+          "19c7afb3-a5c2-4205-bba2-513aed281791",
+          "a02fc7bd-3b73-40c5-9f18-4cbd1fab1e36",
+          "571a4804-a24c-4109-8065-34e03ed61115"
+        ]
+      },
+      {
+        "_uid": "c8ae225c-b5b7-4ad5-a189-67cb8c1510a0",
+        "intro": "Prices so low they’re practically underground.",
+        "headline": "Today’s hottest deals",
+        "products": [
+          "44e94621-232a-428f-9633-168340cafcfd",
+          "ddb77adf-dff6-4d4e-9997-e65fe11d0884",
+          "cb96adc4-c890-4501-8bbb-f5d426a42268",
+          "3f73335f-eb36-4d60-b3c5-d1bd24e478b9",
+          "0718c99c-3bed-4bc1-a4c7-6845c228c2b9",
+          "bae5cb38-5853-414a-84c2-1d82d1d0b4b8",
+          "1b1b481a-ab9b-4411-b185-8b4ec8fbb4e1",
+          "23ffae62-0ddd-462a-bd20-be7cb2cf1af7",
+          "cf61553e-a149-45af-a7ee-3aa36ffec6e1",
+          "7abc4e37-ae9f-42b8-80bc-3aa0a70cd309",
+          "426c3c86-7cc7-4b75-91b7-8bf622ec2f7d"
+        ],
+        "component": "product_grid"
+      },
+      {
+        "_uid": "8b9dd943-7786-47f5-a7bf-e5f5f8982e8a",
+        "intro": "Hand-selected by our team of blowout veterans, all named Tex.",
+        "headline": "Staff picks",
+        "products": [
+          "a9545645-06fa-496a-a367-be89f958b927",
+          "567d3a62-ce44-4395-87c1-03d25876ffa3",
+          "90744139-c886-416d-9cd6-896752944a22",
+          "2b217c5a-0399-4a0d-944b-f53f5ac87db2",
+          "f2dcbb25-e7c5-485b-8860-79dd9aa774b2",
+          "00f6e519-adc0-4499-9e29-f006da6bd4f9",
+          "3a59015e-73a3-4144-b974-5cc3f156e40c",
+          "3255c8d9-d92a-40be-96b1-d10e28e0e379",
+          "e5afdf92-f98f-44a5-87d4-c733f46ead3c",
+          "ea9de85c-1ec7-4413-916f-d065b4dc571e",
+          "77f03459-7158-44e1-90a7-59e384d012ae"
+        ],
+        "component": "product_grid"
+      }
+    ],
+    "component": "page"
+  },
+  "published": true,
+  "slug": "shop",
+  "path": null,
+  "full_slug": "shop/",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169184591171,
+    "uuid": "373ea15c-5dc5-4499-8ec8-2c4d6df94963",
+    "name": "Shop",
+    "slug": "shop",
+    "disble_fe_editor": false
+  },
+  "is_startpage": true,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -60,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

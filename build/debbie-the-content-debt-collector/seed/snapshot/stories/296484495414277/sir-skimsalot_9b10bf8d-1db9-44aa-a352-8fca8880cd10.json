@@ -1,0 +1,103 @@
+{
+  "name": "Sir Skimsalot Marine Hygiene",
+  "parent_id": 240169184296258,
+  "group_id": "93009cd3-27e0-47d9-a957-967f9723398d",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169205599596,
+  "uuid": "9b10bf8d-1db9-44aa-a352-8fca8880cd10",
+  "is_folder": false,
+  "content": {
+    "_uid": "bff82d05-730a-4486-aa1c-cf99a927bdc6",
+    "logo": {
+      "id": 240168819125474,
+      "alt": "Sir Skimsalot Marine Hygiene logo: a round emblem with a round floating oil skimmer with pontoons and a hose, next to the brand name and the slogan “By Royal Appointment to the Seven Seas (pending).”",
+      "name": "",
+      "focus": "",
+      "title": "Sir Skimsalot Marine Hygiene logo",
+      "filename": "https://a.storyblok.com/f/296484495414277/ab35cda434/logo-sir-skimsalot.png",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "slogan": "By Royal Appointment to the Seven Seas (pending).",
+    "founded": "1720, according to the knight himself",
+    "component": "brand",
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Sir Skimsalot believes every sea deserves to look its best. Our booms, skimmers and centrifuges gather up spilled oil with the dignity and manners of a proper English butler.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Sir himself still personally inspects every skimmer, although nobody has seen his face since he took up wearing a full suit of armor in 1994.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "headquarters": "Southampton, England"
+  },
+  "published": true,
+  "slug": "sir-skimsalot",
+  "path": null,
+  "full_slug": "brands/sir-skimsalot",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169184296258,
+    "uuid": "a0d8fb77-a24c-4dee-9195-d5b912d3f6bd",
+    "name": "Brands",
+    "slug": "brands",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184296258,
+      "name": "Brands",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "brands",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -150,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

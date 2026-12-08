@@ -1,0 +1,166 @@
+{
+  "name": "Opportunity Knocks Vessel of Opportunity Shrimp Boat Conversion Kit",
+  "parent_id": 240169191791953,
+  "group_id": "6ca217c3-e1d3-4154-a06c-34c3ce494dbb",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169254051265,
+  "uuid": "7125b4f3-1f86-47f7-a1dd-1270f17a0b4e",
+  "is_folder": false,
+  "content": {
+    "_uid": "d9688f00-4fbd-4637-a0cf-077783e8d891",
+    "badge": "bestseller",
+    "brand": "3b34c1b0-c572-4d88-b9c6-40b3711ea057",
+    "image": {
+      "id": 240168876494072,
+      "alt": "Cartoon illustration of a shrimp boat with outrigger booms, with a starburst sticker that reads “FROM SHRIMP TO HERO”",
+      "name": "",
+      "focus": "",
+      "title": "Opportunity Knocks Vessel of Opportunity Shrimp Boat Conversion Kit",
+      "filename": "https://a.storyblok.com/f/296484495414277/5997f7abf9/opportunity-knocks-shrimp-boat-conversion-kit.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "18900",
+    "specs": [
+      {
+        "_uid": "3a3bd49b-a6f6-4103-abc7-5682c742f9db",
+        "label": "Fits",
+        "value": "Boats 30–80 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "a1ec4cfa-8708-493c-a70a-f5628cc0d127",
+        "label": "Boom included",
+        "value": "300 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "57d16fec-e6c2-4ed5-ad8b-0b6c1737b38a",
+        "label": "Install time",
+        "value": "1 day",
+        "component": "spec"
+      },
+      {
+        "_uid": "d40b2898-aca9-49f7-adda-92a61b3e8e08",
+        "label": "Shrimp",
+        "value": "Not included",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.8",
+    "tagline": "Turns your shrimp boat into a boom-towing hero for the summer.",
+    "component": "product",
+    "fine_print": "Spill response work requires training and a contract with the response authorities. The hero sign does not count as training.",
+    "highlights": [
+      {
+        "_uid": "9f25df6a-2d32-4218-ac18-29c38ed0a059",
+        "text": "Rigs two boats to tow a boom in a perfect U.",
+        "title": "Tow bridle set",
+        "component": "highlight"
+      },
+      {
+        "_uid": "02468999-6919-44fb-a916-6e4873d638cf",
+        "text": "Holds 300 ft of boom right on your deck.",
+        "title": "Mini boom reel",
+        "component": "highlight"
+      },
+      {
+        "_uid": "450ada08-6965-4d73-ae26-7f682bb5db13",
+        "text": "Weatherproof, reflective and absolutely essential.",
+        "title": "Hero sign",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "During the 2010 Gulf spill, thousands of local fishing boats were hired to tow booms, skim oil and scout for slicks. They were called “vessels of opportunity,” and they were a huge part of the response.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Our conversion kit has everything you need to join in: tow bridles, a boom reel, absorbent pads and a sign that says “HERO.” The shrimp will wait. Probably.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "702",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships in 5 crates to your dock.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "opportunity-knocks-shrimp-boat-conversion-kit",
+  "path": null,
+  "full_slug": "shop/vessels/opportunity-knocks-shrimp-boat-conversion-kit",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169191791953,
+    "uuid": "107d6b84-3ad8-46a4-a103-9ff2effb4a49",
+    "name": "Ships & Tankers",
+    "slug": "vessels",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169191791953,
+      "name": "Ships & Tankers",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "vessels",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -70,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

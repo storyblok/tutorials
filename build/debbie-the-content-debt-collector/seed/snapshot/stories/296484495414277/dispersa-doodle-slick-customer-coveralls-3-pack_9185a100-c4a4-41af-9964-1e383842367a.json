@@ -1,0 +1,166 @@
+{
+  "name": "Dispersa-Doodle Slick Customer Disposable Coveralls, 3-Pack",
+  "parent_id": 240169188707661,
+  "group_id": "8a08051c-3c6b-4ccc-97fd-4e52325c9654",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169220574599,
+  "uuid": "9185a100-c4a4-41af-9964-1e383842367a",
+  "is_folder": false,
+  "content": {
+    "_uid": "a99d10b7-8687-440a-a438-1118fa1ee6c9",
+    "badge": "",
+    "brand": "f5b25a83-2b0d-4886-90a6-4cc394d1a28f",
+    "image": {
+      "id": 240168630946959,
+      "alt": "Cartoon illustration of a person in hooded disposable coveralls, with a starburst sticker that reads “OIL SLIDES RIGHT OFF”",
+      "name": "",
+      "focus": "",
+      "title": "Dispersa-Doodle Slick Customer Disposable Coveralls, 3-Pack",
+      "filename": "https://a.storyblok.com/f/296484495414277/5130980809/dispersa-doodle-slick-customer-coveralls-3-pack.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "24.99",
+    "specs": [
+      {
+        "_uid": "66877056-b6df-4fac-a866-c2b1db11deef",
+        "label": "Pack size",
+        "value": "3",
+        "component": "spec"
+      },
+      {
+        "_uid": "d48094b9-4f17-4109-ab43-1ba3e8ec9f02",
+        "label": "Material",
+        "value": "Laminated polypropylene",
+        "component": "spec"
+      },
+      {
+        "_uid": "ed438a03-4f17-4a7f-a843-bfd4d37aab20",
+        "label": "Sizes",
+        "value": "M to 3XL",
+        "component": "spec"
+      },
+      {
+        "_uid": "75c1cc97-edc9-495f-a49b-2a598b72b41e",
+        "label": "Cheer",
+        "value": "High",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.3",
+    "tagline": "Oil slides right off. So do compliments.",
+    "component": "product",
+    "fine_print": "Single use. Do not wear to weddings, even if the color is perfect.",
+    "highlights": [
+      {
+        "_uid": "85da33dd-fdeb-4cd8-aa17-a681a4243d29",
+        "text": "Repels oil, water and splashy chemicals.",
+        "title": "Liquid resistant",
+        "component": "highlight"
+      },
+      {
+        "_uid": "7d752a47-f531-440b-acb2-d481cb2e4ce6",
+        "text": "Full coverage from head to toe.",
+        "title": "Hood and booties",
+        "component": "highlight"
+      },
+      {
+        "_uid": "80bded7f-00d4-4bb9-a792-c5b868de76eb",
+        "text": "Because cleanup doesn’t have to look grim.",
+        "title": "Cheerful turquoise",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Cleaning beaches, wiping down oily equipment and handling chemicals is messy work. The Slick Customer is a lightweight, liquid-resistant coverall with a hood, elastic cuffs and a zip front, so the mess stays on the suit and not on you.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Wear it, get dirty, peel it off and toss it. Each pack holds three coveralls in Dispersa-Doodle turquoise, the most cheerful color in hazardous materials.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "1488",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships in 1 day.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "dispersa-doodle-slick-customer-coveralls-3-pack",
+  "path": null,
+  "full_slug": "shop/protective-gear/dispersa-doodle-slick-customer-coveralls-3-pack",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169188707661,
+    "uuid": "11b1c44a-fd6a-4231-8ab4-38eb517a8787",
+    "name": "Protective Gear & Apparel",
+    "slug": "protective-gear",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169188707661,
+      "name": "Protective Gear & Apparel",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "protective-gear",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -10,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

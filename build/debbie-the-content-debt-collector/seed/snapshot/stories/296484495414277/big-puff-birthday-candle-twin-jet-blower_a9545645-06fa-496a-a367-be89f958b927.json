@@ -1,0 +1,166 @@
+{
+  "name": "Big Puff “Birthday Candle” Twin-Jet Fire Blower",
+  "parent_id": 240169187757385,
+  "group_id": "36e54fca-1695-4100-842f-cdf38fc84cbe",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169209052530,
+  "uuid": "a9545645-06fa-496a-a367-be89f958b927",
+  "is_folder": false,
+  "content": {
+    "_uid": "7b431202-4abc-4ade-abbd-ddd678c06d7a",
+    "badge": "staff_pick",
+    "brand": "d4908b0f-e7cd-4293-9902-9084c8c5c278",
+    "image": {
+      "id": 240168544488561,
+      "alt": "Cartoon illustration of a tank with two jet engines on its back, blasting a wind of water mist, with a starburst sticker that reads “MAKE A WISH!”",
+      "name": "",
+      "focus": "",
+      "title": "Big Puff “Birthday Candle” Twin-Jet Fire Blower",
+      "filename": "https://a.storyblok.com/f/296484495414277/f5fe2b82e4/big-puff-birthday-candle-twin-jet-blower.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "2450000",
+    "specs": [
+      {
+        "_uid": "b22a3948-b46b-4781-a7b4-02207b82acdc",
+        "label": "Engines",
+        "value": "2 × surplus fighter turbojets",
+        "component": "spec"
+      },
+      {
+        "_uid": "59a07c90-22cb-401f-a5b8-ae8f0acb839e",
+        "label": "Water injection",
+        "value": "Up to 220 gal/s",
+        "component": "spec"
+      },
+      {
+        "_uid": "d38028fa-f92b-4477-ab84-1ee824877d13",
+        "label": "Top speed",
+        "value": "6 mph (it’s not in a hurry)",
+        "component": "spec"
+      },
+      {
+        "_uid": "1b06fb17-9f96-4621-a5ef-05625db26084",
+        "label": "Noise level",
+        "value": "Yes",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.9",
+    "tagline": "Two fighter-jet engines. One tank. Zero birthday candles left standing.",
+    "component": "product",
+    "fine_print": "Hearing protection required within 3 miles. Not to be used for drying hair, leaf blowing or actual birthday cakes.",
+    "highlights": [
+      {
+        "_uid": "2c1d57f8-9b84-4dba-a00b-e6791d6dd2fb",
+        "text": "Two engines push up to 220 gallons of water per second at the flames, plus enough wind to rearrange a desert.",
+        "title": "Twin turbojets",
+        "component": "highlight"
+      },
+      {
+        "_uid": "0b42ee75-424c-4966-a34c-04f71f4886cf",
+        "text": "Crawls over rubble, oil lakes and the hopes and dreams of the fire.",
+        "title": "Tank chassis",
+        "component": "highlight"
+      },
+      {
+        "_uid": "950def6a-6ec3-49d6-a4bd-8968778a9730",
+        "text": "The operator sits behind thick steel a very safe distance away. Well, a safe-ish distance.",
+        "title": "Armored cab",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Inspired by the legendary jet-powered fire tanks of the 1991 Kuwait oil fires, the Birthday Candle bolts two surplus fighter-jet engines onto a tracked tank chassis and simply blows the fire out. Like a birthday cake. A birthday cake made of pure chaos.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Water is injected right into the jet blast, turning it into a hurricane of mist that smothers the flames and cools the wellhead at the same time. It’s loud, it’s ridiculous and it works so well we put it on a T-shirt.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "214",
+    "stock_status": "made_to_order",
+    "shipping_note": "Ships by rail. Your neighbors will hear it arrive.",
+    "compare_at_price": "2999999"
+  },
+  "published": true,
+  "slug": "big-puff-birthday-candle-twin-jet-blower",
+  "path": null,
+  "full_slug": "shop/fire-suppression/big-puff-birthday-candle-twin-jet-blower",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169187757385,
+    "uuid": "5a23f7dc-efc8-4422-a2c3-43632027b804",
+    "name": "Fire Suppression",
+    "slug": "fire-suppression",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169187757385,
+      "name": "Fire Suppression",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "fire-suppression",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": 0,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

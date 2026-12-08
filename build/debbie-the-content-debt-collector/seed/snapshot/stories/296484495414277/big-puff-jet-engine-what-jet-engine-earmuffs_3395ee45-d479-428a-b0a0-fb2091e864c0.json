@@ -1,0 +1,166 @@
+{
+  "name": "Big Puff “Jet Engine? What Jet Engine?” Earmuffs",
+  "parent_id": 240169188707661,
+  "group_id": "21a51720-efc7-4deb-966a-65306d275bce",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169208929649,
+  "uuid": "3395ee45-d479-428a-b0a0-fb2091e864c0",
+  "is_folder": false,
+  "content": {
+    "_uid": "9d5051e0-8159-4cd6-a564-fc8d336d7438",
+    "badge": "bestseller",
+    "brand": "d4908b0f-e7cd-4293-9902-9084c8c5c278",
+    "image": {
+      "id": 240168540396653,
+      "alt": "Cartoon illustration of a pair of padded earmuffs, with a starburst sticker that reads “WHAT? WHAT?!”",
+      "name": "",
+      "focus": "",
+      "title": "Big Puff “Jet Engine? What Jet Engine?” Earmuffs",
+      "filename": "https://a.storyblok.com/f/296484495414277/08e883e271/big-puff-jet-engine-what-jet-engine-earmuffs.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "59",
+    "specs": [
+      {
+        "_uid": "c3b029b5-0808-4ed7-a773-e86efd4f8160",
+        "label": "Noise reduction",
+        "value": "31 dB",
+        "component": "spec"
+      },
+      {
+        "_uid": "0aa06516-b2a8-4802-a993-60a1c5d93bfd",
+        "label": "Battery",
+        "value": "40 hours",
+        "component": "spec"
+      },
+      {
+        "_uid": "6c738027-137b-4b83-ade0-99ee1c7b0dbe",
+        "label": "Weight",
+        "value": "12 oz",
+        "component": "spec"
+      },
+      {
+        "_uid": "c4b651af-cd28-4037-a3a9-c7f432b1c6aa",
+        "label": "Silence",
+        "value": "Golden",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.8",
+    "tagline": "Required equipment within three miles of a Big Puff blower.",
+    "component": "product",
+    "fine_print": "Will not reduce the noise of your relatives. We tried that too.",
+    "highlights": [
+      {
+        "_uid": "c315cfe8-2c92-4e33-acbe-90a3f26b7c97",
+        "text": "Seriously quiets jet engines, pumps and chainsaws.",
+        "title": "31 dB noise reduction",
+        "component": "highlight"
+      },
+      {
+        "_uid": "4e068324-28b4-4a27-aa93-f23b3c0934e9",
+        "text": "Bluetooth and two-way radio, so you never miss a call.",
+        "title": "Built-in radio",
+        "component": "highlight"
+      },
+      {
+        "_uid": "8603d055-eed9-48c4-a58b-a5423902f9f3",
+        "text": "Gel ear cushions for all-day comfort.",
+        "title": "Cloud-soft cushions",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Our jet-powered blowers are very, very loud. So loud that we started making our own earmuffs, and now they’re one of our bestsellers. These over-ear muffs reduce noise by 31 decibels and still let you hear your crew through the built-in radio.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Cushioned ear cups, a padded headband and a satisfying “whump” of silence when you put them on. Even if you don’t own a jet engine, you’ll love wearing them on the bus.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "3108",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships in 1 day. Silently.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "big-puff-jet-engine-what-jet-engine-earmuffs",
+  "path": null,
+  "full_slug": "shop/protective-gear/big-puff-jet-engine-what-jet-engine-earmuffs",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169188707661,
+    "uuid": "11b1c44a-fd6a-4231-8ab4-38eb517a8787",
+    "name": "Protective Gear & Apparel",
+    "slug": "protective-gear",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169188707661,
+      "name": "Protective Gear & Apparel",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "protective-gear",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": 0,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

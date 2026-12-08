@@ -1,0 +1,166 @@
+{
+  "name": "Opportunity Knocks Sat-Spa Saturation Diving Chamber",
+  "parent_id": 240169191816530,
+  "group_id": "586e38c3-7953-4751-a509-bf71db62d196",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169253322174,
+  "uuid": "c02a89eb-bfd5-494f-a681-50c6e2c196c0",
+  "is_folder": false,
+  "content": {
+    "_uid": "69f00bb7-11c6-4f78-aa0c-f738c16e0970",
+    "badge": "",
+    "brand": "3b34c1b0-c572-4d88-b9c6-40b3711ea057",
+    "image": {
+      "id": 240168876494073,
+      "alt": "Cartoon illustration of a pressurized living chamber with round portholes, with a starburst sticker that reads “SPA DAY AT 20 ATMOSPHERES”",
+      "name": "",
+      "focus": "",
+      "title": "Opportunity Knocks Sat-Spa Saturation Diving Chamber",
+      "filename": "https://a.storyblok.com/f/296484495414277/83249d1160/opportunity-knocks-sat-spa-saturation-diving-chamber.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "1450000",
+    "specs": [
+      {
+        "_uid": "94452540-40aa-4754-aee5-19d41ba19566",
+        "label": "Occupancy",
+        "value": "6 divers",
+        "component": "spec"
+      },
+      {
+        "_uid": "f42203e1-05ba-405b-a535-59334e2f96d1",
+        "label": "Max pressure",
+        "value": "1,000 ft seawater equivalent",
+        "component": "spec"
+      },
+      {
+        "_uid": "95777673-fb7b-4fc0-ada9-73c3d6c1c1f1",
+        "label": "Length",
+        "value": "24 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "96a1d560-4894-42b0-a132-fd63f697a470",
+        "label": "Voice pitch",
+        "value": "Chipmunk",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.4",
+    "tagline": "The only spa where you live at 20 atmospheres for a month.",
+    "component": "product",
+    "fine_print": "Must be operated by certified life-support technicians. Karaoke inside the chamber is strongly discouraged.",
+    "highlights": [
+      {
+        "_uid": "e9adf9ea-41e6-4893-ae37-91995d8a2460",
+        "text": "Bunks, a toilet, a shower and a table for very close-quarters card games.",
+        "title": "Six-person living quarters",
+        "component": "highlight"
+      },
+      {
+        "_uid": "cf1d7d0c-58b6-4a87-ac88-083bbaeaceeb",
+        "text": "Keeps divers safe at depth. Makes everyone sound hilarious.",
+        "title": "Helium-oxygen atmosphere",
+        "component": "highlight"
+      },
+      {
+        "_uid": "74a79aae-1d28-42e4-aeea-26002362c339",
+        "text": "Connects to a diving bell for the daily commute to the worksite.",
+        "title": "Diving bell port",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Saturation divers live for weeks inside pressurized chambers on a ship, so they can work at deep sites without decompressing after every dive. When their shift ends, they spend days slowly returning to surface pressure.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Sat-Spa makes that wait a pleasure: six bunks, a hot shower, mood lighting and a tiny window to wave at the outside world. The helium mix will make you sound like a cartoon chipmunk. That’s a feature.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "22",
+    "stock_status": "made_to_order",
+    "shipping_note": "Made to order. Ships on a deck skid.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "opportunity-knocks-sat-spa-saturation-diving-chamber",
+  "path": null,
+  "full_slug": "shop/subsea/opportunity-knocks-sat-spa-saturation-diving-chamber",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169191816530,
+    "uuid": "f5d1427e-f3c4-43a0-be65-69f50eab8d58",
+    "name": "Subsea & Submersibles",
+    "slug": "subsea",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169191816530,
+      "name": "Subsea & Submersibles",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "subsea",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -160,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

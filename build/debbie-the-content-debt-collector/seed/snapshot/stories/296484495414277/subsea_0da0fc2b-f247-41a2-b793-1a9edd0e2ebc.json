@@ -1,0 +1,111 @@
+{
+  "name": "Subsea & Submersibles",
+  "parent_id": 240169191816530,
+  "group_id": "67692ac7-b140-444b-ac5c-9ba413a9de8d",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169228701078,
+  "uuid": "0da0fc2b-f247-41a2-b793-1a9edd0e2ebc",
+  "is_folder": false,
+  "content": {
+    "_uid": "270ac3fe-9df3-4957-a8b8-874937c3effc",
+    "image": {
+      "id": 240168606030981,
+      "alt": "Cartoon banner showing a two-person submarine with a big glass bubble and two passengers, a yellow underwater robot with thrusters, a camera and two claw arms and an array of three underwater floodlights shining bright beams",
+      "name": "",
+      "focus": "",
+      "title": "Subsea & Submersibles",
+      "filename": "https://a.storyblok.com/f/296484495414277/7f3d4b618a/category-subsea.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "tagline": "For problems 5,000 feet below sea level.",
+    "component": "category",
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Remote-operated vehicles, manned submersibles, riser insertion tubes and hydrate-busting kits for blowouts at the bottom of the sea.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "When a well leaks a mile underwater, nobody can just walk over with a wrench. That’s where robots with feelings (and very strong arms) come in.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "published": true,
+  "slug": "subsea",
+  "path": null,
+  "full_slug": "shop/subsea/",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169191816530,
+    "uuid": "f5d1427e-f3c4-43a0-be65-69f50eab8d58",
+    "name": "Subsea & Submersibles",
+    "slug": "subsea",
+    "disble_fe_editor": false
+  },
+  "is_startpage": true,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169191816530,
+      "name": "Subsea & Submersibles",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "subsea",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -170,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

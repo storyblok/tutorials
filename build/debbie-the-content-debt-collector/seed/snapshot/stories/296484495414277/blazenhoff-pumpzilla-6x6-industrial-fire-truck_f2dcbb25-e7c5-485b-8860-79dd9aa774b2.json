@@ -1,0 +1,166 @@
+{
+  "name": "Blazenhoff Pumpzilla 6×6 Industrial Fire Truck",
+  "parent_id": 240169188703564,
+  "group_id": "473bb5c3-0f0c-430e-b231-68b6446019af",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169212370295,
+  "uuid": "f2dcbb25-e7c5-485b-8860-79dd9aa774b2",
+  "is_folder": false,
+  "content": {
+    "_uid": "9c1e0a39-5652-4517-a821-7883a7e05723",
+    "badge": "staff_pick",
+    "brand": "e4645369-42f4-43c8-9936-26bc38dc4265",
+    "image": {
+      "id": 240168544480368,
+      "alt": "Cartoon illustration of a six-wheel fire truck with a roof water cannon spraying, with a starburst sticker that reads “ROAR! (THAT’S THE SIREN)”",
+      "name": "",
+      "focus": "",
+      "title": "Blazenhoff Pumpzilla 6×6 Industrial Fire Truck",
+      "filename": "https://a.storyblok.com/f/296484495414277/294359bf45/blazenhoff-pumpzilla-6x6-industrial-fire-truck.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "1690000",
+    "specs": [
+      {
+        "_uid": "a3e36fa9-f5ec-40f0-aa87-bce73c9029bf",
+        "label": "Water tank",
+        "value": "3,000 gal",
+        "component": "spec"
+      },
+      {
+        "_uid": "60d9d92b-bf24-4c55-a6d1-9259a9b28e6c",
+        "label": "Foam tank",
+        "value": "1,000 gal",
+        "component": "spec"
+      },
+      {
+        "_uid": "816ba6eb-b0e8-41a2-a447-7e99c9070e50",
+        "label": "Pump",
+        "value": "5,000 gal/min",
+        "component": "spec"
+      },
+      {
+        "_uid": "e5e0cf54-0de6-4891-aced-2291ab41a7a8",
+        "label": "Roar",
+        "value": "118 dB",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.9",
+    "tagline": "Half fire truck, half monster movie, all heart.",
+    "component": "product",
+    "fine_print": "Roar siren is not approved for use near residential areas, hospitals or libraries.",
+    "highlights": [
+      {
+        "_uid": "45fd2a5a-cc88-4c3e-ac73-7a8be92cb29d",
+        "text": "Six-wheel drive for desert, mud and gravel pads.",
+        "title": "6×6 all-terrain",
+        "component": "highlight"
+      },
+      {
+        "_uid": "0e7932ac-13dd-41a2-a8e9-102a76551810",
+        "text": "3,000 gal/min monitor with joystick control from the cab.",
+        "title": "Roof cannon",
+        "component": "highlight"
+      },
+      {
+        "_uid": "3007dcd4-4fd1-4c01-adc4-71d0a5f44da6",
+        "text": "Optional “roar” tone. The neighbors’ opinions vary.",
+        "title": "Monster siren",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Pumpzilla is a six-wheel-drive industrial fire truck built for oil fields, refineries and anything else that burns in a big way. It carries 3,000 gallons of water, 1,000 gallons of foam and a roof cannon that can hit a flare stack from a football field away.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The siren roars like a giant lizard, and the truck tops out at 70 mph on the highway or 20 mph across rough desert. Kids love it. Adults love it more.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "266",
+    "stock_status": "low_stock",
+    "shipping_note": "Drives itself to you. Well, a driver drives it.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "blazenhoff-pumpzilla-6x6-industrial-fire-truck",
+  "path": null,
+  "full_slug": "shop/heavy-machinery/blazenhoff-pumpzilla-6x6-industrial-fire-truck",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169188703564,
+    "uuid": "f0832e43-db8f-4795-9cfd-ae730d433a4c",
+    "name": "Heavy Machinery",
+    "slug": "heavy-machinery",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169188703564,
+      "name": "Heavy Machinery",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "heavy-machinery",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": 0,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

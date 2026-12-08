@@ -1,0 +1,111 @@
+{
+  "name": "Capping & Well Control",
+  "parent_id": 240169192516947,
+  "group_id": "7ef27589-6bd6-458d-bc10-33efaeb7f223",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169237577125,
+  "uuid": "e85a1927-a3a6-4df2-bcf5-5124a03c5e51",
+  "is_folder": false,
+  "content": {
+    "_uid": "b67c3505-024c-456b-a7a9-b6bb8e24f3a0",
+    "image": {
+      "id": 240168601857156,
+      "alt": "Cartoon banner showing a giant top hat with a pipe coming out of the crown, a tall capping stack of valves wearing a fedora hat and a pyramid of golf balls with a little golf flag",
+      "name": "",
+      "focus": "",
+      "title": "Capping & Well Control",
+      "filename": "https://a.storyblok.com/f/296484495414277/a331204a56/category-well-control.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "tagline": "Hats, plugs and Christmas trees for wells that won’t behave.",
+    "component": "category",
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Capping stacks, containment domes, blowout preventers and a full range of junk shot ammunition. If a well is gushing, this is the aisle where you make it stop.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Some of the most famous fixes in oil history sound like party games: top hats, junk shots full of golf balls, a giant dome that froze up like a slushie. We’ve turned every one of them into a product you can put in your cart.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "published": true,
+  "slug": "well-control",
+  "path": null,
+  "full_slug": "shop/well-control/",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169192516947,
+    "uuid": "9cf5aba3-812a-4877-843b-1c9318402fb4",
+    "name": "Capping & Well Control",
+    "slug": "well-control",
+    "disble_fe_editor": false
+  },
+  "is_startpage": true,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169192516947,
+      "name": "Capping & Well Control",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "well-control",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -150,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

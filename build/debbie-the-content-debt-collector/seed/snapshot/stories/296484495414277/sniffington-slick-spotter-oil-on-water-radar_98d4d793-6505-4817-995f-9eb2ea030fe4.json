@@ -1,0 +1,166 @@
+{
+  "name": "Sniffington Slick Spotter Oil-on-Water Radar",
+  "parent_id": 240169192553812,
+  "group_id": "8d03a024-26c9-42b4-a394-1c2d251001cf",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169262255565,
+  "uuid": "98d4d793-6505-4817-995f-9eb2ea030fe4",
+  "is_folder": false,
+  "content": {
+    "_uid": "3fc657f9-c8c1-4193-a004-bc16e40f3993",
+    "badge": "",
+    "brand": "68d80b9e-466d-469c-b2af-eb0841f563e6",
+    "image": {
+      "id": 240168970804502,
+      "alt": "Cartoon illustration of a ship's radar antenna on a mast next to a radar screen, with a starburst sticker that reads “SPOTS SLICKS IN THE DARK”",
+      "name": "",
+      "focus": "",
+      "title": "Sniffington Slick Spotter Oil-on-Water Radar",
+      "filename": "https://a.storyblok.com/f/296484495414277/ee5744a9de/sniffington-slick-spotter-oil-on-water-radar.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "76000",
+    "specs": [
+      {
+        "_uid": "6945c88b-88b2-40c3-a32d-41cf6a47135d",
+        "label": "Range",
+        "value": "Up to 6 nautical miles",
+        "component": "spec"
+      },
+      {
+        "_uid": "d91903e7-6316-4fbc-a1c2-d3583a4aba7c",
+        "label": "Update rate",
+        "value": "Every 2 seconds",
+        "component": "spec"
+      },
+      {
+        "_uid": "6d9260ca-40c0-4f8c-ad50-6135d3fac370",
+        "label": "Mount",
+        "value": "Vessel mast",
+        "component": "spec"
+      },
+      {
+        "_uid": "4ff3ef27-ca63-4b4d-a1ea-fa49d343ad33",
+        "label": "Fog",
+        "value": "No problem",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.6",
+    "tagline": "Finds oil slicks at night, in fog and when everyone else has given up.",
+    "component": "product",
+    "fine_print": "Requires installation by a marine electronics technician. Works on oil slicks, not on slick talkers.",
+    "highlights": [
+      {
+        "_uid": "1e2af4e1-fb3f-43fd-a869-fe1aeb14ef50",
+        "text": "Works in darkness, fog and drizzle.",
+        "title": "Day and night detection",
+        "component": "highlight"
+      },
+      {
+        "_uid": "6e924bd6-ac66-4026-a10f-81968dc30868",
+        "text": "Displays slick outlines on your chart plotter.",
+        "title": "Real-time mapping",
+        "component": "highlight"
+      },
+      {
+        "_uid": "0b218d45-8312-412a-ab6b-b39899e587c4",
+        "text": "Steers vessels straight to the thickest oil.",
+        "title": "Skimmer guidance",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Oil slicks calm the tiny ripples on the sea’s surface, and a specially tuned marine radar can spot those calm patches even at night or in fog. The Slick Spotter mounts on any vessel’s mast and paints slicks onto a map in real time.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "It’s how skimming crews find oil they can’t see, and how ship captains find out exactly where not to go.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "58",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships in 3–5 days with a mounting bracket.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "sniffington-slick-spotter-oil-on-water-radar",
+  "path": null,
+  "full_slug": "shop/detection/sniffington-slick-spotter-oil-on-water-radar",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169192553812,
+    "uuid": "ec85edfe-e16e-4d99-8048-890e89b7749c",
+    "name": "Detection & Monitoring",
+    "slug": "detection",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169192553812,
+      "name": "Detection & Monitoring",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "detection",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -100,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

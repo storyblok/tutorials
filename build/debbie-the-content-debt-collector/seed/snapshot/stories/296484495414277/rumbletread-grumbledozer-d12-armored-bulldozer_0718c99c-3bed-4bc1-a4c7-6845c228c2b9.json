@@ -1,0 +1,166 @@
+{
+  "name": "Rumbletread Grumbledozer D12 Armored Bulldozer (Corrugated Edition)",
+  "parent_id": 240169188703564,
+  "group_id": "86101f8f-4ffb-4a0d-9264-e8dd3d018d7f",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169254854083,
+  "uuid": "0718c99c-3bed-4bc1-a4c7-6845c228c2b9",
+  "is_folder": false,
+  "content": {
+    "_uid": "77f5403c-6976-4248-a4bd-0b9f7834541b",
+    "badge": "sale",
+    "brand": "97de91cd-a4f9-48ec-9e18-d9e30ca71eeb",
+    "image": {
+      "id": 240168897015040,
+      "alt": "Cartoon illustration of an armored bulldozer with corrugated steel plates around the cab, with a starburst sticker that reads “GRUMBLES AT FIRE”",
+      "name": "",
+      "focus": "",
+      "title": "Rumbletread Grumbledozer D12 Armored Bulldozer (Corrugated Edition)",
+      "filename": "https://a.storyblok.com/f/296484495414277/7953ae64f1/rumbletread-grumbledozer-d12-armored-bulldozer.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "890000",
+    "specs": [
+      {
+        "_uid": "c7115f5f-4b3f-42df-aa4e-9ae8a8b1e731",
+        "label": "Engine",
+        "value": "850 hp",
+        "component": "spec"
+      },
+      {
+        "_uid": "2e0e83f3-c61d-400d-aaf4-e60f02a873aa",
+        "label": "Blade width",
+        "value": "18 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "eba60192-0eff-4f86-a9b0-ea732309c5f8",
+        "label": "Operating weight",
+        "value": "110 tons",
+        "component": "spec"
+      },
+      {
+        "_uid": "3c362ccf-86df-47f4-a4dd-ac5a4d8b582c",
+        "label": "Grumble",
+        "value": "Constant",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.7",
+    "tagline": "Pushes through rubble, heat and other people’s excuses.",
+    "component": "product",
+    "fine_print": "Grumbling cannot be disabled. We tried. It got louder.",
+    "highlights": [
+      {
+        "_uid": "7858fc57-5605-44fd-a1d8-2c36ecb60be4",
+        "text": "Steel heat shields protect the cab and engine from radiant heat.",
+        "title": "Corrugated armor",
+        "component": "highlight"
+      },
+      {
+        "_uid": "f4a7bba7-a3e5-4f17-abc9-fef680ef7d92",
+        "text": "Clean air, air conditioning and a cup holder that has never spilled.",
+        "title": "Pressurized cab",
+        "component": "highlight"
+      },
+      {
+        "_uid": "2e29fa50-d2ba-4d11-a737-163e57b669ea",
+        "text": "An engine note our engineers describe as “dad noises.”",
+        "title": "Signature grumble",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Every wellhead fire is surrounded by a mess of twisted steel, scorched earth, rubble and pools of burning oil. Clearing it takes a bulldozer with armor. The Grumbledozer wears corrugated steel heat shields over its cab and engine, just like the dozers that worked the Kuwaiti oil fields in 1991.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Its 850-horsepower engine grumbles constantly, like a dad assembling furniture. It’s deeply reassuring.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "188",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships on a heavy-haul trailer. Will grumble in transit.",
+    "compare_at_price": "990000"
+  },
+  "published": true,
+  "slug": "rumbletread-grumbledozer-d12-armored-bulldozer",
+  "path": null,
+  "full_slug": "shop/heavy-machinery/rumbletread-grumbledozer-d12-armored-bulldozer",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169188703564,
+    "uuid": "f0832e43-db8f-4795-9cfd-ae730d433a4c",
+    "name": "Heavy Machinery",
+    "slug": "heavy-machinery",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169188703564,
+      "name": "Heavy Machinery",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "heavy-machinery",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -70,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

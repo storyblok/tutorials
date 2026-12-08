@@ -1,0 +1,166 @@
+{
+  "name": "Mudlove Mud Dauber High-Pressure Pumping Unit",
+  "parent_id": 240169188703564,
+  "group_id": "3299a619-054d-4441-bb02-0b73e8479ea1",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169246612919,
+  "uuid": "c7953b02-d47b-4378-b50a-65e79b488bfe",
+  "is_folder": false,
+  "content": {
+    "_uid": "46a9fc50-2dcd-4851-a657-cb52d91a008e",
+    "badge": "",
+    "brand": "ddea66b6-6cb2-4798-b7c8-d181b6afb974",
+    "image": {
+      "id": 240168856001772,
+      "alt": "Cartoon illustration of a trailer-mounted pump with brown mud pipes, with a starburst sticker that reads “PUMPS MUD LIKE A BOSS”",
+      "name": "",
+      "focus": "",
+      "title": "Mudlove Mud Dauber High-Pressure Pumping Unit",
+      "filename": "https://a.storyblok.com/f/296484495414277/97e9743551/mudlove-mud-dauber-high-pressure-pumping-unit.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "2300000",
+    "specs": [
+      {
+        "_uid": "9bba0e1b-b012-40c5-ab69-e0e8909f7400",
+        "label": "Max rate",
+        "value": "80 bbl/min",
+        "component": "spec"
+      },
+      {
+        "_uid": "5d78513a-019b-4271-a27e-1b6969719fe8",
+        "label": "Max pressure",
+        "value": "15,000 psi",
+        "component": "spec"
+      },
+      {
+        "_uid": "2b995ead-42a4-4caa-a528-cc6c20977de4",
+        "label": "Horsepower",
+        "value": "3,000 hp",
+        "component": "spec"
+      },
+      {
+        "_uid": "fc059707-b84c-4c89-ab41-bc2c3f24a657",
+        "label": "Mood",
+        "value": "Muddy",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.4",
+    "tagline": "Pumps heavy mud faster than you can say “top kill.”",
+    "component": "product",
+    "fine_print": "Not for pumping pudding, cake batter or chocolate. Yes, we were asked.",
+    "highlights": [
+      {
+        "_uid": "5d96ff6e-586f-4059-a75d-6a08c49692ac",
+        "text": "High-pressure pumps working in perfect, muddy harmony.",
+        "title": "Triplex pumps",
+        "component": "highlight"
+      },
+      {
+        "_uid": "60d00d61-b46c-4d7d-a463-7b5d542b8ad2",
+        "text": "Enough to fill a swimming pool in a few minutes.",
+        "title": "80 bbl/min",
+        "component": "highlight"
+      },
+      {
+        "_uid": "7cd5be76-feca-4bbb-a5c9-c77319158b83",
+        "text": "Daisy-chain multiple units for truly heroic pumping.",
+        "title": "Linkable",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "A top kill only works if you can pump mud into a well faster than the well can spit it back out. The Mud Dauber is a trailer-mounted powerhouse that pushes heavy kill mud at up to 80 barrels per minute.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Link several together for really stubborn wells. Big top kill attempts have used whole fleets of pumps at once. That’s a lot of Daubers. We’d be delighted.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "58",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships on its own trailer. Muddy boots recommended.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "mudlove-mud-dauber-high-pressure-pumping-unit",
+  "path": null,
+  "full_slug": "shop/heavy-machinery/mudlove-mud-dauber-high-pressure-pumping-unit",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169188703564,
+    "uuid": "f0832e43-db8f-4795-9cfd-ae730d433a4c",
+    "name": "Heavy Machinery",
+    "slug": "heavy-machinery",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169188703564,
+      "name": "Heavy Machinery",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "heavy-machinery",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -30,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

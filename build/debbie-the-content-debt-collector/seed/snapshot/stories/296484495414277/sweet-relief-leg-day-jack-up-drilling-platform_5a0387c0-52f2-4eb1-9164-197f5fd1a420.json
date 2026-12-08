@@ -1,0 +1,166 @@
+{
+  "name": "Sweet Relief “Leg Day” Jack-Up Drilling Platform",
+  "parent_id": 240169189236046,
+  "group_id": "a911304d-e94d-4e7b-a330-6957804bc4a9",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169271250398,
+  "uuid": "5a0387c0-52f2-4eb1-9164-197f5fd1a420",
+  "is_folder": false,
+  "content": {
+    "_uid": "9a1592df-7551-49d4-ac74-d2ca35bed8e0",
+    "badge": "",
+    "brand": "77a43239-96cc-4fc1-a6f6-ffca5d5fe119",
+    "image": {
+      "id": 240168991280411,
+      "alt": "Cartoon illustration of a jack-up platform standing on three tall legs above the sea, with a starburst sticker that reads “NEVER SKIPS LEG DAY”",
+      "name": "",
+      "focus": "",
+      "title": "Sweet Relief “Leg Day” Jack-Up Drilling Platform",
+      "filename": "https://a.storyblok.com/f/296484495414277/2f08c93042/sweet-relief-leg-day-jack-up-drilling-platform.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "180000000",
+    "specs": [
+      {
+        "_uid": "13098799-a08d-4585-af78-5a49aeb668bd",
+        "label": "Water depth",
+        "value": "Up to 400 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "51ff3102-5e74-432f-aae2-3ae022918324",
+        "label": "Leg length",
+        "value": "500 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "641bbed2-5eb7-47a1-a0a1-d704e6afbb05",
+        "label": "Accommodation",
+        "value": "150 crew",
+        "component": "spec"
+      },
+      {
+        "_uid": "5e0353d2-86bd-4774-a207-889ff85829b3",
+        "label": "Leg day",
+        "value": "Daily",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.6",
+    "tagline": "Three enormous legs. It never, ever skips leg day.",
+    "component": "product",
+    "fine_print": "Do not skip leg day. The platform will know.",
+    "highlights": [
+      {
+        "_uid": "ef0d9396-fcf8-4d5e-a610-f8e2d3975dc7",
+        "text": "Lattice steel legs that plant firmly on the seabed.",
+        "title": "500 ft legs",
+        "component": "highlight"
+      },
+      {
+        "_uid": "ac1ce16f-f3c5-4852-a4e1-b1dedd30fbf5",
+        "text": "Jacks itself out of the water in a few hours.",
+        "title": "Self-elevating",
+        "component": "highlight"
+      },
+      {
+        "_uid": "bb0e3bc8-cd1a-4673-a51e-cbc39378c89c",
+        "text": "With a leg press, obviously.",
+        "title": "Gym on board",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "A jack-up rig floats out to sea like a barge, then lowers three gigantic legs to the seafloor and jacks itself up above the waves. It’s the go-to platform for shallow-water drilling and relief wells.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Leg Day’s legs are 500 feet long and absolutely shredded. It stands firm in water up to 400 feet deep and in storms that would make lesser rigs cry.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "19",
+    "stock_status": "made_to_order",
+    "shipping_note": "Towed to location by our friends at Opportunity Knocks.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "sweet-relief-leg-day-jack-up-drilling-platform",
+  "path": null,
+  "full_slug": "shop/rigs/sweet-relief-leg-day-jack-up-drilling-platform",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169189236046,
+    "uuid": "e0b87396-49c5-4876-91fc-6d39e2271899",
+    "name": "Rigs & Relief Wells",
+    "slug": "rigs",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169189236046,
+      "name": "Rigs & Relief Wells",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "rigs",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -60,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

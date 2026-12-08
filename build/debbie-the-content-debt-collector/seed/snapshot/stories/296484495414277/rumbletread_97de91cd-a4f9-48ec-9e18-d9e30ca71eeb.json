@@ -1,0 +1,103 @@
+{
+  "name": "Rumbletread Heavy Iron Works",
+  "parent_id": 240169184296258,
+  "group_id": "89cd54be-5b2c-48ae-907d-abee8ca1870b",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169204858218,
+  "uuid": "97de91cd-a4f9-48ec-9e18-d9e30ca71eeb",
+  "is_folder": false,
+  "content": {
+    "_uid": "90e546e3-7e93-46de-ad38-1a7b6145f48a",
+    "logo": {
+      "id": 240168806829278,
+      "alt": "Rumbletread Heavy Iron Works logo: a round emblem with an armored bulldozer with corrugated steel plates around the cab, next to the brand name and the slogan “If it doesn’t rumble, it doesn’t count.”",
+      "name": "",
+      "focus": "",
+      "title": "Rumbletread Heavy Iron Works logo",
+      "filename": "https://a.storyblok.com/f/296484495414277/a96e729dbc/logo-rumbletread.png",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "slogan": "If it doesn’t rumble, it doesn’t count.",
+    "founded": "1946",
+    "component": "brand",
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Rumbletread builds bulldozers, cranes and long-reach boom wagons heavy enough to have their own weather. Our machines don’t just move earth, they rearrange it emotionally.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Every Rumbletread vehicle comes with a lifetime warranty, a cup holder rated for 40 G and a horn that plays the first four notes of a song we’re legally not allowed to name.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "headquarters": "Gravel Switch, Kentucky"
+  },
+  "published": true,
+  "slug": "rumbletread",
+  "path": null,
+  "full_slug": "brands/rumbletread",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169184296258,
+    "uuid": "a0d8fb77-a24c-4dee-9195-d5b912d3f6bd",
+    "name": "Brands",
+    "slug": "brands",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184296258,
+      "name": "Brands",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "brands",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -130,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

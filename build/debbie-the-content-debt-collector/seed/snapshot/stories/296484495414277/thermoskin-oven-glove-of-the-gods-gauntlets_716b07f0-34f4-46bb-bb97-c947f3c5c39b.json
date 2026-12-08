@@ -1,0 +1,166 @@
+{
+  "name": "Thermoskin “Oven Glove of the Gods” Fireproof Gauntlets",
+  "parent_id": 240169188707661,
+  "group_id": "82b94be0-4ee7-4857-a46a-6b5205343d61",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169275297252,
+  "uuid": "716b07f0-34f4-46bb-bb97-c947f3c5c39b",
+  "is_folder": false,
+  "content": {
+    "_uid": "cb4f3126-1ac0-459a-ad7e-2b34874c47fc",
+    "badge": "",
+    "brand": "214e4cbe-8ffc-4742-b4f5-c46e848f909d",
+    "image": {
+      "id": 240169060777259,
+      "alt": "Cartoon illustration of a long aluminized fireproof gauntlet, with a starburst sticker that reads “HANDLES 1,000°F”",
+      "name": "",
+      "focus": "",
+      "title": "Thermoskin “Oven Glove of the Gods” Fireproof Gauntlets",
+      "filename": "https://a.storyblok.com/f/296484495414277/25c9c3e8fa/thermoskin-oven-glove-of-the-gods-gauntlets.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "149",
+    "specs": [
+      {
+        "_uid": "cd569d70-8d7c-4097-abdd-dc43eecf2a8d",
+        "label": "Length",
+        "value": "18\"",
+        "component": "spec"
+      },
+      {
+        "_uid": "30be8c18-50ef-47d0-aafe-870470afbf69",
+        "label": "Contact heat",
+        "value": "Up to 1,000°F",
+        "component": "spec"
+      },
+      {
+        "_uid": "4c1a74cc-1b63-412b-a3b2-a426a4911169",
+        "label": "Liner",
+        "value": "Aramid-wool",
+        "component": "spec"
+      },
+      {
+        "_uid": "9c50b6a5-f010-40ed-a199-cdbce8bac3d0",
+        "label": "Lasagnas handled",
+        "value": "3",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.8",
+    "tagline": "Handle hot steel like it’s a fresh lasagna.",
+    "component": "product",
+    "fine_print": "Not for kitchen use. Okay, fine. But they’re too big for your oven mitt hook.",
+    "highlights": [
+      {
+        "_uid": "620d3b58-57b9-4aa3-ac46-b03a222fb887",
+        "text": "Grab hot steel and tools without flinching.",
+        "title": "1,000°F contact rating",
+        "component": "highlight"
+      },
+      {
+        "_uid": "c0ceb966-edea-4485-a847-518abdeee092",
+        "text": "Protects your forearms from radiant heat.",
+        "title": "Elbow-length cuff",
+        "component": "highlight"
+      },
+      {
+        "_uid": "5005799c-3a33-4cc7-aadb-1e9fa47b683e",
+        "text": "Reinforced leather for a confident grip.",
+        "title": "Grippy palm",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Oven Glove of the Gods is an elbow-length aluminized gauntlet with an aramid-wool liner, built for grabbing hot tools, steel and debris near the fire line.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "It’s rated for contact heat up to 1,000°F, with reinforced palms for grip. We tested it on a pizza oven, a forge and a lasagna. All three were handled with dignity.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "1022",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships in 1 day. Sold as a pair.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "thermoskin-oven-glove-of-the-gods-gauntlets",
+  "path": null,
+  "full_slug": "shop/protective-gear/thermoskin-oven-glove-of-the-gods-gauntlets",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169188707661,
+    "uuid": "11b1c44a-fd6a-4231-8ab4-38eb517a8787",
+    "name": "Protective Gear & Apparel",
+    "slug": "protective-gear",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169188707661,
+      "name": "Protective Gear & Apparel",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "protective-gear",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -90,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

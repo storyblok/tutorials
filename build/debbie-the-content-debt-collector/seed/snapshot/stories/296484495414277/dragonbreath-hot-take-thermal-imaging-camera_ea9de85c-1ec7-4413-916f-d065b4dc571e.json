@@ -1,0 +1,166 @@
+{
+  "name": "Dragonbreath Hot Take Thermal Imaging Camera",
+  "parent_id": 240169192553812,
+  "group_id": "2ee4b849-1887-4228-8ca6-01c2636bbad6",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169224633743,
+  "uuid": "ea9de85c-1ec7-4413-916f-d065b4dc571e",
+  "is_folder": false,
+  "content": {
+    "_uid": "042cf38b-dd28-42fd-aa0d-5be70dce25d7",
+    "badge": "staff_pick",
+    "brand": "b48a728b-9fa8-427c-bce8-3747852082fa",
+    "image": {
+      "id": 240168659258524,
+      "alt": "Cartoon illustration of a thermal imaging camera showing a heat map on its screen, with a starburst sticker that reads “SEE HEAT. FEAR NOTHING.”",
+      "name": "",
+      "focus": "",
+      "title": "Dragonbreath Hot Take Thermal Imaging Camera",
+      "filename": "https://a.storyblok.com/f/296484495414277/f9db3a3ce2/dragonbreath-hot-take-thermal-imaging-camera.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "5400",
+    "specs": [
+      {
+        "_uid": "055cd2c2-7bda-4576-ac44-cabdd92ccc94",
+        "label": "Resolution",
+        "value": "640 × 480 thermal",
+        "component": "spec"
+      },
+      {
+        "_uid": "b8745048-99ef-4865-a13b-03c0d88d4792",
+        "label": "Range",
+        "value": "-40°F to 2,700°F",
+        "component": "spec"
+      },
+      {
+        "_uid": "9ffac3cd-b244-44c5-ae84-d39255433675",
+        "label": "Screen",
+        "value": "5\" touchscreen",
+        "component": "spec"
+      },
+      {
+        "_uid": "56b9158b-52c3-43ea-a707-d534714b957a",
+        "label": "Album covers",
+        "value": "Infinite",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.8",
+    "tagline": "Sees heat through smoke, darkness and your coworkers’ excuses.",
+    "component": "product",
+    "fine_print": "Does not see through walls, clothes or lies. Just smoke.",
+    "highlights": [
+      {
+        "_uid": "812b83f7-8698-46ad-a948-3166893d1af6",
+        "text": "Measures everything from frosty to infernal.",
+        "title": "2,700°F range",
+        "component": "highlight"
+      },
+      {
+        "_uid": "8a76e1a9-a214-4c39-a25c-9313ed143864",
+        "text": "Thermal imaging cuts through smoke and darkness.",
+        "title": "Sees through smoke",
+        "component": "highlight"
+      },
+      {
+        "_uid": "ecb241cb-d3ac-4b63-ab54-90ec3dd6b126",
+        "text": "Our most popular color palette. Extremely metal.",
+        "title": "Dragon Vision",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "A thermal camera shows the world in heat instead of light. Firefighters use them to spot hot spots through thick smoke, find overheating equipment and check whether a wellhead is cool enough to approach.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Hot Take reads temperatures up to 2,700°F on a bright 5-inch screen, records photos and video and has a “Dragon Vision” color palette that makes everything look like a heavy metal album cover.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "655",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships in 1–2 days with a hard case.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "dragonbreath-hot-take-thermal-imaging-camera",
+  "path": null,
+  "full_slug": "shop/detection/dragonbreath-hot-take-thermal-imaging-camera",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169192553812,
+    "uuid": "ec85edfe-e16e-4d99-8048-890e89b7749c",
+    "name": "Detection & Monitoring",
+    "slug": "detection",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169192553812,
+      "name": "Detection & Monitoring",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "detection",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": 0,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

@@ -1,0 +1,103 @@
+{
+  "name": "Tankerella Shipping & Leisure",
+  "parent_id": 240169184296258,
+  "group_id": "58f97e9b-7099-4cca-a55c-d2146b9eb409",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169208225135,
+  "uuid": "dd7be6a7-07db-4003-97a8-b2a70ed695ca",
+  "is_folder": false,
+  "content": {
+    "_uid": "469b2b2e-024d-47ba-abdd-10f39f5f1082",
+    "logo": {
+      "id": 240168839605481,
+      "alt": "Tankerella Shipping & Leisure logo: a round emblem with an oil tanker on the sea, next to the brand name and the slogan “Big ship energy.”",
+      "name": "",
+      "focus": "",
+      "title": "Tankerella Shipping & Leisure logo",
+      "filename": "https://a.storyblok.com/f/296484495414277/0437517705/logo-tankerella.png",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "slogan": "Big ship energy.",
+    "founded": "1952",
+    "component": "brand",
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Tankerella builds the world’s most fabulous oil tankers, drillships and floating hotels. Why should a 1,000-foot ship look boring? Ours come in seven pastel finishes.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Every Tankerella vessel is named after a princess, christened with a bottle of very heavy crude and delivered with a bow on top. A really, really big bow.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "headquarters": "Rotterdam, Netherlands"
+  },
+  "published": true,
+  "slug": "tankerella",
+  "path": null,
+  "full_slug": "brands/tankerella",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169184296258,
+    "uuid": "a0d8fb77-a24c-4dee-9195-d5b912d3f6bd",
+    "name": "Brands",
+    "slug": "brands",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184296258,
+      "name": "Brands",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "brands",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -170,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

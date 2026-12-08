@@ -1,0 +1,166 @@
+{
+  "name": "Sweet Relief Semi-Sweet Semi-Submersible Platform",
+  "parent_id": 240169189236046,
+  "group_id": "fc6dd082-80eb-480b-bd45-87c698517202",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169274531298,
+  "uuid": "cde17922-fcdc-404a-8dbf-074a45a7b8ca",
+  "is_folder": false,
+  "content": {
+    "_uid": "43b88f24-d91b-45a9-afa7-f483366b0fc6",
+    "badge": "limited",
+    "brand": "77a43239-96cc-4fc1-a6f6-ffca5d5fe119",
+    "image": {
+      "id": 240169019985187,
+      "alt": "Cartoon illustration of a semi-submersible drilling platform on the sea with a helipad, with a starburst sticker that reads “HALF SUB. ALL SWEET.”",
+      "name": "",
+      "focus": "",
+      "title": "Sweet Relief Semi-Sweet Semi-Submersible Platform",
+      "filename": "https://a.storyblok.com/f/296484495414277/50557e29cb/sweet-relief-semi-sweet-semi-submersible-platform.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "520000000",
+    "specs": [
+      {
+        "_uid": "74cc60d2-91a7-45c1-acf8-402afdf02867",
+        "label": "Water depth",
+        "value": "Up to 10,000 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "f84deee4-f946-4ab1-ad45-d9d915a68e51",
+        "label": "Drilling depth",
+        "value": "35,000 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "a3b07153-e795-4cb3-a0b5-d3444702e570",
+        "label": "Crew",
+        "value": "200",
+        "component": "spec"
+      },
+      {
+        "_uid": "a05366e9-5a5c-4ba3-aeb0-a1bd02e378d7",
+        "label": "Cinnamon rolls per day",
+        "value": "1,400",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.8",
+    "tagline": "Half underwater, half above, completely delightful.",
+    "component": "product",
+    "fine_print": "Pastry calories don’t count offshore. This is not medical advice.",
+    "highlights": [
+      {
+        "_uid": "484f9611-6554-4f19-acba-00aa94e95d5d",
+        "text": "Drills in up to 10,000 ft of water.",
+        "title": "Deep-water ready",
+        "component": "highlight"
+      },
+      {
+        "_uid": "31a058d9-d9d4-4224-ad41-e7a7f0a6fa1e",
+        "text": "Computer-controlled thrusters hold it in place without anchors.",
+        "title": "Dynamic positioning",
+        "component": "highlight"
+      },
+      {
+        "_uid": "3e97fac0-1599-4cdb-acbb-d9e5375946c9",
+        "text": "Fresh cinnamon rolls at 4 a.m. Shift change has never been sweeter.",
+        "title": "On-board bakery",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "A semi-submersible floats on giant pontoons that sit underwater, which keeps it steady in rough deep-water seas. It’s the classic deep-water drilling platform, and it can drill relief wells in thousands of feet of water.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Semi-Sweet comes with dynamic positioning thrusters, room for 200 crew and a bakery. We’re not saying the bakery is the main selling point. But it’s the main selling point.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "12",
+    "stock_status": "made_to_order",
+    "shipping_note": "Delivered by heavy-lift ship. Bakery opens on arrival.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "sweet-relief-semi-sweet-semi-submersible-platform",
+  "path": null,
+  "full_slug": "shop/rigs/sweet-relief-semi-sweet-semi-submersible-platform",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169189236046,
+    "uuid": "e0b87396-49c5-4876-91fc-6d39e2271899",
+    "name": "Rigs & Relief Wells",
+    "slug": "rigs",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169189236046,
+      "name": "Rigs & Relief Wells",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "rigs",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -100,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

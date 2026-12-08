@@ -1,0 +1,111 @@
+{
+  "name": "Spill Response & Cleanup",
+  "parent_id": 240169189989711,
+  "group_id": "65da93af-b566-452e-ab5d-fedde96cf47b",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169237601702,
+  "uuid": "162380a3-fd14-4db4-8d5e-d0b4a2440e6f",
+  "is_folder": false,
+  "content": {
+    "_uid": "f1e7fe47-382f-4048-ac63-f26b0916446f",
+    "image": {
+      "id": 240168610131079,
+      "alt": "Cartoon banner showing a yellow floating boom curved around a dark oil slick on the water, a rubber duck enjoying a bubble bath in a washing tub and a round floating oil skimmer with pontoons and a hose",
+      "name": "",
+      "focus": "",
+      "title": "Spill Response & Cleanup",
+      "filename": "https://a.storyblok.com/f/296484495414277/c33731ce60/category-spill-response.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "tagline": "Booms, skimmers and hair. So much hair.",
+    "component": "category",
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Floating booms, skimmers, centrifuges, absorbents, dispersants and fire booms for burning oil right off the water. Plus a wildlife spa, because ducks deserve nice things.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Oil and water don’t mix, which is great news, because it means you can scoop, skim, soak or spin the oil right back out. Our cleanup collection covers every technique, from the industrial to the frankly hairy.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "published": true,
+  "slug": "spill-response",
+  "path": null,
+  "full_slug": "shop/spill-response/",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169189989711,
+    "uuid": "55e2b436-327c-4156-ae0e-2c97fcaf00f6",
+    "name": "Spill Response & Cleanup",
+    "slug": "spill-response",
+    "disble_fe_editor": false
+  },
+  "is_startpage": true,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169189989711,
+      "name": "Spill Response & Cleanup",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "spill-response",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -110,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

@@ -1,0 +1,166 @@
+{
+  "name": "Sweet Relief Diamond Is Forever 12¼\" PDC Drill Bit",
+  "parent_id": 240169189236046,
+  "group_id": "10424744-cfe5-406f-ba06-12956318bfd1",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169270525403,
+  "uuid": "00f6e519-adc0-4499-9e29-f006da6bd4f9",
+  "is_folder": false,
+  "content": {
+    "_uid": "3198efa2-019b-4f87-a093-a1efaed3d9ae",
+    "badge": "staff_pick",
+    "brand": "77a43239-96cc-4fc1-a6f6-ffca5d5fe119",
+    "image": {
+      "id": 240168978828568,
+      "alt": "Cartoon illustration of a sparkling drill bit studded with diamond cutters, with a starburst sticker that reads “REAL DIAMONDS!”",
+      "name": "",
+      "focus": "",
+      "title": "Sweet Relief Diamond Is Forever 12¼\" PDC Drill Bit",
+      "filename": "https://a.storyblok.com/f/296484495414277/01f72e8b46/sweet-relief-diamond-is-forever-pdc-drill-bit.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "38000",
+    "specs": [
+      {
+        "_uid": "df605716-b383-45c2-af17-333afec9b7e1",
+        "label": "Diameter",
+        "value": "12¼\"",
+        "component": "spec"
+      },
+      {
+        "_uid": "7f318a09-de91-407a-a029-523b8b67f56b",
+        "label": "Cutters",
+        "value": "96 PDC",
+        "component": "spec"
+      },
+      {
+        "_uid": "1419c031-6ea5-4fd0-ac0c-51a7b193e4ef",
+        "label": "Blades",
+        "value": "6",
+        "component": "spec"
+      },
+      {
+        "_uid": "fdf7a933-131d-4901-a0dd-680532429be9",
+        "label": "Weight",
+        "value": "92 lb",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.8",
+    "tagline": "The only diamond that gets more beautiful the deeper it goes.",
+    "component": "product",
+    "fine_print": "Not suitable as engagement jewelry. We’ve had to say this more than once.",
+    "highlights": [
+      {
+        "_uid": "679bdc95-9bdd-447e-aea9-bed52e2c204d",
+        "text": "Polycrystalline diamond compact cutters for fast, smooth drilling.",
+        "title": "96 diamond cutters",
+        "component": "highlight"
+      },
+      {
+        "_uid": "5acff520-4b69-4318-a57f-b62a92791fb6",
+        "text": "Stable, vibration-free drilling for precise relief-well steering.",
+        "title": "Six-blade design",
+        "component": "highlight"
+      },
+      {
+        "_uid": "121b1db4-0dc6-4719-ac00-d0e675f7ef0e",
+        "text": "Velvet ring box sold separately. It’s a very big ring box.",
+        "title": "Gift ready",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "PDC drill bits use small synthetic-diamond cutters to shave through rock. The Diamond Is Forever has 96 of them arranged on six blades, chewing through shale, sandstone and limestone at record speed.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "It’s the perfect gift for the driller in your life. Propose with it. They’ll say yes. They’ll also ask why you’re holding a 92-pound drill bit.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "247",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships in a velvet-lined case. Kneeling optional.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "sweet-relief-diamond-is-forever-pdc-drill-bit",
+  "path": null,
+  "full_slug": "shop/rigs/sweet-relief-diamond-is-forever-pdc-drill-bit",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169189236046,
+    "uuid": "e0b87396-49c5-4876-91fc-6d39e2271899",
+    "name": "Rigs & Relief Wells",
+    "slug": "rigs",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169189236046,
+      "name": "Rigs & Relief Wells",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "rigs",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -40,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

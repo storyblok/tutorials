@@ -1,0 +1,166 @@
+{
+  "name": "Sweet Relief Roughneck Royale Chrome Hard Hat",
+  "parent_id": 240169188707661,
+  "group_id": "dc1f0722-7780-47f6-a088-d194a7e94d42",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169273855456,
+  "uuid": "c5c8301c-d08d-4da4-99bc-3d1d69e3c54b",
+  "is_folder": false,
+  "content": {
+    "_uid": "6159cea5-7d77-4484-a7a7-5284ec2ce1fc",
+    "badge": "new",
+    "brand": "77a43239-96cc-4fc1-a6f6-ffca5d5fe119",
+    "image": {
+      "id": 240169011784993,
+      "alt": "Cartoon illustration of a chrome hard hat with a star sticker, with a starburst sticker that reads “SHINY ENOUGH TO SEE YOURSELF”",
+      "name": "",
+      "focus": "",
+      "title": "Sweet Relief Roughneck Royale Chrome Hard Hat",
+      "filename": "https://a.storyblok.com/f/296484495414277/a368a56513/sweet-relief-roughneck-royale-chrome-hard-hat.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "129",
+    "specs": [
+      {
+        "_uid": "73f27c34-ac4d-4e14-a2a1-9edfcd71e02c",
+        "label": "Type",
+        "value": "Full brim, Type I, Class G",
+        "component": "spec"
+      },
+      {
+        "_uid": "526df129-8de3-4375-a461-f124a358a647",
+        "label": "Suspension",
+        "value": "6-point ratchet",
+        "component": "spec"
+      },
+      {
+        "_uid": "4718c11f-b1c5-44ea-a79e-8af12e9f2c75",
+        "label": "Weight",
+        "value": "15 oz",
+        "component": "spec"
+      },
+      {
+        "_uid": "5ed1cd41-dbff-4876-abb0-f6e68fa117c8",
+        "label": "Shine",
+        "value": "Blinding",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.6",
+    "tagline": "Official headwear of the doghouse. Now in mirror chrome.",
+    "component": "product",
+    "fine_print": "Do not use as a mirror while operating heavy machinery.",
+    "highlights": [
+      {
+        "_uid": "ad460e80-0c9e-474f-ac31-a4d9175c327e",
+        "text": "Shades your face, your neck and your coffee.",
+        "title": "Full-brim shell",
+        "component": "highlight"
+      },
+      {
+        "_uid": "210802d1-3d2f-4df5-a36a-7553e5e47a0e",
+        "text": "Ratchet adjustment for a snug, comfy fit.",
+        "title": "Six-point suspension",
+        "component": "highlight"
+      },
+      {
+        "_uid": "9a42f3ea-e3b1-4da1-a682-a9acea41851c",
+        "text": "Reflects sunlight, radiant heat and your excellent decisions.",
+        "title": "Mirror chrome",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Every roughneck needs a hard hat, and every hard hat should be this shiny. The Roughneck Royale has a full-brim, impact-rated shell finished in mirror chrome, so you can check your hair before the safety meeting.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Inside, there’s a six-point ratchet suspension and a sweatband that actually absorbs sweat. Stickers are sold separately, but trust us: you’ll collect them.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "1677",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships in 1 day. Wear sunglasses when opening.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "sweet-relief-roughneck-royale-chrome-hard-hat",
+  "path": null,
+  "full_slug": "shop/protective-gear/sweet-relief-roughneck-royale-chrome-hard-hat",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169188707661,
+    "uuid": "11b1c44a-fd6a-4231-8ab4-38eb517a8787",
+    "name": "Protective Gear & Apparel",
+    "slug": "protective-gear",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169188707661,
+      "name": "Protective Gear & Apparel",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "protective-gear",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -70,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

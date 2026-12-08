@@ -1,0 +1,122 @@
+{
+  "name": "Our brands",
+  "parent_id": 240169184296258,
+  "group_id": "64421538-9dd0-4f59-bb10-87770c4f1acc",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169200106849,
+  "uuid": "ed893f58-fecc-4179-8e49-6d556381adcd",
+  "is_folder": false,
+  "content": {
+    "_uid": "12601ef7-7e6d-49b5-aec0-604ad6bb146b",
+    "body": [
+      {
+        "_uid": "eaf5d10a-4bf4-4b4d-ae56-55e3e230c71b",
+        "image": {
+          "id": 240168712453294,
+          "alt": "Cartoon seascape with a pink oil tanker, a fireboat spraying water and a drilling platform under a blue sky",
+          "name": "",
+          "focus": "",
+          "title": "Open sea hero",
+          "filename": "https://a.storyblok.com/f/296484495414277/e3dee9604b/hero-open-sea.webp",
+          "copyright": "",
+          "fieldtype": "asset",
+          "is_external_url": false
+        },
+        "intro": "Twenty manufacturers. Centuries of combined experience. At least one suit of armor.",
+        "headline": "Meet the brands",
+        "component": "teaser",
+        "button_link": {
+          "id": "d9dd5f53-9b41-4258-a8ba-9e175a23b81f",
+          "url": "",
+          "linktype": "story",
+          "fieldtype": "multilink",
+          "cached_url": "shop/",
+          "linktype_story": true
+        },
+        "button_label": "Start shopping"
+      },
+      {
+        "_uid": "8f6df5e9-9d43-4b0d-a111-11538f04361f",
+        "intro": "From Blazenhoff & Sons to Dispersa-Doodle, these are the most reputable, most ridiculous names in disaster management.",
+        "brands": [
+          "e4645369-42f4-43c8-9936-26bc38dc4265",
+          "d4908b0f-e7cd-4293-9902-9084c8c5c278",
+          "27badcdf-09cf-4750-a111-ef30a2a106e2",
+          "ddea66b6-6cb2-4798-b7c8-d181b6afb974",
+          "de2ee476-d5e9-4bc1-b745-064b080d6eb5",
+          "63b470f3-960f-4aca-a581-1b8bf54d19ff",
+          "e6c2a926-604c-4a03-807a-b3e68ba0cfa6",
+          "9b10bf8d-1db9-44aa-a352-8fca8880cd10",
+          "9ffa84c1-7211-42d0-a791-69715a7a4445",
+          "97de91cd-a4f9-48ec-9e18-d9e30ca71eeb",
+          "214e4cbe-8ffc-4742-b4f5-c46e848f909d",
+          "dd7be6a7-07db-4003-97a8-b2a70ed695ca",
+          "77a43239-96cc-4fc1-a6f6-ffca5d5fe119",
+          "42ec667e-3134-4041-84c7-d629f9548add",
+          "68d80b9e-466d-469c-b2af-eb0841f563e6",
+          "a774e71a-8733-41c3-a027-27d053a2a701",
+          "4854bef2-d8ee-4cef-8e78-6ffe574cf18d",
+          "3b34c1b0-c572-4d88-b9c6-40b3711ea057",
+          "b48a728b-9fa8-427c-bce8-3747852082fa",
+          "f5b25a83-2b0d-4886-90a6-4cc394d1a28f"
+        ],
+        "headline": "Every brand we carry",
+        "component": "brand_strip"
+      }
+    ],
+    "component": "page"
+  },
+  "published": true,
+  "slug": "brands",
+  "path": null,
+  "full_slug": "brands/",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169184296258,
+    "uuid": "a0d8fb77-a24c-4dee-9195-d5b912d3f6bd",
+    "name": "Brands",
+    "slug": "brands",
+    "disble_fe_editor": false
+  },
+  "is_startpage": true,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184296258,
+      "name": "Brands",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "brands",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -180,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

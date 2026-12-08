@@ -1,0 +1,166 @@
+{
+  "name": "Captain Lid’s Little Top Hat Containment Dome",
+  "parent_id": 240169192516947,
+  "group_id": "4f94e022-3f2d-42a4-9ec3-08d84efb452f",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169216408958,
+  "uuid": "32181dcb-c639-4067-a49f-8e310f52b4b6",
+  "is_folder": false,
+  "content": {
+    "_uid": "ffb99b8e-c634-4b5e-a39e-6a65ddd2b55f",
+    "badge": "",
+    "brand": "27badcdf-09cf-4750-a111-ef30a2a106e2",
+    "image": {
+      "id": 240168548613237,
+      "alt": "Cartoon illustration of a giant top hat with a pipe coming out of the crown, with a starburst sticker that reads “FITS MOST LEAKS”",
+      "name": "",
+      "focus": "",
+      "title": "Captain Lid’s Little Top Hat Containment Dome",
+      "filename": "https://a.storyblok.com/f/296484495414277/437680f1c1/captain-lids-little-top-hat-containment-dome.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "249000",
+    "specs": [
+      {
+        "_uid": "32fc1eb5-5e24-4b49-a704-8e83da424919",
+        "label": "Diameter",
+        "value": "4 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "f8e85ba2-d32d-4d58-a67a-fe619a870018",
+        "label": "Height",
+        "value": "5 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "73519397-8acc-46a5-a94c-97d6e5bb5a11",
+        "label": "Weight",
+        "value": "2 tons",
+        "component": "spec"
+      },
+      {
+        "_uid": "92464b80-451f-40eb-aa3b-9a70333e7bf9",
+        "label": "Style",
+        "value": "Formal",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.3",
+    "tagline": "Small, dapper and very good at catching oil.",
+    "component": "product",
+    "fine_print": "Not suitable for actual heads. We have to say this because of an incident.",
+    "highlights": [
+      {
+        "_uid": "cf7426c1-2728-41be-a870-b66289621dc7",
+        "text": "Small enough to resist ice build-up, big enough to look distinguished.",
+        "title": "Compact 4 ft design",
+        "component": "highlight"
+      },
+      {
+        "_uid": "ef5031a7-1bd8-4fb0-a415-12010a7edfa5",
+        "text": "Inject warm water or methanol to keep icy crystals from crashing the party.",
+        "title": "Hydrate ports",
+        "component": "highlight"
+      },
+      {
+        "_uid": "0196095c-5bad-42e5-a897-437ad7dcc3a2",
+        "text": "Funnels captured oil straight up to a waiting vessel.",
+        "title": "Riser connection",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Big containment domes have one annoying problem: in the freezing deep sea they fill up with icy methane crystals and float off in a sulk. The Little Top Hat is deliberately small, so there’s less room for ice to form, and it has ports for warm water and methanol to keep things flowing.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Lower it over a leak, connect the riser and watch oil travel up to a ship instead of into the sea. It’s the classiest way to catch a leak, and it looks smashing on a wellhead.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "187",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships in a monogrammed hatbox.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "captain-lids-little-top-hat-containment-dome",
+  "path": null,
+  "full_slug": "shop/well-control/captain-lids-little-top-hat-containment-dome",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169192516947,
+    "uuid": "9cf5aba3-812a-4877-843b-1c9318402fb4",
+    "name": "Capping & Well Control",
+    "slug": "well-control",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169192516947,
+      "name": "Capping & Well Control",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "well-control",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": 0,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

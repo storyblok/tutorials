@@ -1,0 +1,166 @@
+{
+  "name": "Shovelution Lil’ Digger Compact Excavator",
+  "parent_id": 240169188703564,
+  "group_id": "56b8cc85-f131-44a6-834c-cb0111b7a960",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169258102214,
+  "uuid": "bae5cb38-5853-414a-84c2-1d82d1d0b4b8",
+  "is_folder": false,
+  "content": {
+    "_uid": "7c991b27-adfd-4904-a6a8-62de1916cde2",
+    "badge": "sale",
+    "brand": "4854bef2-d8ee-4cef-8e78-6ffe574cf18d",
+    "image": {
+      "id": 240168933735689,
+      "alt": "Cartoon illustration of a small compact excavator, with a starburst sticker that reads “THE GATEWAY EXCAVATOR”",
+      "name": "",
+      "focus": "",
+      "title": "Shovelution Lil’ Digger Compact Excavator",
+      "filename": "https://a.storyblok.com/f/296484495414277/514a01a44a/shovelution-lil-digger-compact-excavator.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "74000",
+    "specs": [
+      {
+        "_uid": "28347a88-655a-40eb-abf3-7f67a5367d1f",
+        "label": "Operating weight",
+        "value": "4 tons",
+        "component": "spec"
+      },
+      {
+        "_uid": "93f1dc4a-4bdf-481c-a3c4-1408a0ce6a3e",
+        "label": "Dig depth",
+        "value": "11 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "5e8be1eb-0eb7-4dcb-a731-88f7e6d0c319",
+        "label": "Engine",
+        "value": "35 hp",
+        "component": "spec"
+      },
+      {
+        "_uid": "278558af-b266-4b59-adf8-696479d16c6f",
+        "label": "App badges",
+        "value": "48",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.6",
+    "tagline": "The gateway excavator. Start small, dig big.",
+    "component": "product",
+    "fine_print": "The app requires an account, a phone and a willingness to receive motivational notifications.",
+    "highlights": [
+      {
+        "_uid": "6b9ab720-7025-4665-a680-13763c49ffb2",
+        "text": "Fits through a 6-ft gate, a beach access path or a really wide hallway.",
+        "title": "Compact size",
+        "component": "highlight"
+      },
+      {
+        "_uid": "712f9f35-a310-4946-a09a-823188f873d1",
+        "text": "Bucket, grapple and auger in seconds.",
+        "title": "Quick-swap attachments",
+        "component": "highlight"
+      },
+      {
+        "_uid": "1a8caf26-59c4-415a-a9ea-70a750847821",
+        "text": "Digging streaks, scoop stats and a leaderboard for your crew.",
+        "title": "Scoop tracking app",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Think of the Lil’ Digger as a shovel that went to the gym. This compact excavator digs trenches, builds small berms, scoops oily sand and still fits through a garden gate.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "It’s Shovelution’s first powered product, and our founders are very proud. It comes with the Shovelution app, which counts your scoops, tracks your digging streaks and hands out badges. Nobody asked for it. Everybody uses it.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "391",
+    "stock_status": "in_stock",
+    "shipping_note": "Free delivery. Driveway digging allowed.",
+    "compare_at_price": "82000"
+  },
+  "published": true,
+  "slug": "shovelution-lil-digger-compact-excavator",
+  "path": null,
+  "full_slug": "shop/heavy-machinery/shovelution-lil-digger-compact-excavator",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169188703564,
+    "uuid": "f0832e43-db8f-4795-9cfd-ae730d433a4c",
+    "name": "Heavy Machinery",
+    "slug": "heavy-machinery",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169188703564,
+      "name": "Heavy Machinery",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "heavy-machinery",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -110,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

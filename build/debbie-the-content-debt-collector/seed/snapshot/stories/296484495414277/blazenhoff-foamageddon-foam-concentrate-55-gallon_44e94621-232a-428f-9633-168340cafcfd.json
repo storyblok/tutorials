@@ -1,0 +1,166 @@
+{
+  "name": "Blazenhoff Foamageddon Fluorine-Free Foam Concentrate, 55-Gallon Drum",
+  "parent_id": 240169187757385,
+  "group_id": "57f07bd6-7df4-452a-b7a6-747c2130a8e9",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169209703795,
+  "uuid": "44e94621-232a-428f-9633-168340cafcfd",
+  "is_folder": false,
+  "content": {
+    "_uid": "5858347e-467e-44b0-afc0-44499480dae4",
+    "badge": "sale",
+    "brand": "e4645369-42f4-43c8-9936-26bc38dc4265",
+    "image": {
+      "id": 240168540376172,
+      "alt": "Cartoon illustration of a 55-gallon drum with a bubbles label, with a starburst sticker that reads “NOW 40% MORE BUBBLES”",
+      "name": "",
+      "focus": "",
+      "title": "Blazenhoff Foamageddon Fluorine-Free Foam Concentrate, 55-Gallon Drum",
+      "filename": "https://a.storyblok.com/f/296484495414277/9805bccc37/blazenhoff-foamageddon-foam-concentrate-55-gallon.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "1299",
+    "specs": [
+      {
+        "_uid": "6f4afe43-ea36-4c24-a569-008531a37a39",
+        "label": "Volume",
+        "value": "55 gal (208 L)",
+        "component": "spec"
+      },
+      {
+        "_uid": "ee0b737e-6f25-486b-a7b4-8d232ee37ccb",
+        "label": "Mix ratio",
+        "value": "3%",
+        "component": "spec"
+      },
+      {
+        "_uid": "11ffe9ee-0105-4fe6-a0ff-b4879a918e0c",
+        "label": "Expansion",
+        "value": "Medium to “oh no, the parking lot”",
+        "component": "spec"
+      },
+      {
+        "_uid": "5c0fea91-a8b0-431b-a257-5a124bae55a3",
+        "label": "Shelf life",
+        "value": "20 years",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.7",
+    "tagline": "The world’s angriest bubble bath.",
+    "component": "product",
+    "fine_print": "Do not use as shampoo, bubble bath or latte topping. We have received questions.",
+    "highlights": [
+      {
+        "_uid": "bbdd7678-f373-4781-ac01-153546d7a4f1",
+        "text": "No PFAS, no guilt, maximum bubble.",
+        "title": "Fluorine-free",
+        "component": "highlight"
+      },
+      {
+        "_uid": "a016ddb1-9a5b-4abf-a1c8-fbf718c0539b",
+        "text": "Keeps hydrocarbon fires from sneaking back to life after you turn around.",
+        "title": "Burnback resistant",
+        "component": "highlight"
+      },
+      {
+        "_uid": "0c67cb0f-c29d-4159-a030-78314780cfe9",
+        "text": "Smells faintly of bubblegum. We don’t know why. Our chemists don’t know why either.",
+        "title": "Pleasant fragrance",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Foamageddon mixes with water to create a thick blanket of foam that smothers burning oil and keeps it from relighting. Think of it as tucking the fire into bed and refusing to let it get up again.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Our fluorine-free formula keeps “forever chemicals” out of the picture, so the only thing that lasts forever is the memories. One drum makes enough foam to fill a high school gym. We know because we tried.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "2034",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships in 2–3 days. Drum may arrive slightly foamy.",
+    "compare_at_price": "1499"
+  },
+  "published": true,
+  "slug": "blazenhoff-foamageddon-foam-concentrate-55-gallon",
+  "path": null,
+  "full_slug": "shop/fire-suppression/blazenhoff-foamageddon-foam-concentrate-55-gallon",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169187757385,
+    "uuid": "5a23f7dc-efc8-4422-a2c3-43632027b804",
+    "name": "Fire Suppression",
+    "slug": "fire-suppression",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169187757385,
+      "name": "Fire Suppression",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "fire-suppression",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -10,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

@@ -1,0 +1,103 @@
+{
+  "name": "Dragonbreath Thermal Optics",
+  "parent_id": 240169184296258,
+  "group_id": "4ef0bf2c-90ea-41e7-9fe8-f40bb85d2c64",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169197411677,
+  "uuid": "b48a728b-9fa8-427c-bce8-3747852082fa",
+  "is_folder": false,
+  "content": {
+    "_uid": "e2c3b0ba-8c7c-4b88-ad69-14898117d54c",
+    "logo": {
+      "id": 240168790412504,
+      "alt": "Dragonbreath Thermal Optics logo: a round emblem with a thermal imaging camera showing a heat map on its screen, next to the brand name and the slogan “See heat. Fear nothing.”",
+      "name": "",
+      "focus": "",
+      "title": "Dragonbreath Thermal Optics logo",
+      "filename": "https://a.storyblok.com/f/296484495414277/fa431385ab/logo-dragonbreath.png",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "slogan": "See heat. Fear nothing.",
+    "founded": "2003",
+    "component": "brand",
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Dragonbreath builds thermal cameras, drones, sonar and satellite gadgets that let you see what a fire, a plume or an oil slick is up to, without walking up and asking it.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Our engineers are part scientist, part dragon enthusiast. The logo is a dragon. The office is shaped like a dragon. Please stop asking whether a real dragon is involved. It is not. Probably.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "headquarters": "Boulder, Colorado"
+  },
+  "published": true,
+  "slug": "dragonbreath",
+  "path": null,
+  "full_slug": "brands/dragonbreath",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169184296258,
+    "uuid": "a0d8fb77-a24c-4dee-9195-d5b912d3f6bd",
+    "name": "Brands",
+    "slug": "brands",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184296258,
+      "name": "Brands",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "brands",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -30,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

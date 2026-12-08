@@ -1,0 +1,168 @@
+{
+  "name": "product",
+  "display_name": "Product",
+  "description": null,
+  "created_at": "2026-11-10T14:48:08.601Z",
+  "updated_at": "2026-11-11T09:08:16.245Z",
+  "id": 240158673315924,
+  "schema": {
+    "brand": {
+      "type": "option",
+      "pos": 0,
+      "required": true,
+      "source": "internal_stories",
+      "filter_content_type": [
+        "brand"
+      ],
+      "folder_slug": "brands/",
+      "use_uuid": true,
+      "id": "yAEcCE1xRESyoRas7mvVDQ"
+    },
+    "tagline": {
+      "type": "text",
+      "pos": 1,
+      "id": "dh205Yv0QS6bLw6aq0GN_w"
+    },
+    "image": {
+      "type": "asset",
+      "pos": 2,
+      "required": true,
+      "filetypes": [
+        "images"
+      ],
+      "id": "E3pStpZgQlOSWpx7mfL1Bw"
+    },
+    "price": {
+      "type": "number",
+      "pos": 3,
+      "required": true,
+      "decimals": 2,
+      "min_value": 0,
+      "description": "Price in USD",
+      "id": "FLCeuHsITQ2FVs1MGXPM7Q"
+    },
+    "compare_at_price": {
+      "type": "number",
+      "pos": 4,
+      "decimals": 2,
+      "min_value": 0,
+      "description": "Original price, shown struck through next to the price. Leave empty when the product isn't discounted.",
+      "id": "Ybjukkj4TGivjTdNjL8isA"
+    },
+    "badge": {
+      "type": "option",
+      "pos": 5,
+      "options": [
+        {
+          "name": "New",
+          "value": "new"
+        },
+        {
+          "name": "Bestseller",
+          "value": "bestseller"
+        },
+        {
+          "name": "Sale",
+          "value": "sale"
+        },
+        {
+          "name": "Limited",
+          "value": "limited"
+        },
+        {
+          "name": "Staff pick",
+          "value": "staff_pick"
+        }
+      ],
+      "id": "09-JlzTrS4e6Dn7ieK9mQQ"
+    },
+    "description": {
+      "type": "richtext",
+      "pos": 6,
+      "id": "0md0z4iQTwGnC5Y6Yu9Rsw"
+    },
+    "highlights": {
+      "type": "bloks",
+      "pos": 7,
+      "restrict_components": true,
+      "component_whitelist": [
+        "highlight"
+      ],
+      "id": "nfhsoPAIRpWbV0B-mgI2qA"
+    },
+    "specs": {
+      "type": "bloks",
+      "pos": 8,
+      "restrict_components": true,
+      "component_whitelist": [
+        "spec"
+      ],
+      "id": "V0us_YZRRxWMCPkpC97zkA"
+    },
+    "stock_status": {
+      "type": "option",
+      "pos": 9,
+      "default_value": "in_stock",
+      "options": [
+        {
+          "name": "In stock",
+          "value": "in_stock"
+        },
+        {
+          "name": "Low stock",
+          "value": "low_stock"
+        },
+        {
+          "name": "Backorder",
+          "value": "backorder"
+        },
+        {
+          "name": "Made to order",
+          "value": "made_to_order"
+        }
+      ],
+      "id": "H9UvcqGHSt2zXDAs2ME0gQ"
+    },
+    "shipping_note": {
+      "type": "text",
+      "pos": 10,
+      "required": false,
+      "id": "K0lMzoC9R523f4wKPNNx7A"
+    },
+    "fine_print": {
+      "type": "textarea",
+      "pos": 11,
+      "id": "I7HcttToT1u8mv-7X7Jcpw"
+    },
+    "rating": {
+      "type": "number",
+      "pos": 12,
+      "decimals": 1,
+      "min_value": 0,
+      "max_value": 5,
+      "description": "Average customer rating, 0 to 5",
+      "id": "vgBPOIvfTXGvqRJw_VTH9A"
+    },
+    "review_count": {
+      "type": "number",
+      "pos": 13,
+      "min_value": 0,
+      "id": "IQJnogAwSM6yL4IJStA1AA"
+    }
+  },
+  "image": null,
+  "preview_field": null,
+  "is_root": true,
+  "preview_tmpl": null,
+  "is_nestable": false,
+  "all_presets": [],
+  "preset_id": null,
+  "real_name": "Product",
+  "component_group_uuid": null,
+  "color": null,
+  "icon": null,
+  "internal_tags_list": [],
+  "internal_tag_ids": [],
+  "content_type_asset_preview": null,
+  "metadata": {}
+}

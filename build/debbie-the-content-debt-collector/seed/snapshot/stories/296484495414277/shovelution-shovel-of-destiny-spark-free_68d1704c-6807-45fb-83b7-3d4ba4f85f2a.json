@@ -1,0 +1,166 @@
+{
+  "name": "Shovelution Shovel of Destiny (Long-Handle, Spark-Free)",
+  "parent_id": 240169187757384,
+  "group_id": "b01a261f-bd47-4412-bea2-7bfa72b774eb",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169261620684,
+  "uuid": "68d1704c-6807-45fb-83b7-3d4ba4f85f2a",
+  "is_folder": false,
+  "content": {
+    "_uid": "be6ad09c-2162-43d8-ab53-a21e8a11f403",
+    "badge": "bestseller",
+    "brand": "4854bef2-d8ee-4cef-8e78-6ffe574cf18d",
+    "image": {
+      "id": 240168929824008,
+      "alt": "Cartoon illustration of a long-handled shovel with a bronze blade, with a starburst sticker that reads “YOUR DESTINY AWAITS”",
+      "name": "",
+      "focus": "",
+      "title": "Shovelution Shovel of Destiny (Long-Handle, Spark-Free)",
+      "filename": "https://a.storyblok.com/f/296484495414277/b7175d0f8c/shovelution-shovel-of-destiny-spark-free.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "89",
+    "specs": [
+      {
+        "_uid": "d9000f3e-e2a6-4c9f-a8e0-de0824a58f81",
+        "label": "Blade",
+        "value": "Aluminum-bronze, non-sparking",
+        "component": "spec"
+      },
+      {
+        "_uid": "2fc188c8-803d-4b41-a4e0-d2a420ff2a72",
+        "label": "Handle",
+        "value": "60\" fiberglass",
+        "component": "spec"
+      },
+      {
+        "_uid": "ada07f20-940b-4734-abc3-aec67ee218c6",
+        "label": "Weight",
+        "value": "5.2 lb",
+        "component": "spec"
+      },
+      {
+        "_uid": "a805477c-6e76-4e74-a94e-58fc9436aa21",
+        "label": "Scoops tracked",
+        "value": "All of them",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.9",
+    "tagline": "The shovel, reinvented for the 47th time. It’s still a shovel. It’s perfect.",
+    "component": "product",
+    "fine_print": "Destiny not guaranteed. Shovel is.",
+    "highlights": [
+      {
+        "_uid": "07ef92eb-ed88-48cb-a73a-3c4140b68b1a",
+        "text": "Aluminum-bronze alloy that won’t strike sparks near flammable vapors.",
+        "title": "Spark-free blade",
+        "component": "highlight"
+      },
+      {
+        "_uid": "4ad02c81-2fab-4533-ad12-7f082d283491",
+        "text": "Curved fiberglass for less back strain and more swagger.",
+        "title": "Ergonomic handle",
+        "component": "highlight"
+      },
+      {
+        "_uid": "150c1f06-7d8b-48bd-abbf-74ffe6e902db",
+        "text": "Tracks scoops, streaks and personal bests.",
+        "title": "Scoop counter app",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Around a gas leak, a spark from a steel shovel hitting a rock can ruin everyone’s day. The Shovel of Destiny has a non-sparking aluminum-bronze blade, so you can dig, scoop and pry without starting anything you’ll regret.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The 60-inch fiberglass handle is light, strong and ergonomically curved after 4,000 hours of user testing on beaches. It comes with a free app that counts your scoops. You don’t need it. You’ll use it anyway.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "4877",
+    "stock_status": "in_stock",
+    "shipping_note": "Free 2-day shipping. Destiny arrives Thursday.",
+    "compare_at_price": "109"
+  },
+  "published": true,
+  "slug": "shovelution-shovel-of-destiny-spark-free",
+  "path": null,
+  "full_slug": "shop/hand-tools/shovelution-shovel-of-destiny-spark-free",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169187757384,
+    "uuid": "a078f78b-bd3b-4113-9b70-51ab59ee16d5",
+    "name": "Hand Tools & Pipes",
+    "slug": "hand-tools",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169187757384,
+      "name": "Hand Tools & Pipes",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "hand-tools",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -110,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

@@ -1,0 +1,166 @@
+{
+  "name": "Captain Lid’s Party Sombrero 98-Ton Cofferdam",
+  "parent_id": 240169192516947,
+  "group_id": "2585a9df-7e05-4e3a-972a-886889eac946",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169217219969,
+  "uuid": "cb96adc4-c890-4501-8bbb-f5d426a42268",
+  "is_folder": false,
+  "content": {
+    "_uid": "d0f5268d-ef00-41c9-a299-8d0d0ea06f12",
+    "badge": "sale",
+    "brand": "27badcdf-09cf-4750-a111-ef30a2a106e2",
+    "image": {
+      "id": 240168548555890,
+      "alt": "Cartoon illustration of a giant sombrero-shaped containment dome with pom-pom trim, with a starburst sticker that reads “NOW LESS SLUSHY!”",
+      "name": "",
+      "focus": "",
+      "title": "Captain Lid’s Party Sombrero 98-Ton Cofferdam",
+      "filename": "https://a.storyblok.com/f/296484495414277/97db70a733/captain-lids-party-sombrero-98-ton-cofferdam.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "1750000",
+    "specs": [
+      {
+        "_uid": "b1512178-4597-4667-aa0c-5cb21ffc556a",
+        "label": "Height",
+        "value": "40 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "306bb2bb-cf03-4c9f-ae67-b2e55b6fe524",
+        "label": "Weight",
+        "value": "98 tons",
+        "component": "spec"
+      },
+      {
+        "_uid": "43de550b-8373-46c6-a028-9b65ffe59651",
+        "label": "Max depth",
+        "value": "5,000 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "d0aa59a0-04be-443b-a291-2f7e076476cc",
+        "label": "Fringe",
+        "value": "Optional",
+        "component": "spec"
+      }
+    ],
+    "rating": "3.9",
+    "tagline": "Huge, festive and now 30% less likely to freeze like a margarita.",
+    "component": "product",
+    "fine_print": "Performance may vary below 5,000 ft. Margarita-like freezing is not covered by the warranty.",
+    "highlights": [
+      {
+        "_uid": "b14f7f9e-f4c8-4530-a13f-335202b2d3fc",
+        "text": "Covers leaks big enough to need their own zip code.",
+        "title": "Four stories tall",
+        "component": "highlight"
+      },
+      {
+        "_uid": "2ee7002f-b4f3-45b1-a81c-667d4899eacc",
+        "text": "Keeps methane slush from turning your dome into a frozen cocktail.",
+        "title": "Heated walls",
+        "component": "highlight"
+      },
+      {
+        "_uid": "2a04fc18-a69a-4e00-a4ad-d57757f48483",
+        "text": "Optional pom-pom fringe. Purely decorative. Absolutely essential.",
+        "title": "Festive trim",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Party Sombrero is a four-story steel containment dome that sits over a leaking wellhead and funnels the oil up to the surface. It’s the big-hat approach to spill containment, and giant domes have been showing up at blowouts since the 1970s.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Big domes have a habit of filling up with icy methane slush in deep water, so the new Party Sombrero comes with heated walls and a built-in methanol sprinkler. Ice, ice, no thanks.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "76",
+    "stock_status": "low_stock",
+    "shipping_note": "Free shipping by crane barge. Maracas sold separately.",
+    "compare_at_price": "2400000"
+  },
+  "published": true,
+  "slug": "captain-lids-party-sombrero-98-ton-cofferdam",
+  "path": null,
+  "full_slug": "shop/well-control/captain-lids-party-sombrero-98-ton-cofferdam",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169192516947,
+    "uuid": "9cf5aba3-812a-4877-843b-1c9318402fb4",
+    "name": "Capping & Well Control",
+    "slug": "well-control",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169192516947,
+      "name": "Capping & Well Control",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "well-control",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -10,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

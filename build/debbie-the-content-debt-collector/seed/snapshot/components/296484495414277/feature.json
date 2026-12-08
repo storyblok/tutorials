@@ -1,0 +1,35 @@
+{
+  "name": "feature",
+  "display_name": "Feature",
+  "description": null,
+  "created_at": "2026-11-10T14:22:12.495Z",
+  "updated_at": "2026-11-10T14:48:21.671Z",
+  "id": 240152299505612,
+  "schema": {
+    "name": {
+      "type": "text",
+      "id": "ohejoqSNTdCjmUXAq3QisQ",
+      "pos": 0
+    },
+    "text": {
+      "type": "textarea",
+      "pos": 1,
+      "id": "qzEZQaKgRBCg5S19sv1XQQ"
+    }
+  },
+  "image": null,
+  "preview_field": null,
+  "is_root": false,
+  "preview_tmpl": null,
+  "is_nestable": true,
+  "all_presets": [],
+  "preset_id": null,
+  "real_name": "Feature",
+  "component_group_uuid": null,
+  "color": null,
+  "icon": null,
+  "internal_tags_list": [],
+  "internal_tag_ids": [],
+  "content_type_asset_preview": null,
+  "metadata": {}
+}

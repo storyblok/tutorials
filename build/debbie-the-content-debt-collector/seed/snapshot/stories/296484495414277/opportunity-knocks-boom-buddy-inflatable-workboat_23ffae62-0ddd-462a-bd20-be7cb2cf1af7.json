@@ -1,0 +1,166 @@
+{
+  "name": "Opportunity Knocks Boom Buddy Inflatable Workboat",
+  "parent_id": 240169191791953,
+  "group_id": "a7999c64-49de-4d63-b20f-2af6f60df004",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169249975739,
+  "uuid": "23ffae62-0ddd-462a-bd20-be7cb2cf1af7",
+  "is_folder": false,
+  "content": {
+    "_uid": "1a09f2e8-4410-4769-ac4b-0a04fa1ca5b4",
+    "badge": "sale",
+    "brand": "3b34c1b0-c572-4d88-b9c6-40b3711ea057",
+    "image": {
+      "id": 240168872410359,
+      "alt": "Cartoon illustration of a rigid inflatable workboat with an outboard engine, with a starburst sticker that reads “A BOOM’S BEST BUDDY”",
+      "name": "",
+      "focus": "",
+      "title": "Opportunity Knocks Boom Buddy Inflatable Workboat",
+      "filename": "https://a.storyblok.com/f/296484495414277/342fa7a408/opportunity-knocks-boom-buddy-inflatable-workboat.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "64000",
+    "specs": [
+      {
+        "_uid": "eec30138-cf69-444f-af98-78c77fe352b5",
+        "label": "Length",
+        "value": "26 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "6630d497-bf91-4933-a103-3609a5c29d36",
+        "label": "Engines",
+        "value": "2 × 200 hp",
+        "component": "spec"
+      },
+      {
+        "_uid": "685fae23-eae0-4a52-a790-56dd32d7155e",
+        "label": "Capacity",
+        "value": "6 people",
+        "component": "spec"
+      },
+      {
+        "_uid": "c4e437d9-db0c-4235-a641-48b3e814705c",
+        "label": "Bounciness",
+        "value": "High",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.7",
+    "tagline": "Small, zippy and always ready to drag a boom somewhere.",
+    "component": "product",
+    "fine_print": "Not a bouncy castle. Do not inflate further.",
+    "highlights": [
+      {
+        "_uid": "b42f4684-2b50-402a-a724-84ab0a99bf96",
+        "text": "Rolls boom off the bow smoothly, with no tangles.",
+        "title": "Boom deployment roller",
+        "component": "highlight"
+      },
+      {
+        "_uid": "a484f137-f187-4d48-af0b-e1b3193ce7f9",
+        "text": "Two 200 hp engines. Zoom.",
+        "title": "Twin outboards",
+        "component": "highlight"
+      },
+      {
+        "_uid": "b9b94d9e-1836-4d86-aecc-56a961475669",
+        "text": "Stays afloat no matter what.",
+        "title": "Foam-filled collar",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Every spill response needs small, fast boats to deploy booms, ferry crews and check on skimmers. The Boom Buddy is a 26-foot rigid inflatable boat with a tow post, a boom-deployment roller and room for six people in waterproof onesies.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "It’s light enough to launch from a beach, fast enough to outrun a squall and bouncy enough that your crew will arrive slightly giggly.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "288",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships on its own trailer.",
+    "compare_at_price": "72000"
+  },
+  "published": true,
+  "slug": "opportunity-knocks-boom-buddy-inflatable-workboat",
+  "path": null,
+  "full_slug": "shop/vessels/opportunity-knocks-boom-buddy-inflatable-workboat",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169191791953,
+    "uuid": "107d6b84-3ad8-46a4-a103-9ff2effb4a49",
+    "name": "Ships & Tankers",
+    "slug": "vessels",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169191791953,
+      "name": "Ships & Tankers",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "vessels",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -30,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

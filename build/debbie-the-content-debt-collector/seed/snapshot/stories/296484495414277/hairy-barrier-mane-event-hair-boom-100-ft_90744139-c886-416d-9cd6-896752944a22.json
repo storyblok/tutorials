@@ -1,0 +1,166 @@
+{
+  "name": "Hairy Barrier Mane Event Human Hair Boom, 100 ft",
+  "parent_id": 240169189989711,
+  "group_id": "3cad1fde-05c2-4a73-a889-96bf828c5756",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169225411986,
+  "uuid": "90744139-c886-416d-9cd6-896752944a22",
+  "is_folder": false,
+  "content": {
+    "_uid": "b16b4448-265b-4e77-aed7-cc6c1f4f6d4f",
+    "badge": "staff_pick",
+    "brand": "9ffa84c1-7211-42d0-a791-69715a7a4445",
+    "image": {
+      "id": 240168683756713,
+      "alt": "Cartoon illustration of a fuzzy brown hair-filled boom curved around an oil slick, with a starburst sticker that reads “100% SALON SOURCED”",
+      "name": "",
+      "focus": "",
+      "title": "Hairy Barrier Mane Event Human Hair Boom, 100 ft",
+      "filename": "https://a.storyblok.com/f/296484495414277/3278859151/hairy-barrier-mane-event-hair-boom-100-ft.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "499",
+    "specs": [
+      {
+        "_uid": "cf0b709c-33b0-42b6-ac08-75a7255c074c",
+        "label": "Length",
+        "value": "100 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "469aee6c-6a9b-4604-acae-d740b3ef1365",
+        "label": "Hair content",
+        "value": "~500 haircuts",
+        "component": "spec"
+      },
+      {
+        "_uid": "9d3e539c-d494-45ce-aa93-9677eafad76b",
+        "label": "Casing",
+        "value": "Recycled nylon stockings",
+        "component": "spec"
+      },
+      {
+        "_uid": "82f0ecda-65f3-4bea-ac4c-c088e3925fb5",
+        "label": "Bobby pins",
+        "value": "Occasional",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.2",
+    "tagline": "Every boom has a story. And occasionally a bobby pin.",
+    "component": "product",
+    "fine_print": "Not for open-ocean use. Not for wigs. Not for any use involving the phrase “emergency mullet.”",
+    "highlights": [
+      {
+        "_uid": "5db03133-0628-4e6a-a697-e0be7a05373c",
+        "text": "Hair grabs oil the way a toddler grabs candy.",
+        "title": "Naturally oil-loving",
+        "component": "highlight"
+      },
+      {
+        "_uid": "b74158da-8034-4d09-a544-1ee417082de7",
+        "text": "Packed by volunteers from donated salon clippings and pet fur.",
+        "title": "Community made",
+        "component": "highlight"
+      },
+      {
+        "_uid": "384a6865-5d52-4d93-a03c-261e73c4f6f7",
+        "text": "Best in calm water and on beaches. Sinks if it gets too emotional.",
+        "title": "Shoreline specialist",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Hair loves oil. That’s why your hair gets greasy, and it’s why salon clippings stuffed into nylon stockings make a surprisingly good oil sponge. During the 2010 Gulf spill, people donated hair and fur by the ton to make booms just like this one.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Each Mane Event boom holds clippings from around 500 haircuts, sorted by nobody and loved by everyone. Heads up: hair booms can get waterlogged and sink, so they’re best for beaches, marshes and calm, shallow water.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "688",
+    "stock_status": "low_stock",
+    "shipping_note": "Ships in a breathable bag. May need a brush.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "hairy-barrier-mane-event-hair-boom-100-ft",
+  "path": null,
+  "full_slug": "shop/spill-response/hairy-barrier-mane-event-hair-boom-100-ft",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169189989711,
+    "uuid": "55e2b436-327c-4156-ae0e-2c97fcaf00f6",
+    "name": "Spill Response & Cleanup",
+    "slug": "spill-response",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169189989711,
+      "name": "Spill Response & Cleanup",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "spill-response",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -10,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

@@ -1,0 +1,166 @@
+{
+  "name": "Tankerella “Big Gulp” Supertanker Skimmer",
+  "parent_id": 240169191791953,
+  "group_id": "8b252f03-2de5-40ad-9d5c-af4363f4fe21",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169278664169,
+  "uuid": "3a59015e-73a3-4144-b974-5cc3f156e40c",
+  "is_folder": false,
+  "content": {
+    "_uid": "091975f5-70ee-4c03-a048-e6ab5e344abc",
+    "badge": "staff_pick",
+    "brand": "dd7be6a7-07db-4003-97a8-b2a70ed695ca",
+    "image": {
+      "id": 240169032252711,
+      "alt": "Cartoon illustration of a supertanker with intake slots cut into its bow, gulping water, with a starburst sticker that reads “GULPS 500,000 BBL A DAY*”",
+      "name": "",
+      "focus": "",
+      "title": "Tankerella “Big Gulp” Supertanker Skimmer",
+      "filename": "https://a.storyblok.com/f/296484495414277/1c06d44b2c/tankerella-big-gulp-supertanker-skimmer.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "310000000",
+    "specs": [
+      {
+        "_uid": "45547a66-6fb3-41e3-a3e6-06034b2ad06a",
+        "label": "Length",
+        "value": "1,100 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "e7cbea5d-57db-458f-ab7a-8a747b54d708",
+        "label": "Intake capacity",
+        "value": "500,000 bbl/day (theoretical)",
+        "component": "spec"
+      },
+      {
+        "_uid": "bb059991-fa96-4027-a7b7-2f459f1e5edd",
+        "label": "Crew",
+        "value": "30",
+        "component": "spec"
+      },
+      {
+        "_uid": "ba7ccf92-c39d-4f4d-a5c7-3d98c1d58488",
+        "label": "Pastel finishes",
+        "value": "7",
+        "component": "spec"
+      }
+    ],
+    "rating": "3.9",
+    "tagline": "The biggest skimmer ever built. Basically a whale with a shipping license.",
+    "component": "product",
+    "fine_print": "*Real-world performance depends heavily on how thin and scattered the slick is. Mostly, it’s thin and scattered.",
+    "highlights": [
+      {
+        "_uid": "9dd4544b-4cde-4653-a1af-a4f1497cb003",
+        "text": "Twelve vents on each side of the bow slurp up surface oil.",
+        "title": "Hull intake slots",
+        "component": "highlight"
+      },
+      {
+        "_uid": "7209bf0b-e72d-4e98-a249-6d35dd552552",
+        "text": "Massive onboard tanks let the oil float up and separate from the water.",
+        "title": "Settling tanks",
+        "component": "highlight"
+      },
+      {
+        "_uid": "2ff560ac-f216-4ddb-a717-bc935e70c367",
+        "text": "A theoretical capacity of half a million barrels a day.*",
+        "title": "Whale-sized appetite",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "In 2010, a supertanker was converted into a gigantic oil skimmer, with slots cut into its hull to gulp oily water by the shipload. It was the biggest skimmer the world had ever seen, and the Big Gulp is our loving tribute.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Intake slots along the bow drink in oily water, then giant settling tanks separate the oil from the water. It’s big, it’s bold and it works best on thick, fresh slicks, so get there fast.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "22",
+    "stock_status": "made_to_order",
+    "shipping_note": "Sails to you. Brings its own gulls.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "tankerella-big-gulp-supertanker-skimmer",
+  "path": null,
+  "full_slug": "shop/vessels/tankerella-big-gulp-supertanker-skimmer",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169191791953,
+    "uuid": "107d6b84-3ad8-46a4-a103-9ff2effb4a49",
+    "name": "Ships & Tankers",
+    "slug": "vessels",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169191791953,
+      "name": "Ships & Tankers",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "vessels",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -150,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

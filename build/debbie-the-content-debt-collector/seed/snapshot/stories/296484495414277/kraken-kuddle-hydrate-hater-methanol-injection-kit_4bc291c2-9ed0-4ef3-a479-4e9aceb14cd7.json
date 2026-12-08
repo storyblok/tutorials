@@ -1,0 +1,166 @@
+{
+  "name": "Kraken Kuddle Hydrate Hater Methanol Injection Kit",
+  "parent_id": 240169191816530,
+  "group_id": "6474b130-558e-456c-8bf7-167f21fffb83",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169241775533,
+  "uuid": "4bc291c2-9ed0-4ef3-a479-4e9aceb14cd7",
+  "is_folder": false,
+  "content": {
+    "_uid": "688449fd-2448-47b6-a581-a2d94ff86cae",
+    "badge": "",
+    "brand": "e6c2a926-604c-4a03-807a-b3e68ba0cfa6",
+    "image": {
+      "id": 240168728931512,
+      "alt": "Cartoon illustration of a blue drum with a snowflake label, with a starburst sticker that reads “NO ICE, NO DICE”",
+      "name": "",
+      "focus": "",
+      "title": "Kraken Kuddle Hydrate Hater Methanol Injection Kit",
+      "filename": "https://a.storyblok.com/f/296484495414277/db463c6dea/kraken-kuddle-hydrate-hater-methanol-injection-kit.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "14000",
+    "specs": [
+      {
+        "_uid": "dc5bb836-03e9-4135-a8e0-be481b6f8b18",
+        "label": "Tank capacity",
+        "value": "50 gal",
+        "component": "spec"
+      },
+      {
+        "_uid": "da3cfc1e-afed-4486-a0a6-a25746d72289",
+        "label": "Injection rate",
+        "value": "Up to 5 gal/min",
+        "component": "spec"
+      },
+      {
+        "_uid": "2c1ecfb2-d19d-4cc8-abd1-79cf5cd32a29",
+        "label": "Depth rating",
+        "value": "10,000 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "d413f259-fced-4b78-a938-b4a0ab8240ef",
+        "label": "Brain freezes prevented",
+        "value": "All of them",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.5",
+    "tagline": "Keeps “methane ice” from crashing your deep-sea party.",
+    "component": "product",
+    "fine_print": "Methanol is flammable and toxic. Handle it like you mean it.",
+    "highlights": [
+      {
+        "_uid": "037872d0-f0c2-4a4f-a8a5-408b1b3c71b1",
+        "text": "Clips onto most work-class ROVs in minutes.",
+        "title": "ROV-mountable",
+        "component": "highlight"
+      },
+      {
+        "_uid": "9786d823-a09c-464b-a039-ee2a1475908e",
+        "text": "Delivers methanol straight to valves, domes and connectors.",
+        "title": "Precision nozzle",
+        "component": "highlight"
+      },
+      {
+        "_uid": "4f6b7a83-fc4b-4328-a9f9-c5adfaec2129",
+        "text": "If slush happens, we’ll send the slush a strongly worded email.",
+        "title": "Anti-slush guarantee",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "In the cold, high-pressure deep sea, gas and water love to team up and form hydrates: slushy, icy crystals that clog domes, pipes and valves. In 2010, they famously ruined a giant containment dome by turning it into a very expensive snow cone.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Hydrate Hater injects methanol right where you need it, keeping crystals from forming. Clip it onto any ROV, aim the nozzle and say goodbye to deep-sea brain freeze.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "64",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships with hazmat paperwork. So much paperwork.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "kraken-kuddle-hydrate-hater-methanol-injection-kit",
+  "path": null,
+  "full_slug": "shop/subsea/kraken-kuddle-hydrate-hater-methanol-injection-kit",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169191816530,
+    "uuid": "f5d1427e-f3c4-43a0-be65-69f50eab8d58",
+    "name": "Subsea & Submersibles",
+    "slug": "subsea",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169191816530,
+      "name": "Subsea & Submersibles",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "subsea",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -80,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

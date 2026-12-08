@@ -1,0 +1,166 @@
+{
+  "name": "Captain Lid’s Straw of Destiny Riser Insertion Tube",
+  "parent_id": 240169191816530,
+  "group_id": "7d15f3f5-b569-4ccb-9b53-8e7e0f38a055",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169217125760,
+  "uuid": "741ad9a5-3069-44ad-a3a9-028b7616d4d4",
+  "is_folder": false,
+  "content": {
+    "_uid": "a7c5c19a-9a09-4e8a-a8f4-c9219dedb196",
+    "badge": "",
+    "brand": "27badcdf-09cf-4750-a111-ef30a2a106e2",
+    "image": {
+      "id": 240168548605044,
+      "alt": "Cartoon illustration of a pipe with rubber flaps on one end and a pink cocktail umbrella, with a starburst sticker that reads “WORLD’S PRICIEST STRAW”",
+      "name": "",
+      "focus": "",
+      "title": "Captain Lid’s Straw of Destiny Riser Insertion Tube",
+      "filename": "https://a.storyblok.com/f/296484495414277/e1aef94e76/captain-lids-straw-of-destiny-riser-insertion-tube.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "780000",
+    "specs": [
+      {
+        "_uid": "f21f7ccb-d3a5-4af6-a688-692647d42def",
+        "label": "Diameter",
+        "value": "4\" tube, 6\" seal",
+        "component": "spec"
+      },
+      {
+        "_uid": "f914175c-957a-4886-a129-0b4ad5721099",
+        "label": "Insert length",
+        "value": "5 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "643db441-82b0-4c86-ab71-c1fa2eeccf43",
+        "label": "Capture rate",
+        "value": "Up to 2,000 bbl/day",
+        "component": "spec"
+      },
+      {
+        "_uid": "f918b9cb-a507-429f-adb9-f594231dacfe",
+        "label": "Umbrellas",
+        "value": "1",
+        "component": "spec"
+      }
+    ],
+    "rating": "4",
+    "tagline": "The world’s most expensive drinking straw.",
+    "component": "product",
+    "fine_print": "Not for beverages. Not even very large beverages.",
+    "highlights": [
+      {
+        "_uid": "2364e574-fa30-40be-a249-582c4710c985",
+        "text": "Rubber fins grip the inside of the riser to keep seawater out and oil in.",
+        "title": "Flapper seal",
+        "component": "highlight"
+      },
+      {
+        "_uid": "17a82d14-179a-4e56-a436-7c628a4227d7",
+        "text": "Warm water circulates to prevent icy crystals.",
+        "title": "Hydrate jacket",
+        "component": "highlight"
+      },
+      {
+        "_uid": "9fea8dc2-3445-40ea-ab9e-71d8af93e2f2",
+        "text": "Decorative paper umbrella included. Will not survive the dive.",
+        "title": "Drink umbrella",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "A riser insertion tube is a pipe you push into the end of a broken, leaking riser to suck up oil before it escapes. During the 2010 Gulf blowout, a tube like this captured around 2,000 barrels a day and earned the nickname “the straw.”",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Straw of Destiny has a rubber flapper seal that fits snugly inside the broken pipe and a hot-water jacket to keep hydrates out. Stick a little umbrella on top and you’ve got a deep-sea cocktail.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "49",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships with a matching coaster.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "captain-lids-straw-of-destiny-riser-insertion-tube",
+  "path": null,
+  "full_slug": "shop/subsea/captain-lids-straw-of-destiny-riser-insertion-tube",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169191816530,
+    "uuid": "f5d1427e-f3c4-43a0-be65-69f50eab8d58",
+    "name": "Subsea & Submersibles",
+    "slug": "subsea",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169191816530,
+      "name": "Subsea & Submersibles",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "subsea",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": 0,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

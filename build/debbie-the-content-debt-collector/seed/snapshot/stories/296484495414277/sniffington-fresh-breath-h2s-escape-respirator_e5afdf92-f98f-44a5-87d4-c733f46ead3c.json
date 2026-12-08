@@ -1,0 +1,166 @@
+{
+  "name": "Sniffington Fresh Breath H₂S Escape Respirator",
+  "parent_id": 240169188707661,
+  "group_id": "1ae5b6ac-1725-40c0-8978-4b3917ec6153",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169266359765,
+  "uuid": "e5afdf92-f98f-44a5-87d4-c733f46ead3c",
+  "is_folder": false,
+  "content": {
+    "_uid": "c7a75999-2910-43be-a0ec-462b221feb3e",
+    "badge": "staff_pick",
+    "brand": "68d80b9e-466d-469c-b2af-eb0841f563e6",
+    "image": {
+      "id": 240168970784021,
+      "alt": "Cartoon illustration of a full-face respirator mask with two filter cartridges, with a starburst sticker that reads “FIVE MINUTES OF FRESH AIR”",
+      "name": "",
+      "focus": "",
+      "title": "Sniffington Fresh Breath H₂S Escape Respirator",
+      "filename": "https://a.storyblok.com/f/296484495414277/681c09369b/sniffington-fresh-breath-h2s-escape-respirator.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "349",
+    "specs": [
+      {
+        "_uid": "b132b545-43e2-4e38-a45f-1b575c6309e5",
+        "label": "Duration",
+        "value": "5 min",
+        "component": "spec"
+      },
+      {
+        "_uid": "4be8e105-a532-4132-a3ba-0a6a09509273",
+        "label": "Weight",
+        "value": "3.1 lb",
+        "component": "spec"
+      },
+      {
+        "_uid": "b30466a8-dba3-4b45-a76a-36edfee9413a",
+        "label": "Activation",
+        "value": "One pull",
+        "component": "spec"
+      },
+      {
+        "_uid": "187fb2d5-5d23-4dda-a517-106724f33c87",
+        "label": "Trainer scent",
+        "value": "Peppermint",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.9",
+    "tagline": "Five minutes of fresh air when the air is anything but.",
+    "component": "product",
+    "fine_print": "For escape only, not for work or rescue. Training required. The peppermint scent is only in the trainer, sorry.",
+    "highlights": [
+      {
+        "_uid": "79568aa1-237f-4c77-af6b-cc4b9cc08a64",
+        "text": "A compressed air cylinder for a safe escape.",
+        "title": "5-minute air supply",
+        "component": "highlight"
+      },
+      {
+        "_uid": "c11903b1-f24d-400e-a0fb-6fa025e18582",
+        "text": "Pull the tab, pop the hood and breathe.",
+        "title": "One-pull activation",
+        "component": "highlight"
+      },
+      {
+        "_uid": "220ddfc9-9c93-4e05-a6ce-39cd02d9d76b",
+        "text": "Light enough to wear all shift.",
+        "title": "Belt-clip pouch",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Hydrogen sulfide is a toxic gas found in many oil and gas wells. It smells like rotten eggs at low levels, and at high levels it knocks out your sense of smell entirely, which is a terrible combination. An escape respirator gives you clean air so you can get out fast.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Fresh Breath clips to your belt, pops open in seconds and supplies five minutes of breathable air through a soft hood. Practice with the trainer version, which smells faintly of peppermint.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "512",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships in 1–2 days with a trainer unit.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "sniffington-fresh-breath-h2s-escape-respirator",
+  "path": null,
+  "full_slug": "shop/protective-gear/sniffington-fresh-breath-h2s-escape-respirator",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169188707661,
+    "uuid": "11b1c44a-fd6a-4231-8ab4-38eb517a8787",
+    "name": "Protective Gear & Apparel",
+    "slug": "protective-gear",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169188707661,
+      "name": "Protective Gear & Apparel",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "protective-gear",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -30,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

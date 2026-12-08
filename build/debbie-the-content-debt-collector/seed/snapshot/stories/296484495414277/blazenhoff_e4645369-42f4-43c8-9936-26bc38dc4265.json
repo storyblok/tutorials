@@ -1,0 +1,103 @@
+{
+  "name": "Blazenhoff & Sons Extinguishment Co.",
+  "parent_id": 240169184296258,
+  "group_id": "5b49250f-f941-4ca8-ace8-077a0706e7b4",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169193348438,
+  "uuid": "e4645369-42f4-43c8-9936-26bc38dc4265",
+  "is_folder": false,
+  "content": {
+    "_uid": "0856ef9f-216f-4fc8-a160-58259c36e88d",
+    "logo": {
+      "id": 240168769981641,
+      "alt": "Blazenhoff & Sons Extinguishment Co. logo: a round emblem with a wellhead water cannon on a tripod blasting a jet of water, next to the brand name and the slogan “Putting things out since things were first lit.”",
+      "name": "",
+      "focus": "",
+      "title": "Blazenhoff & Sons Extinguishment Co. logo",
+      "filename": "https://a.storyblok.com/f/296484495414277/5e33ca26fd/logo-blazenhoff.png",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "slogan": "Putting things out since things were first lit.",
+    "founded": "1871, the morning after a very bad night in Chicago",
+    "component": "brand",
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Five generations of Blazenhoffs have stared directly into burning wellheads and said “nope.” What started as one man with an unusually large bucket is now the world’s most enthusiastic maker of water cannons, foam and fire hoses.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Every Blazenhoff product is tested by a real Blazenhoff. There are currently 41 of them, and only three still have eyebrows.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "headquarters": "Odessa, Texas (the fireproof part)"
+  },
+  "published": true,
+  "slug": "blazenhoff",
+  "path": null,
+  "full_slug": "brands/blazenhoff",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169184296258,
+    "uuid": "a0d8fb77-a24c-4dee-9195-d5b912d3f6bd",
+    "name": "Brands",
+    "slug": "brands",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184296258,
+      "name": "Brands",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "brands",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": 0,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

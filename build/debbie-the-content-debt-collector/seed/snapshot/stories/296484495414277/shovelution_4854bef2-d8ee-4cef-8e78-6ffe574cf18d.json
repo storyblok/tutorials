@@ -1,0 +1,103 @@
+{
+  "name": "Shovelution",
+  "parent_id": 240169184296258,
+  "group_id": "3c9a2403-ac66-44d0-bf31-614227c62919",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169204174185,
+  "uuid": "4854bef2-d8ee-4cef-8e78-6ffe574cf18d",
+  "is_folder": false,
+  "content": {
+    "_uid": "a63aeaa2-9f5d-445d-ae96-25bb7f52f292",
+    "logo": {
+      "id": 240168806702301,
+      "alt": "Shovelution logo: a round emblem with a long-handled shovel with a bronze blade, next to the brand name and the slogan “The shovel, reinvented for the 47th time.”",
+      "name": "",
+      "focus": "",
+      "title": "Shovelution logo",
+      "filename": "https://a.storyblok.com/f/296484495414277/6f562c00c4/logo-shovelution.png",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "slogan": "The shovel, reinvented for the 47th time.",
+    "founded": "2014, with a very ambitious pitch deck",
+    "component": "brand",
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Shovelution is the hottest disruptor in the hand-tool space. After raising $80 million to reimagine the shovel from first principles, we arrived at… the shovel. But a really, really good one.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Our products are designed in Austin, user-tested on beaches and come with a free app that counts your scoops per minute. The app is optional. The scooping is not.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "headquarters": "Austin, Texas"
+  },
+  "published": true,
+  "slug": "shovelution",
+  "path": null,
+  "full_slug": "brands/shovelution",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169184296258,
+    "uuid": "a0d8fb77-a24c-4dee-9195-d5b912d3f6bd",
+    "name": "Brands",
+    "slug": "brands",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184296258,
+      "name": "Brands",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "brands",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -110,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

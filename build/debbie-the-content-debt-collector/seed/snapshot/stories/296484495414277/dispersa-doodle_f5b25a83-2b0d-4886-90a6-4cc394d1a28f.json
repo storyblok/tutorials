@@ -1,0 +1,103 @@
+{
+  "name": "Dispersa-Doodle Chemical Co.",
+  "parent_id": 240169184296258,
+  "group_id": "46e02844-6653-4b74-a3d3-8bbafbd4cd95",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169196678492,
+  "uuid": "f5b25a83-2b0d-4886-90a6-4cc394d1a28f",
+  "is_folder": false,
+  "content": {
+    "_uid": "a14210d4-36b6-48f4-ac53-c64e9252c1dd",
+    "logo": {
+      "id": 240168778190029,
+      "alt": "Dispersa-Doodle Chemical Co. logo: a round emblem with a caged 1,000-gallon tote tank half full of liquid, next to the brand name and the slogan “Out of sight, out of mind™.”",
+      "name": "",
+      "focus": "",
+      "title": "Dispersa-Doodle Chemical Co. logo",
+      "filename": "https://a.storyblok.com/f/296484495414277/f52cd40c45/logo-dispersa-doodle.png",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "slogan": "Out of sight, out of mind™.",
+    "founded": "1967",
+    "component": "brand",
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Dispersa-Doodle makes dispersants, gelling agents and protective coveralls for the chemistry side of spill response. Our dispersants break oil slicks into teeny-tiny droplets, which is great news for the surface and a great question for the ocean.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Where does the oil go? That’s an excellent question, and we’re proud to have an entire department devoted to not answering it.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "headquarters": "Baton Rouge, Louisiana"
+  },
+  "published": true,
+  "slug": "dispersa-doodle",
+  "path": null,
+  "full_slug": "brands/dispersa-doodle",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169184296258,
+    "uuid": "a0d8fb77-a24c-4dee-9195-d5b912d3f6bd",
+    "name": "Brands",
+    "slug": "brands",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184296258,
+      "name": "Brands",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "brands",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -20,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

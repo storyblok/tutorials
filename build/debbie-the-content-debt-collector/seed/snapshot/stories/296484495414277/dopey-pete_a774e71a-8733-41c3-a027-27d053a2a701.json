@@ -1,0 +1,103 @@
+{
+  "name": "Dopey Pete’s Pipe & Thread Supply",
+  "parent_id": 240169184296258,
+  "group_id": "1ea37af8-4c82-4165-b9e6-7e8aeab332d3",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169196658011,
+  "uuid": "a774e71a-8733-41c3-a027-27d053a2a701",
+  "is_folder": false,
+  "content": {
+    "_uid": "22ae49ad-27e2-4113-ae4f-f31a68476a4c",
+    "logo": {
+      "id": 240168773926090,
+      "alt": "Dopey Pete’s Pipe & Thread Supply logo: a round emblem with a giant pipe wrench, next to the brand name and the slogan “Thread it. Dope it. Forget it.”",
+      "name": "",
+      "focus": "",
+      "title": "Dopey Pete’s Pipe & Thread Supply logo",
+      "filename": "https://a.storyblok.com/f/296484495414277/fedefcbd24/logo-dopey-pete.png",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "slogan": "Thread it. Dope it. Forget it.",
+    "founded": "1948",
+    "component": "brand",
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "In the oil field, “pipe dope” is the greasy compound that seals threaded pipe joints. Pete named his company after it and has spent 75 years explaining to bankers that it is not what they think.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "We stock pipe, wrenches, fishing tools and every greasy little gizmo that holds a well together. If it screws, threads or clamps, Pete’s got it, and Pete is not explaining the name again.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "headquarters": "Bakersfield, California"
+  },
+  "published": true,
+  "slug": "dopey-pete",
+  "path": null,
+  "full_slug": "brands/dopey-pete",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169184296258,
+    "uuid": "a0d8fb77-a24c-4dee-9195-d5b912d3f6bd",
+    "name": "Brands",
+    "slug": "brands",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184296258,
+      "name": "Brands",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "brands",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -20,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

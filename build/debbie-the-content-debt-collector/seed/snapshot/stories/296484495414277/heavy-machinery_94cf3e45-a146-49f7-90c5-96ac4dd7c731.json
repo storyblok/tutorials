@@ -1,0 +1,111 @@
+{
+  "name": "Heavy Machinery",
+  "parent_id": 240169188703564,
+  "group_id": "6c157ca4-8c03-4141-ac9a-c0d7d267038b",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169224650128,
+  "uuid": "94cf3e45-a146-49f7-90c5-96ac4dd7c731",
+  "is_folder": false,
+  "content": {
+    "_uid": "767abea0-7f74-4ccf-abfc-7673340d6230",
+    "image": {
+      "id": 240168577244284,
+      "alt": "Cartoon banner showing an armored bulldozer with corrugated steel plates around the cab, a crawler crane with a tall lattice boom and a hook and an excavator next to a sand berm topped with a tiny castle and flag",
+      "name": "",
+      "focus": "",
+      "title": "Heavy Machinery",
+      "filename": "https://a.storyblok.com/f/296484495414277/88dcb7991e/category-heavy-machinery.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "tagline": "Big iron for big messes.",
+    "component": "category",
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Armored bulldozers, long-reach boom wagons, cranes, fire trucks and pumping units. If it rumbles and costs more than a house, it’s in here.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Getting close to a burning wellhead takes machines that laugh at heat, clear debris from a respectful distance and look absolutely incredible in a sunset photo.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "published": true,
+  "slug": "heavy-machinery",
+  "path": null,
+  "full_slug": "shop/heavy-machinery/",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169188703564,
+    "uuid": "f0832e43-db8f-4795-9cfd-ae730d433a4c",
+    "name": "Heavy Machinery",
+    "slug": "heavy-machinery",
+    "disble_fe_editor": false
+  },
+  "is_startpage": true,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169188703564,
+      "name": "Heavy Machinery",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "heavy-machinery",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -120,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

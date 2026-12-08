@@ -1,0 +1,166 @@
+{
+  "name": "Kraken Kuddle Glow-Worm Subsea Floodlight Array",
+  "parent_id": 240169191816530,
+  "group_id": "b1659a45-a315-49c5-a202-103c20f2b5cf",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169241685420,
+  "uuid": "f95e739c-ab03-4534-aca3-fdcdd295c333",
+  "is_folder": false,
+  "content": {
+    "_uid": "9d54b28f-761b-4651-a9a0-9cf7c008b385",
+    "badge": "",
+    "brand": "e6c2a926-604c-4a03-807a-b3e68ba0cfa6",
+    "image": {
+      "id": 240168732933306,
+      "alt": "Cartoon illustration of an array of three underwater floodlights shining bright beams, with a starburst sticker that reads “TURNS THE ABYSS INTO A PATIO”",
+      "name": "",
+      "focus": "",
+      "title": "Kraken Kuddle Glow-Worm Subsea Floodlight Array",
+      "filename": "https://a.storyblok.com/f/296484495414277/350d7b2a1b/kraken-kuddle-glow-worm-subsea-floodlight-array.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "24000",
+    "specs": [
+      {
+        "_uid": "90b1990a-5bf7-482b-aedf-9150b5d6c80a",
+        "label": "Output",
+        "value": "60,000 lumens",
+        "component": "spec"
+      },
+      {
+        "_uid": "36a8f63d-49cd-4b44-a587-cd8547ad9031",
+        "label": "Depth rating",
+        "value": "20,000 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "3d12ac10-e9c1-42c2-a501-16c6c270e71c",
+        "label": "Lamps",
+        "value": "6 × LED",
+        "component": "spec"
+      },
+      {
+        "_uid": "78ff9307-3772-4852-abc7-77283d935b97",
+        "label": "Moods",
+        "value": "3",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.5",
+    "tagline": "Turns the pitch-black abyss into a tastefully lit patio.",
+    "component": "product",
+    "fine_print": "Do not look directly into the Glow-Worm. The fish are already complaining.",
+    "highlights": [
+      {
+        "_uid": "c84e7494-dbb9-4317-ae21-1b0c4eecc1da",
+        "text": "Bright enough to light a stadium, or one very surprised anglerfish.",
+        "title": "60,000 lumens",
+        "component": "highlight"
+      },
+      {
+        "_uid": "48d863e8-9014-4951-ad95-f04449ca87cd",
+        "text": "Daylight, Ocean Blue and Cozy Evening.",
+        "title": "Three color moods",
+        "component": "highlight"
+      },
+      {
+        "_uid": "763e289e-22bf-4ddf-a0e6-d9820dda5a5b",
+        "text": "Titanium and sapphire glass, rated to 20,000 ft.",
+        "title": "Pressure-rated housing",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "It’s always midnight at the bottom of the sea. The Glow-Worm array mounts on any ROV or subsea frame and floods the worksite with 60,000 lumens of crisp, daylight-white light, so pilots can see every bolt and every bubble.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Choose from three color temperatures, including “Cozy Evening,” for when you want the wellhead to feel welcome.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "89",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships with tiny sunglasses for your ROV.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "kraken-kuddle-glow-worm-subsea-floodlight-array",
+  "path": null,
+  "full_slug": "shop/subsea/kraken-kuddle-glow-worm-subsea-floodlight-array",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169191816530,
+    "uuid": "f5d1427e-f3c4-43a0-be65-69f50eab8d58",
+    "name": "Subsea & Submersibles",
+    "slug": "subsea",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169191816530,
+      "name": "Subsea & Submersibles",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "subsea",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -60,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

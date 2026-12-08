@@ -1,0 +1,40 @@
+{
+  "name": "page",
+  "display_name": "Page",
+  "description": null,
+  "created_at": "2026-11-10T14:22:12.456Z",
+  "updated_at": "2026-11-10T14:48:21.898Z",
+  "id": 240152299345865,
+  "schema": {
+    "body": {
+      "type": "bloks",
+      "id": "IUq3qR4USvW1Qfj-Pg8mHg",
+      "restrict_components": true,
+      "component_whitelist": [
+        "teaser",
+        "grid",
+        "promo_banner",
+        "product_grid",
+        "category_grid",
+        "brand_strip",
+        "faq",
+        "rich_text"
+      ]
+    }
+  },
+  "image": null,
+  "preview_field": null,
+  "is_root": true,
+  "preview_tmpl": null,
+  "is_nestable": false,
+  "all_presets": [],
+  "preset_id": null,
+  "real_name": "Page",
+  "component_group_uuid": null,
+  "color": null,
+  "icon": null,
+  "internal_tags_list": [],
+  "internal_tag_ids": [],
+  "content_type_asset_preview": null,
+  "metadata": {}
+}

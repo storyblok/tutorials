@@ -1,0 +1,111 @@
+{
+  "name": "Hand Tools & Pipes",
+  "parent_id": 240169187757384,
+  "group_id": "12a047a3-41fc-4ea3-a186-abd221116ea8",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169228774807,
+  "uuid": "19c7afb3-a5c2-4205-bba2-513aed281791",
+  "is_folder": false,
+  "content": {
+    "_uid": "54eb00f2-14d5-4c62-a183-3d900737ed00",
+    "image": {
+      "id": 240168585481342,
+      "alt": "Cartoon banner showing a long-handled shovel with a bronze blade, a giant pipe wrench and a five-gallon bucket with a checkmark label",
+      "name": "",
+      "focus": "",
+      "title": "Hand Tools & Pipes",
+      "filename": "https://a.storyblok.com/f/296484495414277/4b65799a69/category-hand-tools.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "tagline": "Shovels, wrenches and other things that go clank.",
+    "component": "category",
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Spark-free shovels, tarball rakes, buckets, giant pipe wrenches, pipe, valves and the legendary pipe dope.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Not every disaster needs a submarine. Sometimes it needs a really good shovel and someone who isn’t afraid to use it. This is the aisle for that someone.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "published": true,
+  "slug": "hand-tools",
+  "path": null,
+  "full_slug": "shop/hand-tools/",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169187757384,
+    "uuid": "a078f78b-bd3b-4113-9b70-51ab59ee16d5",
+    "name": "Hand Tools & Pipes",
+    "slug": "hand-tools",
+    "disble_fe_editor": false
+  },
+  "is_startpage": true,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169187757384,
+      "name": "Hand Tools & Pipes",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "hand-tools",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -120,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

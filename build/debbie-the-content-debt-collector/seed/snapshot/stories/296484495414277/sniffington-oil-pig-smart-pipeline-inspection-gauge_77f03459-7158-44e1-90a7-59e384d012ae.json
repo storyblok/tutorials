@@ -1,0 +1,166 @@
+{
+  "name": "Sniffington Oil Pig Smart Pipeline Inspection Gauge",
+  "parent_id": 240169192553812,
+  "group_id": "54b3ba4a-a8dd-43e8-9812-2bc28d2442ab",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169269714393,
+  "uuid": "77f03459-7158-44e1-90a7-59e384d012ae",
+  "is_folder": false,
+  "content": {
+    "_uid": "256ccdca-8bbf-4dee-a53b-7bb017547523",
+    "badge": "staff_pick",
+    "brand": "68d80b9e-466d-469c-b2af-eb0841f563e6",
+    "image": {
+      "id": 240168970648852,
+      "alt": "Cartoon illustration of a cute pink pipeline-inspection pig with metal bands and sensor wheels, with a starburst sticker that reads “OINK!”",
+      "name": "",
+      "focus": "",
+      "title": "Sniffington Oil Pig Smart Pipeline Inspection Gauge",
+      "filename": "https://a.storyblok.com/f/296484495414277/6efeafd95a/sniffington-oil-pig-smart-pipeline-inspection-gauge.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "23000",
+    "specs": [
+      {
+        "_uid": "9826907e-b8a9-4c0a-adda-bd0b0afd9092",
+        "label": "Pipe size",
+        "value": "12\" to 16\"",
+        "component": "spec"
+      },
+      {
+        "_uid": "e57a26b9-4bcd-4c1f-aa25-aaad004ad5d0",
+        "label": "Range",
+        "value": "Up to 200 miles per run",
+        "component": "spec"
+      },
+      {
+        "_uid": "f11cf8ea-f5a4-4fb3-a1cb-b72899d3f8de",
+        "label": "Sensors",
+        "value": "Magnetic flux leakage, caliper",
+        "component": "spec"
+      },
+      {
+        "_uid": "f25aec45-ce98-4e1e-aae9-d3597e46c06f",
+        "label": "Oinks",
+        "value": "Recorded, optional",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.9",
+    "tagline": "A pig that crawls through pipelines and judges them.",
+    "component": "product",
+    "fine_print": "Not a pet. Not edible. Not a piggy bank, although we see why you’d think so.",
+    "highlights": [
+      {
+        "_uid": "3f24fbfe-031a-458d-a6cf-20c4dc1b2797",
+        "text": "Measures wall thickness, corrosion and dents.",
+        "title": "Smart sensors",
+        "component": "highlight"
+      },
+      {
+        "_uid": "fa4ce069-764b-43de-ad18-a6cf8182a07a",
+        "text": "Rides the oil through the pipe. No motor required.",
+        "title": "Flow powered",
+        "component": "highlight"
+      },
+      {
+        "_uid": "090db5d1-6aa1-4e6c-adf7-26b99ca4a6e0",
+        "text": "Purely decorative. Extremely important.",
+        "title": "Curly tail",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "In the pipeline world, a “pig” is a device that travels inside a pipe to clean or inspect it. Nobody is quite sure where the name came from, but legend says early pigs squealed as they squeezed through the pipe.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Oil Pig is a smart inspection pig packed with sensors that measure wall thickness, spot corrosion and map dents as it rides along with the flow. It comes with a little curly tail. The tail does nothing. We love it.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "307",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships in a crate with straw bedding.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "sniffington-oil-pig-smart-pipeline-inspection-gauge",
+  "path": null,
+  "full_slug": "shop/detection/sniffington-oil-pig-smart-pipeline-inspection-gauge",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169192553812,
+    "uuid": "ec85edfe-e16e-4d99-8048-890e89b7749c",
+    "name": "Detection & Monitoring",
+    "slug": "detection",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169192553812,
+      "name": "Detection & Monitoring",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "detection",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -160,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

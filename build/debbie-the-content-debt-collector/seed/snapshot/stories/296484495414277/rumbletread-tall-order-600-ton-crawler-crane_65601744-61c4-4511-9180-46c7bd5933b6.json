@@ -1,0 +1,166 @@
+{
+  "name": "Rumbletread Tall Order 600-Ton Crawler Crane",
+  "parent_id": 240169188703564,
+  "group_id": "e023008e-a1b6-4d21-afc8-3790817206a2",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169258155463,
+  "uuid": "65601744-61c4-4511-9180-46c7bd5933b6",
+  "is_folder": false,
+  "content": {
+    "_uid": "811d8939-edc4-4e55-a648-e392b7d7e13f",
+    "badge": "",
+    "brand": "97de91cd-a4f9-48ec-9e18-d9e30ca71eeb",
+    "image": {
+      "id": 240168917482756,
+      "alt": "Cartoon illustration of a crawler crane with a tall lattice boom and a hook, with a starburst sticker that reads “LIFTS 600 T AND YOUR SPIRITS”",
+      "name": "",
+      "focus": "",
+      "title": "Rumbletread Tall Order 600-Ton Crawler Crane",
+      "filename": "https://a.storyblok.com/f/296484495414277/7feb433a44/rumbletread-tall-order-600-ton-crawler-crane.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "7200000",
+    "specs": [
+      {
+        "_uid": "3cec7e0b-9458-440d-a9da-db9474cd1f90",
+        "label": "Max capacity",
+        "value": "600 tons",
+        "component": "spec"
+      },
+      {
+        "_uid": "0f77a762-9b64-45d0-a11d-3bfa2d590171",
+        "label": "Boom length",
+        "value": "460 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "e88a728d-d36c-4447-af6e-400e245f0519",
+        "label": "Undercarriage",
+        "value": "Crawler tracks",
+        "component": "spec"
+      },
+      {
+        "_uid": "a00b7ee2-b1f1-4b01-a1e8-9bb0c2e0f0a7",
+        "label": "Coffee",
+        "value": "12 cups",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.6",
+    "tagline": "Lifts capping stacks, blowout preventers and everybody’s mood.",
+    "component": "product",
+    "fine_print": "Not suitable for getting cats out of trees. They come down on their own. Mostly.",
+    "highlights": [
+      {
+        "_uid": "fc0dcd2d-7489-4169-a9b8-e0b7782116dc",
+        "text": "Lifts the heaviest wellhead equipment with ease.",
+        "title": "600-ton capacity",
+        "component": "highlight"
+      },
+      {
+        "_uid": "76043ccd-92bb-4819-a2f2-1cdf46481502",
+        "text": "Sensors watch every lift so nothing tips, swings or sways unexpectedly.",
+        "title": "Smart load monitoring",
+        "component": "highlight"
+      },
+      {
+        "_uid": "546b4197-6d4a-4063-a25f-86916a2022f9",
+        "text": "Brews 12 cups. The operator will not share.",
+        "title": "Cab coffee maker",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "When you need to swing a 75-ton capping stack onto a wellhead, you need a crane with serious muscle and a very steady hand. The Tall Order lifts up to 600 tons on its crawler tracks and has a boom long enough to wave at airplanes.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "A smart load-monitoring system keeps every lift safe, and the operator’s cab has heated seats and a coffee maker. Priorities.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "43",
+    "stock_status": "made_to_order",
+    "shipping_note": "Ships in 54 truckloads. Assembly takes a week.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "rumbletread-tall-order-600-ton-crawler-crane",
+  "path": null,
+  "full_slug": "shop/heavy-machinery/rumbletread-tall-order-600-ton-crawler-crane",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169188703564,
+    "uuid": "f0832e43-db8f-4795-9cfd-ae730d433a4c",
+    "name": "Heavy Machinery",
+    "slug": "heavy-machinery",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169188703564,
+      "name": "Heavy Machinery",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "heavy-machinery",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -110,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

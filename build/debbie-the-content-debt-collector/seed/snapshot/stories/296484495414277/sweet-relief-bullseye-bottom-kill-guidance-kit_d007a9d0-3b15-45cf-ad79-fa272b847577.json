@@ -1,0 +1,166 @@
+{
+  "name": "Sweet Relief Bullseye Bottom-Kill Intercept Guidance Kit",
+  "parent_id": 240169189236046,
+  "group_id": "c15b3f3e-155f-4f89-ac81-d04ef8f3fea1",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169269706200,
+  "uuid": "d007a9d0-3b15-45cf-ad79-fa272b847577",
+  "is_folder": false,
+  "content": {
+    "_uid": "8356145f-9767-455a-aa5b-7b476ee0cc2d",
+    "badge": "",
+    "brand": "77a43239-96cc-4fc1-a6f6-ffca5d5fe119",
+    "image": {
+      "id": 240168983153945,
+      "alt": "Cartoon illustration of a bullseye target with a dashed drilling path ending in the center, with a starburst sticker that reads “THREAD A NEEDLE 3 MILES DOWN”",
+      "name": "",
+      "focus": "",
+      "title": "Sweet Relief Bullseye Bottom-Kill Intercept Guidance Kit",
+      "filename": "https://a.storyblok.com/f/296484495414277/837e69d6ea/sweet-relief-bullseye-bottom-kill-guidance-kit.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "4600000",
+    "specs": [
+      {
+        "_uid": "d8883fa1-554a-4990-a1cc-d7d9f50e48b9",
+        "label": "Detection range",
+        "value": "Up to 200 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "e47a254e-9618-4e6d-a524-b8b3c9c4d5cf",
+        "label": "Accuracy",
+        "value": "Within 1 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "fe020f57-7ae3-4663-a40d-ee8b34330bdb",
+        "label": "Max depth",
+        "value": "30,000 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "71a4bfe8-9b54-4cd7-a754-9b19d218c510",
+        "label": "Fanfare",
+        "value": "Trumpets",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.9",
+    "tagline": "Like threading a needle from the next county.",
+    "component": "product",
+    "fine_print": "Hot or Cold mode cannot be disabled. The beeping is part of the experience.",
+    "highlights": [
+      {
+        "_uid": "0de6d5b5-08cf-4b82-a487-bb5b39c939af",
+        "text": "Senses the steel casing of the target well from hundreds of feet away.",
+        "title": "Magnetic ranging",
+        "component": "highlight"
+      },
+      {
+        "_uid": "eb9bdaff-f283-44bf-ac9b-e7fa95af297e",
+        "text": "Plots every foot of your relief well in real time.",
+        "title": "3D trajectory software",
+        "component": "highlight"
+      },
+      {
+        "_uid": "71e684b0-c20f-4f7f-af31-669c6553081c",
+        "text": "Plays a little tune when you intercept. You’ve earned it.",
+        "title": "Victory fanfare",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The hardest part of a relief well is finding the original well: a hole maybe ten inches wide, miles below your feet. This kit uses magnetic ranging tools to sense the steel casing of the target well and guide your drill bit right to it.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Software plots your path in 3D and beeps faster as you get closer, like the world’s most expensive game of Hot or Cold. When you hit the bullseye, it plays a little fanfare.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "18",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships with a technician and a party hat.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "sweet-relief-bullseye-bottom-kill-guidance-kit",
+  "path": null,
+  "full_slug": "shop/rigs/sweet-relief-bullseye-bottom-kill-guidance-kit",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169189236046,
+    "uuid": "e0b87396-49c5-4876-91fc-6d39e2271899",
+    "name": "Rigs & Relief Wells",
+    "slug": "rigs",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169189236046,
+      "name": "Rigs & Relief Wells",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "rigs",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -20,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

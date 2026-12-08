@@ -1,0 +1,166 @@
+{
+  "name": "Thermoskin Worm’s First Day Starter PPE Bundle",
+  "parent_id": 240169188707661,
+  "group_id": "931065ae-fdd6-4ca1-a4fb-b8a889183b08",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169277926886,
+  "uuid": "7abc4e37-ae9f-42b8-80bc-3aa0a70cd309",
+  "is_folder": false,
+  "content": {
+    "_uid": "70a801a9-1383-4c12-a7d5-693a4d3c98ee",
+    "badge": "sale",
+    "brand": "214e4cbe-8ffc-4742-b4f5-c46e848f909d",
+    "image": {
+      "id": 240169060965676,
+      "alt": "Cartoon illustration of a duffel bag with a cartoon worm on it, with a starburst sticker that reads “EVERYTHING A WORM NEEDS”",
+      "name": "",
+      "focus": "",
+      "title": "Thermoskin Worm’s First Day Starter PPE Bundle",
+      "filename": "https://a.storyblok.com/f/296484495414277/1db1822fff/thermoskin-worms-first-day-starter-ppe-bundle.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "399",
+    "specs": [
+      {
+        "_uid": "e0adbb4b-e456-40a7-af15-7d17cb33ae02",
+        "label": "Pieces",
+        "value": "7 + notebook",
+        "component": "spec"
+      },
+      {
+        "_uid": "95d5d697-287e-41c5-a0e2-7a813880940a",
+        "label": "Boot sizes",
+        "value": "5 to 16",
+        "component": "spec"
+      },
+      {
+        "_uid": "3745f987-7bb5-42c1-a01d-6f7db73c2514",
+        "label": "Bag",
+        "value": "Waterproof duffel",
+        "component": "spec"
+      },
+      {
+        "_uid": "dd385786-e435-4130-ac68-255b738039ec",
+        "label": "Worm",
+        "value": "Cartoon",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.7",
+    "tagline": "Everything a brand-new roughneck needs, except experience.",
+    "component": "product",
+    "fine_print": "Bundle does not include experience, which must be acquired separately over many years.",
+    "highlights": [
+      {
+        "_uid": "4da17c56-93e8-4852-afd4-fee6d3397dbe",
+        "text": "Seven pieces of essential PPE, sized to fit.",
+        "title": "Complete starter kit",
+        "component": "highlight"
+      },
+      {
+        "_uid": "4ffc51ab-deba-4097-aab7-ff739f93d6eb",
+        "text": "“Things the Driller Yelled,” 120 lined pages.",
+        "title": "Notebook included",
+        "component": "highlight"
+      },
+      {
+        "_uid": "303590bb-9646-4513-a66b-52517e4aaea7",
+        "text": "Embarrassing? Yes. Durable? Also yes.",
+        "title": "Worm duffel",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "In the oil patch, a brand-new worker is called a “worm.” It’s tradition, not an insult. Mostly. The Worm’s First Day bundle gets every newcomer kitted out: hard hat, safety glasses, steel-toe boots, gloves, earplugs, coveralls and a pocket notebook titled “Things the Driller Yelled.”",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "It all comes in a sturdy duffel bag with a little cartoon worm on it. The bag is the first thing you’ll want to hide. The gear is the last thing you’ll want to lose.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "864",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships in 1–2 days. Hazing not included.",
+    "compare_at_price": "469"
+  },
+  "published": true,
+  "slug": "thermoskin-worms-first-day-starter-ppe-bundle",
+  "path": null,
+  "full_slug": "shop/protective-gear/thermoskin-worms-first-day-starter-ppe-bundle",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169188707661,
+    "uuid": "11b1c44a-fd6a-4231-8ab4-38eb517a8787",
+    "name": "Protective Gear & Apparel",
+    "slug": "protective-gear",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169188707661,
+      "name": "Protective Gear & Apparel",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "protective-gear",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -110,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

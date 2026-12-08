@@ -1,0 +1,166 @@
+{
+  "name": "Dopey Pete’s “The Persuader” 48\" Pipe Wrench",
+  "parent_id": 240169187757384,
+  "group_id": "1128021c-8958-47e3-a272-f71f80dcb462",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169222016397,
+  "uuid": "3255c8d9-d92a-40be-96b1-d10e28e0e379",
+  "is_folder": false,
+  "content": {
+    "_uid": "7de99bf7-bf01-43cb-a1d0-bb6ab6306c64",
+    "badge": "staff_pick",
+    "brand": "a774e71a-8733-41c3-a027-27d053a2a701",
+    "image": {
+      "id": 240168653044886,
+      "alt": "Cartoon illustration of a giant pipe wrench, with a starburst sticker that reads “IT’S VERY PERSUASIVE”",
+      "name": "",
+      "focus": "",
+      "title": "Dopey Pete’s “The Persuader” 48\" Pipe Wrench",
+      "filename": "https://a.storyblok.com/f/296484495414277/e792113650/dopey-petes-the-persuader-48-inch-pipe-wrench.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "249",
+    "specs": [
+      {
+        "_uid": "11c20e21-4f75-4629-a273-48623d6bf8ee",
+        "label": "Length",
+        "value": "48\"",
+        "component": "spec"
+      },
+      {
+        "_uid": "07a04f87-794c-44e4-a878-1cc3f8fdc05c",
+        "label": "Pipe capacity",
+        "value": "Up to 6\"",
+        "component": "spec"
+      },
+      {
+        "_uid": "237d7ca4-4908-4db5-a52e-c13ba910d605",
+        "label": "Weight",
+        "value": "13 lb",
+        "component": "spec"
+      },
+      {
+        "_uid": "a0c6b792-d03b-4cb4-a600-cc5d9f7fd7e1",
+        "label": "Persuasiveness",
+        "value": "High",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.9",
+    "tagline": "For pipes that need a little convincing.",
+    "component": "product",
+    "fine_print": "Not a negotiating tool. Please use for pipes only.",
+    "highlights": [
+      {
+        "_uid": "d4ae7d50-9df0-4965-a349-d33b4b6a51f5",
+        "text": "A cast-aluminum handle that’s 40% lighter than steel.",
+        "title": "48\" of leverage",
+        "component": "highlight"
+      },
+      {
+        "_uid": "ae5fd485-a0b7-4910-ab01-c7d44dab9945",
+        "text": "Replaceable teeth that grip and don’t slip.",
+        "title": "Hardened jaws",
+        "component": "highlight"
+      },
+      {
+        "_uid": "12990f7e-9fcc-408b-a02e-d00f39f4d22f",
+        "text": "Personalize it. “The Persuader” comes standard.",
+        "title": "Free engraving",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Some fittings come undone with a polite twist. Others need The Persuader: a 48-inch, cast-aluminum pipe wrench with hardened steel jaws that bite into pipe up to 6 inches across.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "It’s light enough to swing all day and long enough to give you the leverage you need for stuck, stubborn, rusted-solid joints. Every oil field has someone who keeps one hidden in their truck. Now that someone can be you.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "2398",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships in a long, suspicious-looking box.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "dopey-petes-the-persuader-48-inch-pipe-wrench",
+  "path": null,
+  "full_slug": "shop/hand-tools/dopey-petes-the-persuader-48-inch-pipe-wrench",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169187757384,
+    "uuid": "a078f78b-bd3b-4113-9b70-51ab59ee16d5",
+    "name": "Hand Tools & Pipes",
+    "slug": "hand-tools",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169187757384,
+      "name": "Hand Tools & Pipes",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "hand-tools",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -30,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

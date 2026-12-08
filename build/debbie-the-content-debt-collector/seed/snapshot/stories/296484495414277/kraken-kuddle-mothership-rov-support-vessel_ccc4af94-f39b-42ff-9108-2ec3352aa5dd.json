@@ -1,0 +1,166 @@
+{
+  "name": "Kraken Kuddle Mothership ROV Support Vessel",
+  "parent_id": 240169191791953,
+  "group_id": "f2d8016c-9835-42db-bfd6-98c4c22b02c5",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169242541486,
+  "uuid": "ccc4af94-f39b-42ff-9108-2ec3352aa5dd",
+  "is_folder": false,
+  "content": {
+    "_uid": "6b3b71fa-26d9-4d30-a89c-d70e2322bb99",
+    "badge": "",
+    "brand": "e6c2a926-604c-4a03-807a-b3e68ba0cfa6",
+    "image": {
+      "id": 240168737139900,
+      "alt": "Cartoon illustration of a support ship with a crane lowering a yellow underwater robot, with a starburst sticker that reads “HOME SWEET HOME FOR ROBOTS”",
+      "name": "",
+      "focus": "",
+      "title": "Kraken Kuddle Mothership ROV Support Vessel",
+      "filename": "https://a.storyblok.com/f/296484495414277/eb20fac797/kraken-kuddle-mothership-rov-support-vessel.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "78000000",
+    "specs": [
+      {
+        "_uid": "fe304377-8d4c-4175-aff9-f3788e8bc28e",
+        "label": "Length",
+        "value": "400 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "46d85f7c-3e2f-4dbc-aaee-7be0191df9f0",
+        "label": "ROV capacity",
+        "value": "4",
+        "component": "spec"
+      },
+      {
+        "_uid": "43063e9a-94c2-4243-af7c-f94f429a1300",
+        "label": "Crane",
+        "value": "250 tons",
+        "component": "spec"
+      },
+      {
+        "_uid": "daf050c8-c39a-4d2e-a992-67eaabb63fe9",
+        "label": "Snack wall",
+        "value": "Yes",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.8",
+    "tagline": "A floating home for robots who work very hard.",
+    "component": "product",
+    "fine_print": "ROVs sold separately. Snacks included.",
+    "highlights": [
+      {
+        "_uid": "37ca09dd-4995-4834-a8b5-bb376a7d0dd6",
+        "text": "Launch and recover four ROVs at once.",
+        "title": "Four ROV hangars",
+        "component": "highlight"
+      },
+      {
+        "_uid": "d992bccb-0955-4a7a-a917-8bd04923fac2",
+        "text": "Lowers capping stacks and tools to the seabed.",
+        "title": "250-ton subsea crane",
+        "component": "highlight"
+      },
+      {
+        "_uid": "cf539df8-0f6a-4300-a8b6-50b74b4f434b",
+        "text": "Gaming chairs, big screens and a snack wall.",
+        "title": "Pilot lounge",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Deep-water robots need a home base: a ship with launch systems, control rooms, workshops and a crane to lower equipment to the seabed. During big subsea responses, a whole fleet of these vessels can be on site at once.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Mothership carries up to four work-class ROVs, a 250-ton subsea crane and a control room with comfy pilot chairs and snacks. The robots don’t eat, but the pilots do.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "21",
+    "stock_status": "made_to_order",
+    "shipping_note": "Sails to you with its robots tucked in.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "kraken-kuddle-mothership-rov-support-vessel",
+  "path": null,
+  "full_slug": "shop/vessels/kraken-kuddle-mothership-rov-support-vessel",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169191791953,
+    "uuid": "107d6b84-3ad8-46a4-a103-9ff2effb4a49",
+    "name": "Ships & Tankers",
+    "slug": "vessels",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169191791953,
+      "name": "Ships & Tankers",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "vessels",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -10,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

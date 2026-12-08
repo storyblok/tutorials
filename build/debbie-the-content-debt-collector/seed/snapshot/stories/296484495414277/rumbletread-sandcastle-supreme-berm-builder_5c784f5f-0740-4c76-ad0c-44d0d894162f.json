@@ -1,0 +1,166 @@
+{
+  "name": "Rumbletread Sandcastle Supreme Berm Builder",
+  "parent_id": 240169188703564,
+  "group_id": "68eedb52-a42d-4a07-ae08-d88e92353c79",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169257487813,
+  "uuid": "5c784f5f-0740-4c76-ad0c-44d0d894162f",
+  "is_folder": false,
+  "content": {
+    "_uid": "923d0fb5-b4f2-4c2d-a0bb-6b414d6b4678",
+    "badge": "new",
+    "brand": "97de91cd-a4f9-48ec-9e18-d9e30ca71eeb",
+    "image": {
+      "id": 240168909327619,
+      "alt": "Cartoon illustration of an excavator next to a sand berm topped with a tiny castle and flag, with a starburst sticker that reads “WORLD’S LONGEST SANDCASTLE”",
+      "name": "",
+      "focus": "",
+      "title": "Rumbletread Sandcastle Supreme Berm Builder",
+      "filename": "https://a.storyblok.com/f/296484495414277/1217ae0fb1/rumbletread-sandcastle-supreme-berm-builder.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "455000",
+    "specs": [
+      {
+        "_uid": "868ba2d2-347f-4f50-ad11-6f2985e8a135",
+        "label": "Berm rate",
+        "value": "300 ft/hr",
+        "component": "spec"
+      },
+      {
+        "_uid": "f4f9a61f-b66c-4ab0-ae0b-3573db13c1b0",
+        "label": "Bucket capacity",
+        "value": "6 yd³",
+        "component": "spec"
+      },
+      {
+        "_uid": "a6333028-42e2-41e8-aa6c-0fe02a0b8456",
+        "label": "Ground pressure",
+        "value": "3.2 psi",
+        "component": "spec"
+      },
+      {
+        "_uid": "65d87793-b0cd-4650-a510-3144b6bc30ca",
+        "label": "Turrets",
+        "value": "Optional",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.3",
+    "tagline": "Build the world’s longest sandcastle and keep the oil off your beach.",
+    "component": "product",
+    "fine_print": "Berms require permits and coastal engineering advice. Moats sold separately.",
+    "highlights": [
+      {
+        "_uid": "7360ddfc-8c13-4fc4-ace4-6e85c0996e66",
+        "text": "Floats over soft sand without getting stuck.",
+        "title": "Wide-track design",
+        "component": "highlight"
+      },
+      {
+        "_uid": "88fe8e8d-ccc0-4f39-aab8-032d00230de1",
+        "text": "Shapes perfect berms in a single pass.",
+        "title": "Contour bucket",
+        "component": "highlight"
+      },
+      {
+        "_uid": "3a3d39dd-f9ff-48fc-acca-5163a5faf49d",
+        "text": "Optional. Adds turrets. No practical function, endless joy.",
+        "title": "Turret attachment",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Sand berms are long walls of sand built along the coast to keep oil away from marshes and beaches. During the 2010 Gulf spill, crews built miles of them off the Louisiana coast.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Sandcastle Supreme scoops, stacks and shapes sand into berms at up to 300 feet an hour. An optional turret attachment is available for the full castle experience.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "77",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships on a lowboy. Flag for the turret included.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "rumbletread-sandcastle-supreme-berm-builder",
+  "path": null,
+  "full_slug": "shop/heavy-machinery/rumbletread-sandcastle-supreme-berm-builder",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169188703564,
+    "uuid": "f0832e43-db8f-4795-9cfd-ae730d433a4c",
+    "name": "Heavy Machinery",
+    "slug": "heavy-machinery",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169188703564,
+      "name": "Heavy Machinery",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "heavy-machinery",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -90,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

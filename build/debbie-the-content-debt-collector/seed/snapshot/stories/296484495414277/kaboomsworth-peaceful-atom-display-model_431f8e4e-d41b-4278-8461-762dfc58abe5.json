@@ -1,0 +1,166 @@
+{
+  "name": "Kaboomsworth Peaceful Atom™ Subterranean Hush (Display Model Only)",
+  "parent_id": 240169187757385,
+  "group_id": "3ea98af8-fb09-4909-b969-45f5a388e5db",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169241071019,
+  "uuid": "431f8e4e-d41b-4278-8461-762dfc58abe5",
+  "is_folder": false,
+  "content": {
+    "_uid": "30d35254-5593-4ec3-ad83-5fcb4ce29f7b",
+    "badge": "limited",
+    "brand": "42ec667e-3134-4041-84c7-d629f9548add",
+    "image": {
+      "id": 240168720870582,
+      "alt": "Cartoon illustration of a big red button on a striped pedestal with a brass plaque, with a starburst sticker that reads “DISPLAY ONLY!”",
+      "name": "",
+      "focus": "",
+      "title": "Kaboomsworth Peaceful Atom™ Subterranean Hush (Display Model Only)",
+      "filename": "https://a.storyblok.com/f/296484495414277/59d6ac22bd/kaboomsworth-peaceful-atom-display-model.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "66000000",
+    "specs": [
+      {
+        "_uid": "89c07431-19aa-4d70-ad56-2cf20dcd518c",
+        "label": "Yield",
+        "value": "0 kilotons (guaranteed)",
+        "component": "spec"
+      },
+      {
+        "_uid": "ea8192b3-5a87-4a46-a036-86d6baf12018",
+        "label": "Height",
+        "value": "4 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "6517b72c-dd77-4d51-a576-1d5da95400e1",
+        "label": "Button diameter",
+        "value": "11 in",
+        "component": "spec"
+      },
+      {
+        "_uid": "bfca4354-31ac-4bab-a7df-4fc3763a4cdf",
+        "label": "Treaty compliance",
+        "value": "Extremely",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.2",
+    "tagline": "The big red button you can look at, but never, ever press.",
+    "component": "product",
+    "fine_print": "Display model. Contains no atoms we’d admit to. Pressing the button will only make you feel things.",
+    "highlights": [
+      {
+        "_uid": "b605ae4f-bc74-4363-a212-a16350069e75",
+        "text": "Not connected to anything. Not even a doorbell. We checked.",
+        "title": "Purely ornamental",
+        "component": "highlight"
+      },
+      {
+        "_uid": "738709fa-2263-41e3-a05f-94a2c7ffddc0",
+        "text": "The button clicks just like the real thing, minus the international incident.",
+        "title": "Satisfying click",
+        "component": "highlight"
+      },
+      {
+        "_uid": "b922b3aa-17c1-40f1-a85c-c8930818c069",
+        "text": "Engraved with “DO NOT” in 14 languages.",
+        "title": "Brass plaque",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "In 1966, Soviet engineers really did put out a runaway gas well fire by setting off a nuclear device deep underground. It worked, which is possibly the most alarming sentence in the history of firefighting.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Peaceful Atom™ honors that moment with a full-size, museum-quality display console: one enormous red button, a brass plaque and absolutely nothing connected to it. It’s the ultimate conversation piece for your lobby, your yacht or your volcano lair.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "7",
+    "stock_status": "backorder",
+    "shipping_note": "Backordered since 1966.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "kaboomsworth-peaceful-atom-display-model",
+  "path": null,
+  "full_slug": "shop/fire-suppression/kaboomsworth-peaceful-atom-display-model",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169187757385,
+    "uuid": "5a23f7dc-efc8-4422-a2c3-43632027b804",
+    "name": "Fire Suppression",
+    "slug": "fire-suppression",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169187757385,
+      "name": "Fire Suppression",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "fire-suppression",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -70,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

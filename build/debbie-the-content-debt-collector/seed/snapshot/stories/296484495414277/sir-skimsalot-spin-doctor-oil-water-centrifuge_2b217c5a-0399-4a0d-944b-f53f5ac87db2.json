@@ -1,0 +1,166 @@
+{
+  "name": "Sir Skimsalot Spin Doctor Oil-Water Centrifuge",
+  "parent_id": 240169189989711,
+  "group_id": "b5b1a0f3-28fd-4804-b004-816cd44e16ed",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169265683922,
+  "uuid": "2b217c5a-0399-4a0d-944b-f53f5ac87db2",
+  "is_folder": false,
+  "content": {
+    "_uid": "9b2cf608-d2e4-4459-a9ab-3c682df05060",
+    "badge": "staff_pick",
+    "brand": "9b10bf8d-1db9-44aa-a352-8fca8880cd10",
+    "image": {
+      "id": 240168950131983,
+      "alt": "Cartoon illustration of a cylindrical centrifuge with a swirl symbol and pipes, with a starburst sticker that reads “CELEBRITY ENDORSED*”",
+      "name": "",
+      "focus": "",
+      "title": "Sir Skimsalot Spin Doctor Oil-Water Centrifuge",
+      "filename": "https://a.storyblok.com/f/296484495414277/27ec3e133f/sir-skimsalot-spin-doctor-oil-water-centrifuge.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "975000",
+    "specs": [
+      {
+        "_uid": "56102eaa-c433-44fa-a095-ebcec689547f",
+        "label": "Throughput",
+        "value": "200 gal/min",
+        "component": "spec"
+      },
+      {
+        "_uid": "9c047bbf-93ea-42bb-a048-2296c081808a",
+        "label": "Recovered water purity",
+        "value": "Up to 99%",
+        "component": "spec"
+      },
+      {
+        "_uid": "e070fc47-5dff-4862-ad6d-a568cfcccbb3",
+        "label": "Footprint",
+        "value": "8 ft × 6 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "094d84f2-c001-4726-a40f-1aa5b35699fa",
+        "label": "Celebrity",
+        "value": "Unnamed, for legal reasons",
+        "component": "spec"
+      }
+    ],
+    "rating": "3.8",
+    "tagline": "Spins oily water until the oil gives up.",
+    "component": "product",
+    "fine_print": "*Endorsed in spirit by a celebrity who has not endorsed this specific product. Performance on weathered oil may disappoint.",
+    "highlights": [
+      {
+        "_uid": "0b15755a-24a2-4bde-a97b-619a7e823ae5",
+        "text": "Spins up to 200 gallons per minute of oily water.",
+        "title": "High-speed separation",
+        "component": "highlight"
+      },
+      {
+        "_uid": "48fae00a-0505-41e9-ade4-2efe751513c0",
+        "text": "Works like a dream on fresh slicks. Get there early.",
+        "title": "Best on fresh oil",
+        "component": "highlight"
+      },
+      {
+        "_uid": "556baec4-e2dd-456b-a11d-aa4a98346e82",
+        "text": "As close as most of us will ever get to working with a movie star.",
+        "title": "Star power",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "A centrifuge spins oily water so fast that the heavier water flies to the outside and the lighter oil collects in the middle, ready to be piped away. During the 2010 Gulf spill, a famous Hollywood actor championed machines just like this one, which is the most Hollywood sentence in spill-response history.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "The Spin Doctor separates oily water at high volume and loves fresh, runny spills. Weathered, gloopy oil makes it grumpy, so get it out there early and keep it spinning.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "145",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships in a crate with a red carpet.",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "sir-skimsalot-spin-doctor-oil-water-centrifuge",
+  "path": null,
+  "full_slug": "shop/spill-response/sir-skimsalot-spin-doctor-oil-water-centrifuge",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169189989711,
+    "uuid": "55e2b436-327c-4156-ae0e-2c97fcaf00f6",
+    "name": "Spill Response & Cleanup",
+    "slug": "spill-response",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169189989711,
+      "name": "Spill Response & Cleanup",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "spill-response",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -100,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}

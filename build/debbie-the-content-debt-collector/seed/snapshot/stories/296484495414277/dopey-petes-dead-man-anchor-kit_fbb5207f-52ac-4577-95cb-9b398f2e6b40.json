@@ -1,0 +1,166 @@
+{
+  "name": "Dopey Pete’s Dead Man Anchor Kit",
+  "parent_id": 240169187757384,
+  "group_id": "0b1d49b9-a3c7-4b46-be8a-aacaeca80bc3",
+  "alternates": [],
+  "deleted_at": null,
+  "sort_by_date": null,
+  "tag_list": [],
+  "id": 240169220566406,
+  "uuid": "fbb5207f-52ac-4577-95cb-9b398f2e6b40",
+  "is_folder": false,
+  "content": {
+    "_uid": "1b48be55-7903-4ce9-a418-d69070b01076",
+    "badge": "",
+    "brand": "a774e71a-8733-41c3-a027-27d053a2a701",
+    "image": {
+      "id": 240168634666129,
+      "alt": "Cartoon illustration of a concrete anchor block buried in sand with a guy wire and a smiling star, with a starburst sticker that reads “DESPITE THE NAME, VERY CHEERFUL”",
+      "name": "",
+      "focus": "",
+      "title": "Dopey Pete’s Dead Man Anchor Kit",
+      "filename": "https://a.storyblok.com/f/296484495414277/362c85f4bb/dopey-petes-dead-man-anchor-kit.webp",
+      "copyright": "",
+      "fieldtype": "asset",
+      "is_external_url": false
+    },
+    "price": "799",
+    "specs": [
+      {
+        "_uid": "6cbedcfc-91d7-412d-ad77-086d0f8389ee",
+        "label": "Anchors",
+        "value": "4 × 2,000 lb",
+        "component": "spec"
+      },
+      {
+        "_uid": "25ef5845-2d49-4ad3-acff-3898015d8c1b",
+        "label": "Rated load",
+        "value": "20,000 lb each",
+        "component": "spec"
+      },
+      {
+        "_uid": "9bb67f26-c196-4219-a68f-501eefa9495a",
+        "label": "Burial depth",
+        "value": "6 ft",
+        "component": "spec"
+      },
+      {
+        "_uid": "256b37b5-e645-445a-af2f-2cc343f917c2",
+        "label": "Cheerfulness",
+        "value": "Surprisingly high",
+        "component": "spec"
+      }
+    ],
+    "rating": "4.6",
+    "tagline": "Despite the name, a very cheerful product.",
+    "component": "product",
+    "fine_print": "No dead men are included. That’s not what it means. Please read the card.",
+    "highlights": [
+      {
+        "_uid": "c5026b96-df93-4612-abcd-6b3fbd354049",
+        "text": "Pre-cast concrete blocks with galvanized steel eyes.",
+        "title": "Four anchors",
+        "component": "highlight"
+      },
+      {
+        "_uid": "c0d9fa73-b53e-4a45-a187-0ecc9a1d657f",
+        "text": "Fine-tune guy wire tension in seconds.",
+        "title": "Turnbuckles included",
+        "component": "highlight"
+      },
+      {
+        "_uid": "61676b76-b826-4fe8-af5b-14a8fd4d19af",
+        "text": "Laminated, wallet-sized and frequently needed.",
+        "title": "Explainer card",
+        "component": "highlight"
+      }
+    ],
+    "description": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "A dead man anchor is a heavy block buried in the ground to hold down the guy wires that keep a rig mast or derrick from tipping over. It’s one of the oldest, simplest and most important things on any well site.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Our kit includes four concrete anchors, steel eyes, turnbuckles and a laminated card explaining the name to visitors. They always ask.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "review_count": "132",
+    "stock_status": "in_stock",
+    "shipping_note": "Ships on a pallet. Shovel not included (try the Shovel of Destiny).",
+    "compare_at_price": ""
+  },
+  "published": true,
+  "slug": "dopey-petes-dead-man-anchor-kit",
+  "path": null,
+  "full_slug": "shop/hand-tools/dopey-petes-dead-man-anchor-kit",
+  "default_root": null,
+  "disble_fe_editor": false,
+  "disable_fe_editor": false,
+  "parent": {
+    "id": 240169187757384,
+    "uuid": "a078f78b-bd3b-4113-9b70-51ab59ee16d5",
+    "name": "Hand Tools & Pipes",
+    "slug": "hand-tools",
+    "disble_fe_editor": false
+  },
+  "is_startpage": false,
+  "unpublished_changes": false,
+  "meta_data": null,
+  "pinned": false,
+  "breadcrumbs": [
+    {
+      "id": 240169184591171,
+      "name": "Shop",
+      "parent_id": 0,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "shop",
+      "translated_slugs": []
+    },
+    {
+      "id": 240169187757384,
+      "name": "Hand Tools & Pipes",
+      "parent_id": 240169184591171,
+      "disble_fe_editor": false,
+      "disable_fe_editor": false,
+      "path": null,
+      "slug": "hand-tools",
+      "translated_slugs": []
+    }
+  ],
+  "publish_at": null,
+  "expire_at": null,
+  "user_ids": [],
+  "space_role_ids": [],
+  "translated_slugs": [],
+  "localized_paths": [],
+  "position": -10,
+  "translated_stories": [],
+  "can_not_view": false,
+  "is_scheduled": null,
+  "scheduled_dates": null,
+  "ideas": [],
+  "variant_type": null,
+  "taxonomy_terms": [],
+  "experiment_ids": [],
+  "release_ids": [],
+  "stage": null,
+  "stages": [],
+  "assigned_users_per_language": {},
+  "favourite_for_user_ids": []
+}
