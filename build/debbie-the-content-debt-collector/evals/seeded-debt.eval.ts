@@ -1,8 +1,6 @@
 import { defineEval } from "eve/evals";
 
-// Checks that scan_space finds the problems seeded into the author's test
-// space. It only passes against that space.
-const SPACE_ID = "296484495414277";
+const SPACE_ID = process.env.STORYBLOK_SPACE_ID;
 
 type ScanOutput = {
   statement: {
