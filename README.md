@@ -33,6 +33,7 @@ Explore these tutorials to learn how to take advantage of Storyblok's native fea
 
 ## Tutorials list
 
+- [The Asset Library Dungeon: A Choose-Your-Own-Adventure With Decision Models](https://github.com/storyblok/tutorials/tree/main/build/image-picker-tool-plugin)
 - [Update Translated Slugs Using Agents](https://github.com/storyblok/tutorials/tree/main/build/update-translated-slugs)
 - [Build an MCP App with Storyblok](https://github.com/storyblok/tutorials/tree/main/build/mcp-app)
 - [Build a Hybrid Search Feature with Storyblok Strata](https://github.com/storyblok/tutorials/tree/main/build/hybrid-search-with-strata)

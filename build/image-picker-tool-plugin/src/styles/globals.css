@@ -1,0 +1,223 @@
+/* Sits in the Visual Editor's narrow Tools sidebar. Colors follow Storyblok's palette. */
+:root {
+	--sb-green: #00b3b0;
+	--sb-green-25: #d9f4f3;
+	--sb-dark-blue: #1b243f;
+	--sb-dark-blue-75: #545b6f;
+	--light: #dfe3e8;
+	--light-75: #e7eaee;
+	--red: #ff6159;
+	--orange: #b25e00;
+	--green: #2db47d;
+}
+
+html {
+	height: auto;
+	overflow: hidden;
+}
+
+body {
+	margin: 0;
+	padding: 12px;
+	font-family: Roboto, system-ui, sans-serif;
+	font-size: 14px;
+	line-height: 1.4;
+	color: var(--sb-dark-blue);
+}
+
+p {
+	margin: 6px 0;
+}
+
+.muted {
+	color: var(--sb-dark-blue-75);
+}
+
+.small {
+	font-size: 12px;
+}
+
+.error {
+	color: var(--red);
+}
+
+.success {
+	color: var(--green);
+}
+
+.slot {
+	padding: 10px 0;
+	border-bottom: 1px solid var(--light);
+}
+
+.slot header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 8px;
+}
+
+.btn {
+	font: inherit;
+	font-weight: 500;
+	color: #fff;
+	background: var(--sb-green);
+	border: 1px solid var(--sb-green);
+	border-radius: 5px;
+	padding: 5px 10px;
+	cursor: pointer;
+	white-space: nowrap;
+}
+
+.btn:disabled {
+	opacity: 0.5;
+	cursor: not-allowed;
+}
+
+.grid {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 6px;
+	list-style: none;
+	padding: 0;
+	margin: 6px 0;
+}
+
+.candidate {
+	display: flex;
+	flex-direction: column;
+	gap: 3px;
+	width: 100%;
+	padding: 3px;
+	font: inherit;
+	font-size: 11px;
+	color: var(--sb-dark-blue-75);
+	background: #fff;
+	border: 1px solid var(--light);
+	border-radius: 5px;
+	cursor: pointer;
+}
+
+.candidate:hover:not(:disabled),
+.candidate:focus-visible {
+	border-color: var(--sb-green);
+}
+
+.candidate img {
+	width: 100%;
+	aspect-ratio: 3 / 2;
+	object-fit: cover;
+	border-radius: 3px;
+}
+
+.grid li {
+	min-width: 0;
+}
+
+.candidate {
+	position: relative;
+}
+
+.selected {
+	border: 2px solid var(--sb-green);
+	background: var(--sb-green-25);
+	color: var(--sb-dark-blue);
+}
+
+.badge {
+	align-self: flex-start;
+	padding: 0 4px;
+	font-size: 9px;
+	font-weight: 600;
+	color: var(--sb-dark-blue);
+	background: var(--light-75);
+	border-radius: 3px;
+}
+
+.badge.applied {
+	color: #fff;
+	background: var(--green);
+}
+
+.btn.secondary {
+	color: var(--sb-dark-blue);
+	background: #fff;
+	border-color: var(--light);
+}
+
+.link {
+	padding: 0;
+	font: inherit;
+	color: var(--sb-dark-blue);
+	text-decoration: underline;
+	background: none;
+	border: 0;
+	cursor: pointer;
+}
+
+.warning {
+	color: var(--orange);
+}
+
+.populate {
+	padding: 8px 0 10px;
+	border-bottom: 1px solid var(--light);
+}
+
+.populate .btn {
+	width: 100%;
+}
+
+.actions {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+}
+
+.context summary {
+	margin-top: 6px;
+	font-size: 12px;
+	color: var(--sb-dark-blue-75);
+	cursor: pointer;
+}
+
+.context pre {
+	max-height: 160px;
+	overflow: auto;
+	padding: 6px;
+	font-size: 10px;
+	white-space: pre-wrap;
+	background: var(--light-75);
+	border-radius: 4px;
+}
+
+.toggle {
+	display: flex;
+	gap: 6px;
+	align-items: center;
+	margin-top: 10px;
+	color: var(--sb-dark-blue-75);
+}
+
+.candidate .filename {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	font-size: 10px;
+	color: var(--sb-dark-blue-50, var(--sb-dark-blue-75));
+}
+
+.index {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.5rem;
+	padding-bottom: 0.75rem;
+	margin-bottom: 0.75rem;
+	border-bottom: 1px solid var(--light, #dfe3e8);
+}
+
+.index p {
+	margin: 0;
+	flex: 1 1 100%;
+}
