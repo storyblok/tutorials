@@ -382,7 +382,7 @@ type IndexTotals = {
 	proposerModel: string | null;
 };
 
-type IndexStatus = { images: number; indexed: number; pending: number; values: number; model: string | null; totals?: IndexTotals };
+type IndexStatus = { images: number; indexed: number; stale: number; values: number; model: string | null; totals?: IndexTotals };
 
 /** What tagging the library has cost: the decision model, plus the writing model when it named new values. */
 function TaggingTotals({ status }: { status: IndexStatus }) {
@@ -420,7 +420,7 @@ function useLibraryIndex(ready: boolean) {
 		setError(undefined);
 		setFailed(0);
 		const current = await refresh();
-		if (current.indexed >= current.images && current.pending === 0) return;
+		if (current.indexed >= current.images && current.stale === 0) return; // nothing missing, nothing deleted
 		setRunning(true);
 		try {
 			for (let remaining = Infinity; remaining > 0; ) {

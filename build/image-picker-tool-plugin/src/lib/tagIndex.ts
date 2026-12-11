@@ -2,7 +2,6 @@
 //
 //   index/{spaceId}/vocabulary.json        the facets and every value in use (grows on open facets)
 //   index/{spaceId}/assets/{assetId}.json  one image's facet scores and tags
-//   index/{spaceId}/pending/{assetId}.json an image the webhook reported and nobody has tagged yet
 //
 // Scores live here because ranking needs numbers; Storyblok's asset tags are
 // names only, so only the tags above the threshold are written there.
@@ -30,7 +29,6 @@ export type IndexRecord = {
 	indexedAt: string;
 };
 
-export type Pending = { assetId: number; action: 'created' | 'replaced' | 'restored'; at: string };
 
 /**
  * Each character keeps its own tag index and picks, so switching JUDGE_MODEL
@@ -41,7 +39,6 @@ export const modelKey = (model = process.env.JUDGE_MODEL) => (model || 'none').r
 const root = (spaceId: number | string) => `index/${spaceId}/${modelKey()}/`;
 const vocabularyPath = (spaceId: number | string) => `${root(spaceId)}vocabulary.json`;
 const recordPath = (spaceId: number | string, assetId: number) => `${root(spaceId)}assets/${assetId}.json`;
-const pendingPath = (spaceId: number | string, assetId: number) => `${root(spaceId)}pending/${assetId}.json`;
 
 const json = { access: 'private', addRandomSuffix: false, contentType: 'application/json' } as const;
 
@@ -111,24 +108,15 @@ export async function addValues(spaceId: number | string, additions: { facet: st
 
 export async function saveRecord(spaceId: number | string, record: IndexRecord) {
 	await put(recordPath(spaceId, record.assetId), JSON.stringify(record), { ...json, allowOverwrite: true });
-	await del(pendingPath(spaceId, record.assetId)).catch(() => undefined);
+}
+
+/** Drops records for images that are no longer in the library (deleted or made private). */
+export async function removeRecords(spaceId: number | string, assetIds: number[]) {
+	if (assetIds.length) await del(assetIds.map((assetId) => recordPath(spaceId, assetId))).catch(() => undefined);
 }
 
 export async function loadRecords(spaceId: number | string): Promise<IndexRecord[]> {
 	const paths = await listPaths(`${root(spaceId)}assets/`);
 	const records = await Promise.all(paths.map(async (path) => (await readJson<IndexRecord>(path))?.value));
 	return records.filter((record): record is IndexRecord => Boolean(record));
-}
-
-export async function removeRecord(spaceId: number | string, assetId: number) {
-	await del([recordPath(spaceId, assetId), pendingPath(spaceId, assetId)]).catch(() => undefined);
-}
-
-export async function markPending(spaceId: number | string, pending: Pending) {
-	await put(pendingPath(spaceId, pending.assetId), JSON.stringify(pending), { ...json, allowOverwrite: true });
-}
-
-export async function loadPending(spaceId: number | string): Promise<number[]> {
-	const paths = await listPaths(`${root(spaceId)}pending/`);
-	return paths.map((path) => Number(path.split('/').pop()!.replace('.json', ''))).filter(Number.isFinite);
 }

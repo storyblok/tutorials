@@ -104,7 +104,7 @@ export async function saveStoryContent(session: AppSession, storyId: number, con
 	await mapi(session, `/stories/${storyId}`, { method: 'PUT', body: { story: { content } } });
 }
 
-/** One asset, for the webhook path: the payload carries only the asset's id. */
+/** One asset, with its current tags. */
 export async function getAsset(session: AppSession, assetId: number) {
 	return mapi<Asset & { internal_tag_ids?: string[]; internal_tags_list?: { id: number; name: string }[] }>(session, `/assets/${assetId}`);
 }

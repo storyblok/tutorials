@@ -2,8 +2,6 @@ import { describe, expect, it } from 'vitest';
 import { defaultVocabulary, gaps, splitCompound, tagsFromScores, validateTags, withNewValues } from './tagging';
 import { rankImages } from './rank';
 import { proposerTools } from './proposer';
-import { isSigned } from '../pages/api/webhooks/storyblok';
-import { createHmac } from 'node:crypto';
 
 const vocabulary = defaultVocabulary();
 
@@ -105,16 +103,6 @@ describe('proposer tools', () => {
 		await expect(submit.execute({ tags: { subject: ['white dog'], color: ['white'] } })).rejects.toThrow(/Split it into white \+ dog/);
 		await expect(submit.execute({ tags: { subject: ['dog'], color: ['white'], breed: ['samoyed'] } })).resolves.toContain('breed: samoyed');
 		expect(accepted).toEqual({ tags: expect.objectContaining({ breed: ['samoyed'] }), newValues: [{ facet: 'breed', value: 'samoyed' }] });
-	});
-});
-
-describe('webhook signature', () => {
-	it('accepts only bodies signed with the secret', () => {
-		const body = Buffer.from('{"action":"created","asset_id":1,"space_id":2}');
-		const signature = createHmac('sha1', 'secret').update(body).digest('hex');
-		expect(isSigned(body, signature, 'secret')).toBe(true);
-		expect(isSigned(body, signature, 'other')).toBe(false);
-		expect(isSigned(body, undefined, 'secret')).toBe(false);
 	});
 });
 
