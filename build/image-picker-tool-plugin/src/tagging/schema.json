@@ -1,0 +1,154 @@
+{
+	"$comment": "The tagging rules: one facet per kind of fact, one idea per tag. Open facets start with these values and grow as the agent adds new ones (each new value still has to pass the rules in src/lib/tagging.ts). Closed facets never grow. Every value belongs to exactly one facet.",
+	"version": 1,
+	"facets": [
+		{
+			"name": "subject",
+			"description": "The main thing the image shows, as one singular noun.",
+			"min": 1,
+			"max": 1,
+			"open": true,
+			"weight": 3,
+			"values": [
+				"cat",
+				"dog",
+				"person",
+				"plant",
+				"furniture",
+				"household object",
+				"landscape"
+			]
+		},
+		{
+			"name": "breed",
+			"description": "The animal's breed, by its full common name, or \"mixed breed\". Only for cats and dogs.",
+			"min": 1,
+			"max": 1,
+			"open": true,
+			"weight": 3,
+			"when": {
+				"facet": "subject",
+				"in": [
+					"cat",
+					"dog"
+				]
+			},
+			"values": [
+				"golden retriever",
+				"border collie",
+				"french bulldog",
+				"dachshund",
+				"siberian husky",
+				"beagle",
+				"maine coon",
+				"siamese",
+				"russian blue",
+				"british shorthair",
+				"bombay",
+				"mixed breed"
+			]
+		},
+		{
+			"name": "color",
+			"description": "The main colors of the subject, not the background.",
+			"min": 1,
+			"max": 3,
+			"open": false,
+			"weight": 2,
+			"values": [
+				"black",
+				"white",
+				"gray",
+				"brown",
+				"orange",
+				"cream",
+				"golden",
+				"red",
+				"blue",
+				"green",
+				"yellow",
+				"pink",
+				"purple"
+			]
+		},
+		{
+			"name": "pattern",
+			"description": "The pattern of the subject's coat or surface.",
+			"min": 0,
+			"max": 1,
+			"open": false,
+			"weight": 2,
+			"values": [
+				"solid",
+				"tabby",
+				"calico",
+				"tortoiseshell",
+				"tuxedo",
+				"colorpoint",
+				"spotted",
+				"brindle",
+				"merle",
+				"striped"
+			]
+		},
+		{
+			"name": "setting",
+			"description": "Where the image takes place.",
+			"min": 0,
+			"max": 2,
+			"open": true,
+			"weight": 1,
+			"values": [
+				"window",
+				"sofa",
+				"doorstep",
+				"garden",
+				"park",
+				"kitchen",
+				"bathroom",
+				"bedroom",
+				"studio",
+				"street"
+			]
+		},
+		{
+			"name": "pose",
+			"description": "What the subject is doing.",
+			"min": 0,
+			"max": 2,
+			"open": false,
+			"weight": 1,
+			"values": [
+				"sleeping",
+				"curled",
+				"sitting",
+				"lying",
+				"standing",
+				"running",
+				"playing",
+				"chewing",
+				"scratching"
+			]
+		}
+	],
+	"synonyms": {
+		"grey": "gray",
+		"ginger": "orange",
+		"kitty": "cat",
+		"kitten": "cat",
+		"puppy": "dog",
+		"doggo": "dog",
+		"couch": "sofa",
+		"settee": "sofa",
+		"lawn": "park",
+		"backyard": "garden",
+		"windowsill": "window",
+		"window sill": "window",
+		"porch": "doorstep",
+		"blonde": "golden",
+		"tan": "brown",
+		"tuxedo cat": "tuxedo",
+		"daschund": "dachshund",
+		"husky": "siberian husky"
+	}
+}
